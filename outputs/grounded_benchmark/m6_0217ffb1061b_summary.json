@@ -1,0 +1,12 @@
+{
+  "method_id": "M6",
+  "runs": 50,
+  "answered": 35,
+  "faithfulness": 0.9904761904761905,
+  "correctness": 1,
+  "completeness": 1,
+  "citation_accuracy": 0.9619047619047619,
+  "overall_success": 0.9,
+  "incorrect_abstentions": 5,
+  "mean_latency_s": 2.97196
+}

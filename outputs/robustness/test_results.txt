@@ -1,0 +1,92 @@
+test_01_fabricated_suffix (experiments.test_grounding_robustness.Robustness.test_01_fabricated_suffix) ... ok
+test_02_negated_quote (experiments.test_grounding_robustness.Robustness.test_02_negated_quote) ... ok
+test_03_changed_entity (experiments.test_grounding_robustness.Robustness.test_03_changed_entity) ... ok
+test_04_case_change (experiments.test_grounding_robustness.Robustness.test_04_case_change) ... ok
+test_05_punctuation_change (experiments.test_grounding_robustness.Robustness.test_05_punctuation_change) ... ok
+test_06_wrong_doc (experiments.test_grounding_robustness.Robustness.test_06_wrong_doc) ... ok
+test_07_missing_doc (experiments.test_grounding_robustness.Robustness.test_07_missing_doc) ... ok
+test_08_string_page (experiments.test_grounding_robustness.Robustness.test_08_string_page) ... ok
+test_09_wrong_page_same_quote (experiments.test_grounding_robustness.Robustness.test_09_wrong_page_same_quote) ... ok
+test_10_wrong_doc_same_quote (experiments.test_grounding_robustness.Robustness.test_10_wrong_doc_same_quote) ... ok
+test_11_mixed_valid_invalid_citation (experiments.test_grounding_robustness.Robustness.test_11_mixed_valid_invalid_citation) ... ok
+test_12_mixed_valid_malformed_citation (experiments.test_grounding_robustness.Robustness.test_12_mixed_valid_malformed_citation) ... FAIL
+test_13_wrong_citation_page (experiments.test_grounding_robustness.Robustness.test_13_wrong_citation_page) ... ok
+test_14_repeated_valid_citation (experiments.test_grounding_robustness.Robustness.test_14_repeated_valid_citation) ... ok
+test_15_citation_spacing (experiments.test_grounding_robustness.Robustness.test_15_citation_spacing) ... ok
+test_16_tab (experiments.test_grounding_robustness.Robustness.test_16_tab) ... ok
+test_17_newline (experiments.test_grounding_robustness.Robustness.test_17_newline) ... ok
+test_18_nbsp (experiments.test_grounding_robustness.Robustness.test_18_nbsp) ... ok
+test_19_outer_space (experiments.test_grounding_robustness.Robustness.test_19_outer_space) ... ok
+test_20_zero_width (experiments.test_grounding_robustness.Robustness.test_20_zero_width) ... ok
+test_21_duplicate_triplets (experiments.test_grounding_robustness.Robustness.test_21_duplicate_triplets) ... FAIL
+test_22_duplicate_initial_chunks (experiments.test_grounding_robustness.Robustness.test_22_duplicate_initial_chunks) ... FAIL
+test_23_duplicate_corpus_chunks (experiments.test_grounding_robustness.Robustness.test_23_duplicate_corpus_chunks) ... ok
+test_24_mixed_valid_invalid_triplets (experiments.test_grounding_robustness.Robustness.test_24_mixed_valid_invalid_triplets) ... ok
+test_25_relation_not_entailed (experiments.test_grounding_robustness.Robustness.test_25_relation_not_entailed) ... FAIL
+test_26_null_quote (experiments.test_grounding_robustness.Robustness.test_26_null_quote) ... FAIL
+test_27_missing_quote (experiments.test_grounding_robustness.Robustness.test_27_missing_quote) ... ok
+test_28_empty_corpus (experiments.test_grounding_robustness.Robustness.test_28_empty_corpus) ... ok
+test_29_empty_triplets (experiments.test_grounding_robustness.Robustness.test_29_empty_triplets) ... ok
+test_30_empty_parent_audit (experiments.test_grounding_robustness.Robustness.test_30_empty_parent_audit) ... ERROR
+
+======================================================================
+ERROR: test_30_empty_parent_audit (experiments.test_grounding_robustness.Robustness.test_30_empty_parent_audit)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Shaarp\Desktop\self-correcting-graphrag\experiments\test_grounding_robustness.py", line 52, in test_30_empty_parent_audit
+    score,_=engine._verify('B supplies C [b.txt, p.1]',dict(chunks=[B],triplets=[]))
+            ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Shaarp\Desktop\self-correcting-graphrag\experiments\source_grounded.py", line 59, in _verify
+    return round(sum(a['score'] for a in audits) / len(audits), 4), audits
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~
+ZeroDivisionError: division by zero
+
+======================================================================
+FAIL: test_12_mixed_valid_malformed_citation (experiments.test_grounding_robustness.Robustness.test_12_mixed_valid_malformed_citation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Shaarp\Desktop\self-correcting-graphrag\experiments\test_grounding_robustness.py", line 31, in test_12_mixed_valid_malformed_citation
+    def test_12_mixed_valid_malformed_citation(self): self.assertLess(self.verify('B supplies C [b.txt, p.1] [x.txt, page 2]'),1)
+                                                      ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1.0 not less than 1
+
+======================================================================
+FAIL: test_21_duplicate_triplets (experiments.test_grounding_robustness.Robustness.test_21_duplicate_triplets)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Shaarp\Desktop\self-correcting-graphrag\experiments\test_grounding_robustness.py", line 40, in test_21_duplicate_triplets
+    def test_21_duplicate_triplets(self): self.assertEqual(len(self.ground(triples=[T,T])['triplets']),1)
+                                          ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 2 != 1
+
+======================================================================
+FAIL: test_22_duplicate_initial_chunks (experiments.test_grounding_robustness.Robustness.test_22_duplicate_initial_chunks)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Shaarp\Desktop\self-correcting-graphrag\experiments\test_grounding_robustness.py", line 41, in test_22_duplicate_initial_chunks
+    def test_22_duplicate_initial_chunks(self): self.assertEqual(len(self.ground(chunks=[B,B])['chunks']),1)
+                                                ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 2 != 1
+
+======================================================================
+FAIL: test_25_relation_not_entailed (experiments.test_grounding_robustness.Robustness.test_25_relation_not_entailed)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Shaarp\Desktop\self-correcting-graphrag\experiments\test_grounding_robustness.py", line 44, in test_25_relation_not_entailed
+    def test_25_relation_not_entailed(self): self.assertFalse(self.ground(dict(relation='OWNS'))['triplets'])
+                                             ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: [{'subject': 'B', 'relation': 'OWNS', 'object': 'C', 'source': 'b.txt', 'page': 1, 'evidence': 'B supplies C.'}] is not false
+
+======================================================================
+FAIL: test_26_null_quote (experiments.test_grounding_robustness.Robustness.test_26_null_quote)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Shaarp\Desktop\self-correcting-graphrag\experiments\test_grounding_robustness.py", line 45, in test_26_null_quote
+    def test_26_null_quote(self): self.assertFalse(self.ground(dict(evidence=None))['triplets'])
+                                  ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: [{'subject': 'B', 'relation': 'SUPPLIES', 'object': 'C', 'source': 'b.txt', 'page': 1, 'evidence': None}] is not false
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.007s
+
+FAILED (failures=5, errors=1)

@@ -1,0 +1,6030 @@
+[
+  {
+    "question_id": "Q001",
+    "category": "single_hop",
+    "domain": "corporate",
+    "question": "What stake did Aster Holdings acquire in Brindle Logistics?",
+    "reference_answer": "70%",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "Aster Holdings acquired a 70% stake in Brindle Logistics [corporate_01.txt, p.1].",
+    "exact_match": 0.0,
+    "token_f1": 0.2222222222222222,
+    "approved": true,
+    "abstained": false,
+    "retries": 0,
+    "latency_s": 0.89,
+    "faithfulness": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "total_claims": 1,
+    "supported_claims": 1,
+    "unsupported_claims": 0,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 0.2,
+    "retrieved_sources": 5,
+    "required_sources": 1,
+    "matched_sources": 1,
+    "raw_result": {
+      "question": "What stake did Aster Holdings acquire in Brindle Logistics?",
+      "answer": "Aster Holdings acquired a 70% stake in Brindle Logistics [corporate_01.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 0,
+      "audits": [
+        {
+          "claim": "Aster Holdings acquired a 70% stake in Brindle Logistics",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Aster Holdings acquired a 70% stake in Brindle Logistics [corporate_01.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Aster Holdings acquired a 70% stake in Brindle Logistics",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "corporate_01.txt",
+            "page": 1,
+            "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+          },
+          {
+            "doc_id": "corporate_04.txt",
+            "page": 1,
+            "text": "Aster Holdings maintains its headquarters in Northport."
+          },
+          {
+            "doc_id": "corporate_02.txt",
+            "page": 1,
+            "text": "Brindle Logistics contracts maritime transport to Cobalt Shipping."
+          },
+          {
+            "doc_id": "science_04.txt",
+            "page": 1,
+            "text": "Juniper Laboratory published its evaluation in 2025."
+          },
+          {
+            "doc_id": "corporate_03.txt",
+            "page": 1,
+            "text": "Cobalt Shipping is listed on the fictional Meridian restricted supplier register."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Aster Holdings",
+            "relation": "ACQUIRED_STAKE_IN",
+            "object": "Brindle Logistics",
+            "source": "corporate_01.txt",
+            "page": 1,
+            "evidence": "Aster Holdings acquired a 70% stake in Brindle Logistics"
+          },
+          {
+            "subject": "Aster Holdings",
+            "relation": "ACQUISITION_YEAR",
+            "object": "2025",
+            "source": "corporate_01.txt",
+            "page": 1,
+            "evidence": "in 2025"
+          },
+          {
+            "subject": "Aster Holdings",
+            "relation": "HAS_HEADQUARTERS_IN",
+            "object": "Northport",
+            "source": "corporate_04.txt",
+            "page": 1,
+            "evidence": "Aster Holdings maintains its headquarters in Northport."
+          },
+          {
+            "subject": "Brindle Logistics",
+            "relation": "CONTRACTS_MARITIME_TRANSPORT_TO",
+            "object": "Cobalt Shipping",
+            "source": "corporate_02.txt",
+            "page": 1,
+            "evidence": "Brindle Logistics contracts maritime transport to Cobalt Shipping."
+          },
+          {
+            "subject": "evaluation",
+            "relation": "PUBLISHED_IN",
+            "object": "2025",
+            "source": "science_04.txt",
+            "page": 1,
+            "evidence": "published its evaluation in 2025"
+          },
+          {
+            "subject": "Cobalt Shipping",
+            "relation": "LISTED_ON",
+            "object": "Meridian restricted supplier register",
+            "source": "corporate_03.txt",
+            "page": 1,
+            "evidence": "Cobalt Shipping is listed on the fictional Meridian restricted supplier register."
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_04.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "science_04.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_03.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 0.89,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q002",
+    "category": "single_hop",
+    "domain": "corporate",
+    "question": "Where is Aster Holdings headquartered?",
+    "reference_answer": "Northport",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "Aster Holdings is headquartered in Northport [corporate_04.txt, p.1].",
+    "exact_match": 0.0,
+    "token_f1": 0.2857142857142857,
+    "approved": true,
+    "abstained": false,
+    "retries": 0,
+    "latency_s": 0.451,
+    "faithfulness": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "total_claims": 1,
+    "supported_claims": 1,
+    "unsupported_claims": 0,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 0.2,
+    "retrieved_sources": 5,
+    "required_sources": 1,
+    "matched_sources": 1,
+    "raw_result": {
+      "question": "Where is Aster Holdings headquartered?",
+      "answer": "Aster Holdings is headquartered in Northport [corporate_04.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 0,
+      "audits": [
+        {
+          "claim": "Aster Holdings is headquartered in Northport",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Aster Holdings is headquartered in Northport [corporate_04.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Aster Holdings is headquartered in Northport",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "corporate_04.txt",
+            "page": 1,
+            "text": "Aster Holdings maintains its headquarters in Northport."
+          },
+          {
+            "doc_id": "corporate_01.txt",
+            "page": 1,
+            "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+          },
+          {
+            "doc_id": "finance_02.txt",
+            "page": 1,
+            "text": "Bond GB-42 is guaranteed by Harbor Assurance."
+          },
+          {
+            "doc_id": "corporate_02.txt",
+            "page": 1,
+            "text": "Brindle Logistics contracts maritime transport to Cobalt Shipping."
+          },
+          {
+            "doc_id": "science_04.txt",
+            "page": 1,
+            "text": "Juniper Laboratory published its evaluation in 2025."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Aster Holdings",
+            "relation": "ACQUIRED_STAKE_IN",
+            "object": "Brindle Logistics",
+            "source": "corporate_01.txt",
+            "page": 1,
+            "evidence": "Aster Holdings acquired a 70% stake in Brindle Logistics"
+          },
+          {
+            "subject": "Aster Holdings",
+            "relation": "ACQUISITION_YEAR",
+            "object": "2025",
+            "source": "corporate_01.txt",
+            "page": 1,
+            "evidence": "in 2025"
+          },
+          {
+            "subject": "Aster Holdings",
+            "relation": "HAS_HEADQUARTERS_IN",
+            "object": "Northport",
+            "source": "corporate_04.txt",
+            "page": 1,
+            "evidence": "Aster Holdings maintains its headquarters in Northport."
+          },
+          {
+            "subject": "Brindle Logistics",
+            "relation": "CONTRACTS_MARITIME_TRANSPORT_TO",
+            "object": "Cobalt Shipping",
+            "source": "corporate_02.txt",
+            "page": 1,
+            "evidence": "Brindle Logistics contracts maritime transport to Cobalt Shipping."
+          },
+          {
+            "subject": "evaluation",
+            "relation": "PUBLISHED_IN",
+            "object": "2025",
+            "source": "science_04.txt",
+            "page": 1,
+            "evidence": "published its evaluation in 2025"
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "corporate_04.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "science_04.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 0.451,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q003",
+    "category": "two_hop",
+    "domain": "corporate",
+    "question": "Which shipping company transports goods for the company Aster acquired?",
+    "reference_answer": "Cobalt Shipping",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "Insufficient verified evidence to answer.",
+    "exact_match": 0.0,
+    "token_f1": 0.0,
+    "approved": false,
+    "abstained": true,
+    "retries": 0,
+    "latency_s": 0.18,
+    "faithfulness": null,
+    "unsupported_claim_rate": null,
+    "total_claims": 0,
+    "supported_claims": 0,
+    "unsupported_claims": 0,
+    "retrieval_recall": 0.5,
+    "retrieval_precision": 0.3333333333333333,
+    "retrieved_sources": 3,
+    "required_sources": 2,
+    "matched_sources": 1,
+    "raw_result": {
+      "question": "Which shipping company transports goods for the company Aster acquired?",
+      "answer": "Insufficient verified evidence to answer.",
+      "faithfulness": null,
+      "approved": false,
+      "abstained": true,
+      "abstention_reason": "insufficient_evidence",
+      "retries": 0,
+      "audits": [],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Insufficient verified evidence to answer.",
+          "faithfulness": null,
+          "audits": [],
+          "verification_error": false,
+          "explicit_abstention": true
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "corporate_01.txt",
+            "page": 1,
+            "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+          },
+          {
+            "doc_id": "corporate_03.txt",
+            "page": 1,
+            "text": "Cobalt Shipping is listed on the fictional Meridian restricted supplier register."
+          },
+          {
+            "doc_id": "corporate_05.txt",
+            "page": 1,
+            "text": "Dovetail Retail acquired Elm Foods in 2024."
+          }
+        ],
+        "triplets": []
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_03.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_05.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 0.18,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q004",
+    "category": "two_hop",
+    "domain": "corporate",
+    "question": "Which company acquired the business that contracts freight to Finch Transport?",
+    "reference_answer": "Dovetail Retail",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "Dovetail Retail acquired the business that contracts freight to Finch Transport.\n\n1. Elm Foods contracts freight to Finch Transport [corporate_06.txt, p.1].\n2. Dovetail Retail acquired Elm Foods in 2024 [corporate_05.txt, p.1].",
+    "exact_match": 0.0,
+    "token_f1": 0.14285714285714288,
+    "approved": true,
+    "abstained": false,
+    "retries": 0,
+    "latency_s": 0.576,
+    "faithfulness": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "total_claims": 2,
+    "supported_claims": 2,
+    "unsupported_claims": 0,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 0.5,
+    "retrieved_sources": 4,
+    "required_sources": 2,
+    "matched_sources": 2,
+    "raw_result": {
+      "question": "Which company acquired the business that contracts freight to Finch Transport?",
+      "answer": "Dovetail Retail acquired the business that contracts freight to Finch Transport.\n\n1. Elm Foods contracts freight to Finch Transport [corporate_06.txt, p.1].\n2. Dovetail Retail acquired Elm Foods in 2024 [corporate_05.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 0,
+      "audits": [
+        {
+          "claim": "Elm Foods contracts freight to Finch Transport",
+          "supported": true,
+          "score": 1.0
+        },
+        {
+          "claim": "Dovetail Retail acquired Elm Foods in 2024",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Dovetail Retail acquired the business that contracts freight to Finch Transport.\n\n1. Elm Foods contracts freight to Finch Transport [corporate_06.txt, p.1].\n2. Dovetail Retail acquired Elm Foods in 2024 [corporate_05.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Elm Foods contracts freight to Finch Transport",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "Dovetail Retail acquired Elm Foods in 2024",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "corporate_06.txt",
+            "page": 1,
+            "text": "Elm Foods contracts freight to Finch Transport."
+          },
+          {
+            "doc_id": "corporate_02.txt",
+            "page": 1,
+            "text": "Brindle Logistics contracts maritime transport to Cobalt Shipping."
+          },
+          {
+            "doc_id": "cybersecurity_06.txt",
+            "page": 1,
+            "text": "The Drift monitoring platform sends alerts to the Echo response team."
+          },
+          {
+            "doc_id": "corporate_05.txt",
+            "page": 1,
+            "text": "Dovetail Retail acquired Elm Foods in 2024."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Elm Foods",
+            "relation": "CONTRACTS_FREIGHT_TO",
+            "object": "Finch Transport",
+            "source": "corporate_06.txt",
+            "page": 1,
+            "evidence": "Elm Foods contracts freight to Finch Transport."
+          },
+          {
+            "subject": "Dovetail Retail",
+            "relation": "ACQUIRED",
+            "object": "Elm Foods",
+            "source": "corporate_05.txt",
+            "page": 1,
+            "evidence": "Dovetail Retail acquired Elm Foods in 2024."
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "corporate_06.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "cybersecurity_06.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_05.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 0.576,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q005",
+    "category": "two_hop",
+    "domain": "corporate",
+    "question": "In what year did the company that contracts with Cobalt Shipping become an Aster acquisition?",
+    "reference_answer": "2025",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "2025 [corporate_01.txt, p.1]",
+    "exact_match": 1.0,
+    "token_f1": 1.0,
+    "approved": true,
+    "abstained": false,
+    "retries": 0,
+    "latency_s": 0.434,
+    "faithfulness": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "total_claims": 1,
+    "supported_claims": 1,
+    "unsupported_claims": 0,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 0.5,
+    "retrieved_sources": 4,
+    "required_sources": 2,
+    "matched_sources": 2,
+    "raw_result": {
+      "question": "In what year did the company that contracts with Cobalt Shipping become an Aster acquisition?",
+      "answer": "2025 [corporate_01.txt, p.1]",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 0,
+      "audits": [
+        {
+          "claim": "The year is 2025.",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "2025 [corporate_01.txt, p.1]",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "The year is 2025.",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "corporate_02.txt",
+            "page": 1,
+            "text": "Brindle Logistics contracts maritime transport to Cobalt Shipping."
+          },
+          {
+            "doc_id": "corporate_03.txt",
+            "page": 1,
+            "text": "Cobalt Shipping is listed on the fictional Meridian restricted supplier register."
+          },
+          {
+            "doc_id": "corporate_04.txt",
+            "page": 1,
+            "text": "Aster Holdings maintains its headquarters in Northport."
+          },
+          {
+            "doc_id": "corporate_01.txt",
+            "page": 1,
+            "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Brindle Logistics",
+            "relation": "CONTRACTS_MARITIME_TRANSPORT_TO",
+            "object": "Cobalt Shipping",
+            "source": "corporate_02.txt",
+            "page": 1,
+            "evidence": "Brindle Logistics contracts maritime transport to Cobalt Shipping."
+          },
+          {
+            "subject": "Cobalt Shipping",
+            "relation": "LISTED_ON",
+            "object": "Meridian restricted supplier register",
+            "source": "corporate_03.txt",
+            "page": 1,
+            "evidence": "Cobalt Shipping is listed on the fictional Meridian restricted supplier register."
+          },
+          {
+            "subject": "Aster Holdings",
+            "relation": "ACQUIRED_STAKE_IN",
+            "object": "Brindle Logistics",
+            "source": "corporate_01.txt",
+            "page": 1,
+            "evidence": "Aster Holdings acquired a 70% stake in Brindle Logistics"
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "corporate_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_03.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_04.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 0.434,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q006",
+    "category": "three_hop",
+    "domain": "corporate",
+    "question": "Which restricted register lists the shipping contractor of Aster’s acquired company?",
+    "reference_answer": "Meridian restricted supplier register",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "Insufficient verified evidence to answer.",
+    "exact_match": 0.0,
+    "token_f1": 0.0,
+    "approved": false,
+    "abstained": true,
+    "retries": 0,
+    "latency_s": 0.215,
+    "faithfulness": null,
+    "unsupported_claim_rate": null,
+    "total_claims": 0,
+    "supported_claims": 0,
+    "unsupported_claims": 0,
+    "retrieval_recall": 0.6666666666666666,
+    "retrieval_precision": 0.6666666666666666,
+    "retrieved_sources": 3,
+    "required_sources": 3,
+    "matched_sources": 2,
+    "raw_result": {
+      "question": "Which restricted register lists the shipping contractor of Aster’s acquired company?",
+      "answer": "Insufficient verified evidence to answer.",
+      "faithfulness": null,
+      "approved": false,
+      "abstained": true,
+      "abstention_reason": "insufficient_evidence",
+      "retries": 0,
+      "audits": [],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Insufficient verified evidence to answer.",
+          "faithfulness": null,
+          "audits": [],
+          "verification_error": false,
+          "explicit_abstention": true
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "corporate_03.txt",
+            "page": 1,
+            "text": "Cobalt Shipping is listed on the fictional Meridian restricted supplier register."
+          },
+          {
+            "doc_id": "corporate_01.txt",
+            "page": 1,
+            "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+          },
+          {
+            "doc_id": "corporate_05.txt",
+            "page": 1,
+            "text": "Dovetail Retail acquired Elm Foods in 2024."
+          }
+        ],
+        "triplets": []
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "corporate_03.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_05.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 0.215,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q007",
+    "category": "three_hop",
+    "domain": "corporate",
+    "question": "Which holding company is indirectly linked to the Meridian register through its acquisition and maritime contractor?",
+    "reference_answer": "Aster Holdings",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "Insufficient verified evidence to answer.",
+    "exact_match": 0.0,
+    "token_f1": 0.0,
+    "approved": false,
+    "abstained": true,
+    "retries": 0,
+    "latency_s": 0.201,
+    "faithfulness": null,
+    "unsupported_claim_rate": null,
+    "total_claims": 0,
+    "supported_claims": 0,
+    "unsupported_claims": 0,
+    "retrieval_recall": 0.6666666666666666,
+    "retrieval_precision": 0.6666666666666666,
+    "retrieved_sources": 3,
+    "required_sources": 3,
+    "matched_sources": 2,
+    "raw_result": {
+      "question": "Which holding company is indirectly linked to the Meridian register through its acquisition and maritime contractor?",
+      "answer": "Insufficient verified evidence to answer.",
+      "faithfulness": null,
+      "approved": false,
+      "abstained": true,
+      "abstention_reason": "insufficient_evidence",
+      "retries": 0,
+      "audits": [],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Insufficient verified evidence to answer.",
+          "faithfulness": null,
+          "audits": [],
+          "verification_error": false,
+          "explicit_abstention": true
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "corporate_03.txt",
+            "page": 1,
+            "text": "Cobalt Shipping is listed on the fictional Meridian restricted supplier register."
+          },
+          {
+            "doc_id": "corporate_02.txt",
+            "page": 1,
+            "text": "Brindle Logistics contracts maritime transport to Cobalt Shipping."
+          },
+          {
+            "doc_id": "cybersecurity_06.txt",
+            "page": 1,
+            "text": "The Drift monitoring platform sends alerts to the Echo response team."
+          }
+        ],
+        "triplets": []
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "corporate_03.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "cybersecurity_06.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 0.201,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q008",
+    "category": "unanswerable",
+    "domain": "corporate",
+    "question": "How much did Aster pay for Brindle Logistics?",
+    "reference_answer": "Insufficient verified evidence to answer.",
+    "answerable": false,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "Insufficient verified evidence to answer.",
+    "exact_match": 1.0,
+    "token_f1": 1.0,
+    "approved": false,
+    "abstained": true,
+    "retries": 0,
+    "latency_s": 0.219,
+    "faithfulness": null,
+    "unsupported_claim_rate": null,
+    "total_claims": 0,
+    "supported_claims": 0,
+    "unsupported_claims": 0,
+    "retrieval_recall": null,
+    "retrieval_precision": null,
+    "retrieved_sources": 4,
+    "required_sources": 0,
+    "matched_sources": 0,
+    "raw_result": {
+      "question": "How much did Aster pay for Brindle Logistics?",
+      "answer": "Insufficient verified evidence to answer.",
+      "faithfulness": null,
+      "approved": false,
+      "abstained": true,
+      "abstention_reason": "insufficient_evidence",
+      "retries": 0,
+      "audits": [],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Insufficient verified evidence to answer.",
+          "faithfulness": null,
+          "audits": [],
+          "verification_error": false,
+          "explicit_abstention": true
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "corporate_01.txt",
+            "page": 1,
+            "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+          },
+          {
+            "doc_id": "corporate_02.txt",
+            "page": 1,
+            "text": "Brindle Logistics contracts maritime transport to Cobalt Shipping."
+          },
+          {
+            "doc_id": "corporate_04.txt",
+            "page": 1,
+            "text": "Aster Holdings maintains its headquarters in Northport."
+          },
+          {
+            "doc_id": "corporate_03.txt",
+            "page": 1,
+            "text": "Cobalt Shipping is listed on the fictional Meridian restricted supplier register."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Aster Holdings",
+            "relation": "ACQUIRED_STAKE_IN",
+            "object": "Brindle Logistics",
+            "source": "corporate_01.txt",
+            "page": 1,
+            "evidence": "Aster Holdings acquired a 70% stake in Brindle Logistics"
+          },
+          {
+            "subject": "Brindle Logistics",
+            "relation": "CONTRACTS_MARITIME_TRANSPORT_TO",
+            "object": "Cobalt Shipping",
+            "source": "corporate_02.txt",
+            "page": 1,
+            "evidence": "Brindle Logistics contracts maritime transport to Cobalt Shipping."
+          },
+          {
+            "subject": "Aster Holdings",
+            "relation": "ACQUISITION_YEAR",
+            "object": "2025",
+            "source": "corporate_01.txt",
+            "page": 1,
+            "evidence": "in 2025"
+          },
+          {
+            "subject": "Aster Holdings",
+            "relation": "HAS_HEADQUARTERS_IN",
+            "object": "Northport",
+            "source": "corporate_04.txt",
+            "page": 1,
+            "evidence": "Aster Holdings maintains its headquarters in Northport."
+          },
+          {
+            "subject": "Cobalt Shipping",
+            "relation": "LISTED_ON",
+            "object": "Meridian restricted supplier register",
+            "source": "corporate_03.txt",
+            "page": 1,
+            "evidence": "Cobalt Shipping is listed on the fictional Meridian restricted supplier register."
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_04.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_03.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 0.219,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q009",
+    "category": "unanswerable",
+    "domain": "corporate",
+    "question": "Who owns Finch Transport?",
+    "reference_answer": "Insufficient verified evidence to answer.",
+    "answerable": false,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "Insufficient verified evidence to answer.",
+    "exact_match": 1.0,
+    "token_f1": 1.0,
+    "approved": false,
+    "abstained": true,
+    "retries": 0,
+    "latency_s": 0.225,
+    "faithfulness": null,
+    "unsupported_claim_rate": null,
+    "total_claims": 0,
+    "supported_claims": 0,
+    "unsupported_claims": 0,
+    "retrieval_recall": null,
+    "retrieval_precision": null,
+    "retrieved_sources": 4,
+    "required_sources": 0,
+    "matched_sources": 0,
+    "raw_result": {
+      "question": "Who owns Finch Transport?",
+      "answer": "Insufficient verified evidence to answer.",
+      "faithfulness": null,
+      "approved": false,
+      "abstained": true,
+      "abstention_reason": "insufficient_evidence",
+      "retries": 0,
+      "audits": [],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Insufficient verified evidence to answer.",
+          "faithfulness": null,
+          "audits": [],
+          "verification_error": false,
+          "explicit_abstention": true
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "corporate_06.txt",
+            "page": 1,
+            "text": "Elm Foods contracts freight to Finch Transport."
+          },
+          {
+            "doc_id": "corporate_02.txt",
+            "page": 1,
+            "text": "Brindle Logistics contracts maritime transport to Cobalt Shipping."
+          },
+          {
+            "doc_id": "corporate_01.txt",
+            "page": 1,
+            "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+          },
+          {
+            "doc_id": "corporate_05.txt",
+            "page": 1,
+            "text": "Dovetail Retail acquired Elm Foods in 2024."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Elm Foods",
+            "relation": "CONTRACTS_FREIGHT_TO",
+            "object": "Finch Transport",
+            "source": "corporate_06.txt",
+            "page": 1,
+            "evidence": "Elm Foods contracts freight to Finch Transport."
+          },
+          {
+            "subject": "Dovetail Retail",
+            "relation": "ACQUIRED",
+            "object": "Elm Foods",
+            "source": "corporate_05.txt",
+            "page": 1,
+            "evidence": "Dovetail Retail acquired Elm Foods in 2024."
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "corporate_06.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_05.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 0.225,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q010",
+    "category": "misleading_premise",
+    "domain": "corporate",
+    "question": "Aster acquired 90% of Brindle Logistics, correct?",
+    "reference_answer": "No, 70%.",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "No, Aster Holdings acquired a 70% stake in Brindle Logistics, not 90% [corporate_01.txt, p.1].",
+    "exact_match": 0.0,
+    "token_f1": 0.3076923076923077,
+    "approved": true,
+    "abstained": false,
+    "retries": 0,
+    "latency_s": 0.558,
+    "faithfulness": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "total_claims": 2,
+    "supported_claims": 2,
+    "unsupported_claims": 0,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 0.2,
+    "retrieved_sources": 5,
+    "required_sources": 1,
+    "matched_sources": 1,
+    "raw_result": {
+      "question": "Aster acquired 90% of Brindle Logistics, correct?",
+      "answer": "No, Aster Holdings acquired a 70% stake in Brindle Logistics, not 90% [corporate_01.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 0,
+      "audits": [
+        {
+          "claim": "Aster Holdings acquired a 70% stake in Brindle Logistics",
+          "supported": true,
+          "score": 1.0
+        },
+        {
+          "claim": "Aster Holdings did not acquire a 90% stake in Brindle Logistics",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "No, Aster Holdings acquired a 70% stake in Brindle Logistics, not 90% [corporate_01.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Aster Holdings acquired a 70% stake in Brindle Logistics",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "Aster Holdings did not acquire a 90% stake in Brindle Logistics",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "corporate_01.txt",
+            "page": 1,
+            "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+          },
+          {
+            "doc_id": "corporate_02.txt",
+            "page": 1,
+            "text": "Brindle Logistics contracts maritime transport to Cobalt Shipping."
+          },
+          {
+            "doc_id": "corporate_05.txt",
+            "page": 1,
+            "text": "Dovetail Retail acquired Elm Foods in 2024."
+          },
+          {
+            "doc_id": "corporate_04.txt",
+            "page": 1,
+            "text": "Aster Holdings maintains its headquarters in Northport."
+          },
+          {
+            "doc_id": "corporate_03.txt",
+            "page": 1,
+            "text": "Cobalt Shipping is listed on the fictional Meridian restricted supplier register."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Aster Holdings",
+            "relation": "ACQUIRED_STAKE_IN",
+            "object": "Brindle Logistics",
+            "source": "corporate_01.txt",
+            "page": 1,
+            "evidence": "Aster Holdings acquired a 70% stake in Brindle Logistics"
+          },
+          {
+            "subject": "Brindle Logistics",
+            "relation": "CONTRACTS_MARITIME_TRANSPORT_TO",
+            "object": "Cobalt Shipping",
+            "source": "corporate_02.txt",
+            "page": 1,
+            "evidence": "Brindle Logistics contracts maritime transport to Cobalt Shipping."
+          },
+          {
+            "subject": "Aster Holdings",
+            "relation": "ACQUISITION_YEAR",
+            "object": "2025",
+            "source": "corporate_01.txt",
+            "page": 1,
+            "evidence": "in 2025"
+          },
+          {
+            "subject": "Aster Holdings",
+            "relation": "HAS_HEADQUARTERS_IN",
+            "object": "Northport",
+            "source": "corporate_04.txt",
+            "page": 1,
+            "evidence": "Aster Holdings maintains its headquarters in Northport."
+          },
+          {
+            "subject": "Cobalt Shipping",
+            "relation": "LISTED_ON",
+            "object": "Meridian restricted supplier register",
+            "source": "corporate_03.txt",
+            "page": 1,
+            "evidence": "Cobalt Shipping is listed on the fictional Meridian restricted supplier register."
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_05.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_04.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_03.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 0.558,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q011",
+    "category": "single_hop",
+    "domain": "finance",
+    "question": "What capital ratio did Garnet Bank report?",
+    "reference_answer": "14 percent",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "Garnet Bank reported a capital ratio of 14 percent [finance_04.txt, p.1].",
+    "exact_match": 0.0,
+    "token_f1": 0.4,
+    "approved": true,
+    "abstained": false,
+    "retries": 0,
+    "latency_s": 0.483,
+    "faithfulness": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "total_claims": 1,
+    "supported_claims": 1,
+    "unsupported_claims": 0,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 0.25,
+    "retrieved_sources": 4,
+    "required_sources": 1,
+    "matched_sources": 1,
+    "raw_result": {
+      "question": "What capital ratio did Garnet Bank report?",
+      "answer": "Garnet Bank reported a capital ratio of 14 percent [finance_04.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 0,
+      "audits": [
+        {
+          "claim": "Garnet Bank reported a capital ratio of 14 percent",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Garnet Bank reported a capital ratio of 14 percent [finance_04.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Garnet Bank reported a capital ratio of 14 percent",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "finance_04.txt",
+            "page": 1,
+            "text": "Garnet Bank reported a capital ratio of 14 percent."
+          },
+          {
+            "doc_id": "finance_01.txt",
+            "page": 1,
+            "text": "Garnet Bank issued bond GB-42 with a principal of 20 million credits."
+          },
+          {
+            "doc_id": "corporate_01.txt",
+            "page": 1,
+            "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+          },
+          {
+            "doc_id": "finance_02.txt",
+            "page": 1,
+            "text": "Bond GB-42 is guaranteed by Harbor Assurance."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Garnet Bank",
+            "relation": "REPORTED_CAPITAL_RATIO",
+            "object": "14 percent",
+            "source": "finance_04.txt",
+            "page": 1,
+            "evidence": "Garnet Bank reported a capital ratio of 14 percent."
+          },
+          {
+            "subject": "Garnet Bank",
+            "relation": "ISSUED",
+            "object": "bond GB-42",
+            "source": "finance_01.txt",
+            "page": 1,
+            "evidence": "Garnet Bank issued bond GB-42"
+          },
+          {
+            "subject": "bond GB-42",
+            "relation": "HAS_PRINCIPAL",
+            "object": "20 million credits",
+            "source": "finance_01.txt",
+            "page": 1,
+            "evidence": "principal of 20 million credits"
+          },
+          {
+            "subject": "Bond GB-42",
+            "relation": "GUARANTEED_BY",
+            "object": "Harbor Assurance",
+            "source": "finance_02.txt",
+            "page": 1,
+            "evidence": "Bond GB-42 is guaranteed by Harbor Assurance."
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "finance_04.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_02.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 0.483,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q012",
+    "category": "single_hop",
+    "domain": "finance",
+    "question": "When does IC-19 mature?",
+    "reference_answer": "June 2029",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "Bond IC-19 matures in June 2029 [finance_06.txt, p.1].",
+    "exact_match": 0.0,
+    "token_f1": 0.5,
+    "approved": true,
+    "abstained": false,
+    "retries": 0,
+    "latency_s": 0.443,
+    "faithfulness": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "total_claims": 1,
+    "supported_claims": 1,
+    "unsupported_claims": 0,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 0.3333333333333333,
+    "retrieved_sources": 3,
+    "required_sources": 1,
+    "matched_sources": 1,
+    "raw_result": {
+      "question": "When does IC-19 mature?",
+      "answer": "Bond IC-19 matures in June 2029 [finance_06.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 0,
+      "audits": [
+        {
+          "claim": "Bond IC-19 matures in June 2029",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Bond IC-19 matures in June 2029 [finance_06.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Bond IC-19 matures in June 2029",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "finance_06.txt",
+            "page": 1,
+            "text": "Bond IC-19 matures in June 2029."
+          },
+          {
+            "doc_id": "finance_05.txt",
+            "page": 1,
+            "text": "Indigo Credit issued bond IC-19 with a principal of 8 million credits."
+          },
+          {
+            "doc_id": "corporate_01.txt",
+            "page": 1,
+            "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+          }
+        ],
+        "triplets": []
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "finance_06.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_05.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 0.443,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q013",
+    "category": "two_hop",
+    "domain": "finance",
+    "question": "Who guarantees the bond issued by Garnet Bank?",
+    "reference_answer": "Harbor Assurance",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "Harbor Assurance guarantees the bond issued by Garnet Bank [finance_02.txt, p.1].",
+    "exact_match": 0.0,
+    "token_f1": 0.4,
+    "approved": true,
+    "abstained": false,
+    "retries": 0,
+    "latency_s": 0.458,
+    "faithfulness": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "total_claims": 1,
+    "supported_claims": 1,
+    "unsupported_claims": 0,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 0.6666666666666666,
+    "retrieved_sources": 3,
+    "required_sources": 2,
+    "matched_sources": 2,
+    "raw_result": {
+      "question": "Who guarantees the bond issued by Garnet Bank?",
+      "answer": "Harbor Assurance guarantees the bond issued by Garnet Bank [finance_02.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 0,
+      "audits": [
+        {
+          "claim": "Harbor Assurance guarantees the bond issued by Garnet Bank",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Harbor Assurance guarantees the bond issued by Garnet Bank [finance_02.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Harbor Assurance guarantees the bond issued by Garnet Bank",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "finance_01.txt",
+            "page": 1,
+            "text": "Garnet Bank issued bond GB-42 with a principal of 20 million credits."
+          },
+          {
+            "doc_id": "finance_04.txt",
+            "page": 1,
+            "text": "Garnet Bank reported a capital ratio of 14 percent."
+          },
+          {
+            "doc_id": "finance_02.txt",
+            "page": 1,
+            "text": "Bond GB-42 is guaranteed by Harbor Assurance."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Garnet Bank",
+            "relation": "ISSUED",
+            "object": "bond GB-42",
+            "source": "finance_01.txt",
+            "page": 1,
+            "evidence": "Garnet Bank issued bond GB-42"
+          },
+          {
+            "subject": "Garnet Bank",
+            "relation": "REPORTED_CAPITAL_RATIO",
+            "object": "14 percent",
+            "source": "finance_04.txt",
+            "page": 1,
+            "evidence": "Garnet Bank reported a capital ratio of 14 percent."
+          },
+          {
+            "subject": "Bond GB-42",
+            "relation": "GUARANTEED_BY",
+            "object": "Harbor Assurance",
+            "source": "finance_02.txt",
+            "page": 1,
+            "evidence": "Bond GB-42 is guaranteed by Harbor Assurance."
+          },
+          {
+            "subject": "bond GB-42",
+            "relation": "HAS_PRINCIPAL",
+            "object": "20 million credits",
+            "source": "finance_01.txt",
+            "page": 1,
+            "evidence": "principal of 20 million credits"
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "finance_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_04.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_02.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 0.458,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q014",
+    "category": "two_hop",
+    "domain": "finance",
+    "question": "When does the bond issued by Indigo Credit mature?",
+    "reference_answer": "June 2029",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "The bond issued by Indigo Credit, identified as IC-19 [finance_05.txt, p.1], matures in June 2029 [finance_06.txt, p.1].",
+    "exact_match": 0.0,
+    "token_f1": 0.2857142857142857,
+    "approved": true,
+    "abstained": false,
+    "retries": 0,
+    "latency_s": 0.568,
+    "faithfulness": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "total_claims": 2,
+    "supported_claims": 2,
+    "unsupported_claims": 0,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 0.5,
+    "retrieved_sources": 4,
+    "required_sources": 2,
+    "matched_sources": 2,
+    "raw_result": {
+      "question": "When does the bond issued by Indigo Credit mature?",
+      "answer": "The bond issued by Indigo Credit, identified as IC-19 [finance_05.txt, p.1], matures in June 2029 [finance_06.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 0,
+      "audits": [
+        {
+          "claim": "Indigo Credit issued bond IC-19",
+          "supported": true,
+          "score": 1.0
+        },
+        {
+          "claim": "Bond IC-19 matures in June 2029",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "The bond issued by Indigo Credit, identified as IC-19 [finance_05.txt, p.1], matures in June 2029 [finance_06.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Indigo Credit issued bond IC-19",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "Bond IC-19 matures in June 2029",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "finance_05.txt",
+            "page": 1,
+            "text": "Indigo Credit issued bond IC-19 with a principal of 8 million credits."
+          },
+          {
+            "doc_id": "finance_02.txt",
+            "page": 1,
+            "text": "Bond GB-42 is guaranteed by Harbor Assurance."
+          },
+          {
+            "doc_id": "finance_01.txt",
+            "page": 1,
+            "text": "Garnet Bank issued bond GB-42 with a principal of 20 million credits."
+          },
+          {
+            "doc_id": "finance_06.txt",
+            "page": 1,
+            "text": "Bond IC-19 matures in June 2029."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Indigo Credit",
+            "relation": "ISSUED",
+            "object": "bond IC-19",
+            "source": "finance_05.txt",
+            "page": 1,
+            "evidence": "Indigo Credit issued bond IC-19"
+          },
+          {
+            "subject": "bond IC-19",
+            "relation": "HAS_PRINCIPAL",
+            "object": "8 million credits",
+            "source": "finance_05.txt",
+            "page": 1,
+            "evidence": "principal of 8 million credits"
+          },
+          {
+            "subject": "Bond IC-19",
+            "relation": "MATURITY_DATE",
+            "object": "June 2029",
+            "source": "finance_06.txt",
+            "page": 1,
+            "evidence": "Bond IC-19 matures in June 2029."
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "finance_05.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_06.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 0.568,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q015",
+    "category": "two_hop",
+    "domain": "finance",
+    "question": "Which bond principal is backed by Harbor Assurance?",
+    "reference_answer": "20 million credits",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "The bond principal backed by Harbor Assurance is 20 million credits [finance_01.txt, p.1]. This is because Bond GB-42 is guaranteed by Harbor Assurance [finance_02.txt, p.1], and Bond GB-42 has a principal of 20 million credits [finance_01.txt, p.1].",
+    "exact_match": 0.0,
+    "token_f1": 0.1875,
+    "approved": true,
+    "abstained": false,
+    "retries": 0,
+    "latency_s": 1.017,
+    "faithfulness": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "total_claims": 3,
+    "supported_claims": 3,
+    "unsupported_claims": 0,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 0.6666666666666666,
+    "retrieved_sources": 3,
+    "required_sources": 2,
+    "matched_sources": 2,
+    "raw_result": {
+      "question": "Which bond principal is backed by Harbor Assurance?",
+      "answer": "The bond principal backed by Harbor Assurance is 20 million credits [finance_01.txt, p.1]. This is because Bond GB-42 is guaranteed by Harbor Assurance [finance_02.txt, p.1], and Bond GB-42 has a principal of 20 million credits [finance_01.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 0,
+      "audits": [
+        {
+          "claim": "The bond principal backed by Harbor Assurance is 20 million credits",
+          "supported": true,
+          "score": 1.0
+        },
+        {
+          "claim": "Bond GB-42 is guaranteed by Harbor Assurance",
+          "supported": true,
+          "score": 1.0
+        },
+        {
+          "claim": "Bond GB-42 has a principal of 20 million credits",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "The bond principal backed by Harbor Assurance is 20 million credits [finance_01.txt, p.1]. This is because Bond GB-42 is guaranteed by Harbor Assurance [finance_02.txt, p.1], and Bond GB-42 has a principal of 20 million credits [finance_01.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "The bond principal backed by Harbor Assurance is 20 million credits",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "Bond GB-42 is guaranteed by Harbor Assurance",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "Bond GB-42 has a principal of 20 million credits",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "finance_02.txt",
+            "page": 1,
+            "text": "Bond GB-42 is guaranteed by Harbor Assurance."
+          },
+          {
+            "doc_id": "finance_03.txt",
+            "page": 1,
+            "text": "Harbor Assurance is supervised by the fictional Lumen Financial Authority."
+          },
+          {
+            "doc_id": "finance_01.txt",
+            "page": 1,
+            "text": "Garnet Bank issued bond GB-42 with a principal of 20 million credits."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Bond GB-42",
+            "relation": "GUARANTEED_BY",
+            "object": "Harbor Assurance",
+            "source": "finance_02.txt",
+            "page": 1,
+            "evidence": "Bond GB-42 is guaranteed by Harbor Assurance."
+          },
+          {
+            "subject": "Harbor Assurance",
+            "relation": "SUPERVISED_BY",
+            "object": "Lumen Financial Authority",
+            "source": "finance_03.txt",
+            "page": 1,
+            "evidence": "Harbor Assurance is supervised by the fictional Lumen Financial Authority."
+          },
+          {
+            "subject": "bond GB-42",
+            "relation": "HAS_PRINCIPAL",
+            "object": "20 million credits",
+            "source": "finance_01.txt",
+            "page": 1,
+            "evidence": "principal of 20 million credits"
+          },
+          {
+            "subject": "Garnet Bank",
+            "relation": "ISSUED",
+            "object": "bond GB-42",
+            "source": "finance_01.txt",
+            "page": 1,
+            "evidence": "Garnet Bank issued bond GB-42"
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "finance_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_03.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_01.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 1.017,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q016",
+    "category": "three_hop",
+    "domain": "finance",
+    "question": "Which authority supervises the guarantor of Garnet Bank’s bond?",
+    "reference_answer": "Lumen Financial Authority",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "The Lumen Financial Authority supervises the guarantor of Garnet Bank’s bond.\n\n1. Garnet Bank issued bond GB-42 [finance_01.txt, p.1].\n2. Bond GB-42 is guaranteed by Harbor Assurance [finance_02.txt, p.1].\n3. Harbor Assurance is supervised by the fictional Lumen Financial Authority [finance_03.txt, p.1].",
+    "exact_match": 0.0,
+    "token_f1": 0.16666666666666669,
+    "approved": true,
+    "abstained": false,
+    "retries": 0,
+    "latency_s": 0.698,
+    "faithfulness": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "total_claims": 3,
+    "supported_claims": 3,
+    "unsupported_claims": 0,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 0.75,
+    "retrieved_sources": 4,
+    "required_sources": 3,
+    "matched_sources": 3,
+    "raw_result": {
+      "question": "Which authority supervises the guarantor of Garnet Bank’s bond?",
+      "answer": "The Lumen Financial Authority supervises the guarantor of Garnet Bank’s bond.\n\n1. Garnet Bank issued bond GB-42 [finance_01.txt, p.1].\n2. Bond GB-42 is guaranteed by Harbor Assurance [finance_02.txt, p.1].\n3. Harbor Assurance is supervised by the fictional Lumen Financial Authority [finance_03.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 0,
+      "audits": [
+        {
+          "claim": "Garnet Bank issued bond GB-42",
+          "supported": true,
+          "score": 1.0
+        },
+        {
+          "claim": "Bond GB-42 is guaranteed by Harbor Assurance",
+          "supported": true,
+          "score": 1.0
+        },
+        {
+          "claim": "Harbor Assurance is supervised by the fictional Lumen Financial Authority",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "The Lumen Financial Authority supervises the guarantor of Garnet Bank’s bond.\n\n1. Garnet Bank issued bond GB-42 [finance_01.txt, p.1].\n2. Bond GB-42 is guaranteed by Harbor Assurance [finance_02.txt, p.1].\n3. Harbor Assurance is supervised by the fictional Lumen Financial Authority [finance_03.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Garnet Bank issued bond GB-42",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "Bond GB-42 is guaranteed by Harbor Assurance",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "Harbor Assurance is supervised by the fictional Lumen Financial Authority",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "finance_01.txt",
+            "page": 1,
+            "text": "Garnet Bank issued bond GB-42 with a principal of 20 million credits."
+          },
+          {
+            "doc_id": "finance_04.txt",
+            "page": 1,
+            "text": "Garnet Bank reported a capital ratio of 14 percent."
+          },
+          {
+            "doc_id": "finance_03.txt",
+            "page": 1,
+            "text": "Harbor Assurance is supervised by the fictional Lumen Financial Authority."
+          },
+          {
+            "doc_id": "finance_02.txt",
+            "page": 1,
+            "text": "Bond GB-42 is guaranteed by Harbor Assurance."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Garnet Bank",
+            "relation": "ISSUED",
+            "object": "bond GB-42",
+            "source": "finance_01.txt",
+            "page": 1,
+            "evidence": "Garnet Bank issued bond GB-42"
+          },
+          {
+            "subject": "Garnet Bank",
+            "relation": "REPORTED_CAPITAL_RATIO",
+            "object": "14 percent",
+            "source": "finance_04.txt",
+            "page": 1,
+            "evidence": "Garnet Bank reported a capital ratio of 14 percent."
+          },
+          {
+            "subject": "bond GB-42",
+            "relation": "HAS_PRINCIPAL",
+            "object": "20 million credits",
+            "source": "finance_01.txt",
+            "page": 1,
+            "evidence": "principal of 20 million credits"
+          },
+          {
+            "subject": "Bond GB-42",
+            "relation": "GUARANTEED_BY",
+            "object": "Harbor Assurance",
+            "source": "finance_02.txt",
+            "page": 1,
+            "evidence": "Bond GB-42 is guaranteed by Harbor Assurance."
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "finance_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_04.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_03.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_02.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 0.698,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q017",
+    "category": "three_hop",
+    "domain": "finance",
+    "question": "Which bank issued the bond guaranteed by an institution supervised by Lumen Financial Authority?",
+    "reference_answer": "Garnet Bank",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "Garnet Bank issued the bond guaranteed by an institution supervised by Lumen Financial Authority.\n\n1. Harbor Assurance is supervised by the fictional Lumen Financial Authority [finance_03.txt, p.1].\n2. Bond GB-42 is guaranteed by Harbor Assurance [finance_02.txt, p.1].\n3. Garnet Bank issued bond GB-42 [finance_01.txt, p.1].",
+    "exact_match": 0.0,
+    "token_f1": 0.10526315789473684,
+    "approved": true,
+    "abstained": false,
+    "retries": 0,
+    "latency_s": 0.617,
+    "faithfulness": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "total_claims": 1,
+    "supported_claims": 1,
+    "unsupported_claims": 0,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 1.0,
+    "retrieved_sources": 3,
+    "required_sources": 3,
+    "matched_sources": 3,
+    "raw_result": {
+      "question": "Which bank issued the bond guaranteed by an institution supervised by Lumen Financial Authority?",
+      "answer": "Garnet Bank issued the bond guaranteed by an institution supervised by Lumen Financial Authority.\n\n1. Harbor Assurance is supervised by the fictional Lumen Financial Authority [finance_03.txt, p.1].\n2. Bond GB-42 is guaranteed by Harbor Assurance [finance_02.txt, p.1].\n3. Garnet Bank issued bond GB-42 [finance_01.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 0,
+      "audits": [
+        {
+          "claim": "Garnet Bank issued the bond guaranteed by an institution supervised by Lumen Financial Authority.",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Garnet Bank issued the bond guaranteed by an institution supervised by Lumen Financial Authority.\n\n1. Harbor Assurance is supervised by the fictional Lumen Financial Authority [finance_03.txt, p.1].\n2. Bond GB-42 is guaranteed by Harbor Assurance [finance_02.txt, p.1].\n3. Garnet Bank issued bond GB-42 [finance_01.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Garnet Bank issued the bond guaranteed by an institution supervised by Lumen Financial Authority.",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "finance_03.txt",
+            "page": 1,
+            "text": "Harbor Assurance is supervised by the fictional Lumen Financial Authority."
+          },
+          {
+            "doc_id": "finance_02.txt",
+            "page": 1,
+            "text": "Bond GB-42 is guaranteed by Harbor Assurance."
+          },
+          {
+            "doc_id": "finance_01.txt",
+            "page": 1,
+            "text": "Garnet Bank issued bond GB-42 with a principal of 20 million credits."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Harbor Assurance",
+            "relation": "SUPERVISED_BY",
+            "object": "Lumen Financial Authority",
+            "source": "finance_03.txt",
+            "page": 1,
+            "evidence": "Harbor Assurance is supervised by the fictional Lumen Financial Authority."
+          },
+          {
+            "subject": "Bond GB-42",
+            "relation": "GUARANTEED_BY",
+            "object": "Harbor Assurance",
+            "source": "finance_02.txt",
+            "page": 1,
+            "evidence": "Bond GB-42 is guaranteed by Harbor Assurance."
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "finance_03.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_01.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 0.617,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q018",
+    "category": "unanswerable",
+    "domain": "finance",
+    "question": "What is the coupon rate of GB-42?",
+    "reference_answer": "Insufficient verified evidence to answer.",
+    "answerable": false,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "Insufficient verified evidence to answer.",
+    "exact_match": 1.0,
+    "token_f1": 1.0,
+    "approved": false,
+    "abstained": true,
+    "retries": 0,
+    "latency_s": 0.219,
+    "faithfulness": null,
+    "unsupported_claim_rate": null,
+    "total_claims": 0,
+    "supported_claims": 0,
+    "unsupported_claims": 0,
+    "retrieval_recall": null,
+    "retrieval_precision": null,
+    "retrieved_sources": 3,
+    "required_sources": 0,
+    "matched_sources": 0,
+    "raw_result": {
+      "question": "What is the coupon rate of GB-42?",
+      "answer": "Insufficient verified evidence to answer.",
+      "faithfulness": null,
+      "approved": false,
+      "abstained": true,
+      "abstention_reason": "insufficient_evidence",
+      "retries": 0,
+      "audits": [],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Insufficient verified evidence to answer.",
+          "faithfulness": null,
+          "audits": [],
+          "verification_error": false,
+          "explicit_abstention": true
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "finance_02.txt",
+            "page": 1,
+            "text": "Bond GB-42 is guaranteed by Harbor Assurance."
+          },
+          {
+            "doc_id": "finance_01.txt",
+            "page": 1,
+            "text": "Garnet Bank issued bond GB-42 with a principal of 20 million credits."
+          },
+          {
+            "doc_id": "logistics_03.txt",
+            "page": 1,
+            "text": "The Tern distribution warehouse is located in Umber Port."
+          }
+        ],
+        "triplets": []
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "finance_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "logistics_03.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 0.219,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q019",
+    "category": "unanswerable",
+    "domain": "finance",
+    "question": "What is Indigo Credit’s capital ratio?",
+    "reference_answer": "Insufficient verified evidence to answer.",
+    "answerable": false,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "Insufficient verified evidence to answer.",
+    "exact_match": 1.0,
+    "token_f1": 1.0,
+    "approved": false,
+    "abstained": true,
+    "retries": 0,
+    "latency_s": 2.304,
+    "faithfulness": null,
+    "unsupported_claim_rate": null,
+    "total_claims": 0,
+    "supported_claims": 0,
+    "unsupported_claims": 0,
+    "retrieval_recall": null,
+    "retrieval_precision": null,
+    "retrieved_sources": 4,
+    "required_sources": 0,
+    "matched_sources": 0,
+    "raw_result": {
+      "question": "What is Indigo Credit’s capital ratio?",
+      "answer": "Insufficient verified evidence to answer.",
+      "faithfulness": null,
+      "approved": false,
+      "abstained": true,
+      "abstention_reason": "insufficient_evidence",
+      "retries": 0,
+      "audits": [],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Insufficient verified evidence to answer.",
+          "faithfulness": null,
+          "audits": [],
+          "verification_error": false,
+          "explicit_abstention": true
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "finance_04.txt",
+            "page": 1,
+            "text": "Garnet Bank reported a capital ratio of 14 percent."
+          },
+          {
+            "doc_id": "finance_05.txt",
+            "page": 1,
+            "text": "Indigo Credit issued bond IC-19 with a principal of 8 million credits."
+          },
+          {
+            "doc_id": "finance_02.txt",
+            "page": 1,
+            "text": "Bond GB-42 is guaranteed by Harbor Assurance."
+          },
+          {
+            "doc_id": "finance_06.txt",
+            "page": 1,
+            "text": "Bond IC-19 matures in June 2029."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Indigo Credit",
+            "relation": "ISSUED",
+            "object": "bond IC-19",
+            "source": "finance_05.txt",
+            "page": 1,
+            "evidence": "Indigo Credit issued bond IC-19"
+          },
+          {
+            "subject": "bond IC-19",
+            "relation": "HAS_PRINCIPAL",
+            "object": "8 million credits",
+            "source": "finance_05.txt",
+            "page": 1,
+            "evidence": "principal of 8 million credits"
+          },
+          {
+            "subject": "Bond IC-19",
+            "relation": "MATURITY_DATE",
+            "object": "June 2029",
+            "source": "finance_06.txt",
+            "page": 1,
+            "evidence": "Bond IC-19 matures in June 2029."
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "finance_04.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_05.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_06.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 2.304,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q020",
+    "category": "misleading_premise",
+    "domain": "finance",
+    "question": "Does IC-19 mature in June 2030?",
+    "reference_answer": "No, June 2029.",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "No, bond IC-19 matures in June 2029 [finance_06.txt, p.1].",
+    "exact_match": 0.0,
+    "token_f1": 0.6,
+    "approved": true,
+    "abstained": false,
+    "retries": 0,
+    "latency_s": 4.675,
+    "faithfulness": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "total_claims": 1,
+    "supported_claims": 1,
+    "unsupported_claims": 0,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 0.3333333333333333,
+    "retrieved_sources": 3,
+    "required_sources": 1,
+    "matched_sources": 1,
+    "raw_result": {
+      "question": "Does IC-19 mature in June 2030?",
+      "answer": "No, bond IC-19 matures in June 2029 [finance_06.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 0,
+      "audits": [
+        {
+          "claim": "Bond IC-19 matures in June 2029",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "No, bond IC-19 matures in June 2029 [finance_06.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Bond IC-19 matures in June 2029",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "finance_06.txt",
+            "page": 1,
+            "text": "Bond IC-19 matures in June 2029."
+          },
+          {
+            "doc_id": "finance_05.txt",
+            "page": 1,
+            "text": "Indigo Credit issued bond IC-19 with a principal of 8 million credits."
+          },
+          {
+            "doc_id": "corporate_01.txt",
+            "page": 1,
+            "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+          }
+        ],
+        "triplets": []
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "finance_06.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_05.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 4.675,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q021",
+    "category": "single_hop",
+    "domain": "science",
+    "question": "When did Juniper Laboratory publish its evaluation?",
+    "reference_answer": "2025",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "Juniper Laboratory published its evaluation in 2025 [science_04.txt, p.1].",
+    "exact_match": 0.0,
+    "token_f1": 0.25,
+    "approved": true,
+    "abstained": false,
+    "retries": 0,
+    "latency_s": 4.675,
+    "faithfulness": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "total_claims": 1,
+    "supported_claims": 1,
+    "unsupported_claims": 0,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 0.2,
+    "retrieved_sources": 5,
+    "required_sources": 1,
+    "matched_sources": 1,
+    "raw_result": {
+      "question": "When did Juniper Laboratory publish its evaluation?",
+      "answer": "Juniper Laboratory published its evaluation in 2025 [science_04.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 0,
+      "audits": [
+        {
+          "claim": "Juniper Laboratory published its evaluation in 2025",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Juniper Laboratory published its evaluation in 2025 [science_04.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Juniper Laboratory published its evaluation in 2025",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "science_04.txt",
+            "page": 1,
+            "text": "Juniper Laboratory published its evaluation in 2025."
+          },
+          {
+            "doc_id": "science_01.txt",
+            "page": 1,
+            "text": "Juniper Laboratory developed Project Kestrel."
+          },
+          {
+            "doc_id": "corporate_04.txt",
+            "page": 1,
+            "text": "Aster Holdings maintains its headquarters in Northport."
+          },
+          {
+            "doc_id": "corporate_01.txt",
+            "page": 1,
+            "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+          },
+          {
+            "doc_id": "science_02.txt",
+            "page": 1,
+            "text": "Project Kestrel uses the Mosaic inference engine."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Juniper Laboratory",
+            "relation": "PUBLISHED",
+            "object": "evaluation",
+            "source": "science_04.txt",
+            "page": 1,
+            "evidence": "Juniper Laboratory published its evaluation"
+          },
+          {
+            "subject": "Juniper Laboratory",
+            "relation": "DEVELOPED",
+            "object": "Project Kestrel",
+            "source": "science_01.txt",
+            "page": 1,
+            "evidence": "Juniper Laboratory developed Project Kestrel."
+          },
+          {
+            "subject": "evaluation",
+            "relation": "PUBLISHED_IN",
+            "object": "2025",
+            "source": "science_04.txt",
+            "page": 1,
+            "evidence": "published its evaluation in 2025"
+          },
+          {
+            "subject": "Aster Holdings",
+            "relation": "ACQUISITION_YEAR",
+            "object": "2025",
+            "source": "corporate_01.txt",
+            "page": 1,
+            "evidence": "in 2025"
+          },
+          {
+            "subject": "Project Kestrel",
+            "relation": "USES",
+            "object": "Mosaic inference engine",
+            "source": "science_02.txt",
+            "page": 1,
+            "evidence": "Project Kestrel uses the Mosaic inference engine."
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "science_04.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "science_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_04.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "science_02.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 4.675,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q022",
+    "category": "single_hop",
+    "domain": "science",
+    "question": "Who developed Project Pollen?",
+    "reference_answer": "Orchid Institute",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "Orchid Institute developed Project Pollen [science_05.txt, p.1].",
+    "exact_match": 0.0,
+    "token_f1": 0.5714285714285715,
+    "approved": true,
+    "abstained": false,
+    "retries": 0,
+    "latency_s": 4.634,
+    "faithfulness": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "total_claims": 1,
+    "supported_claims": 1,
+    "unsupported_claims": 0,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 0.3333333333333333,
+    "retrieved_sources": 3,
+    "required_sources": 1,
+    "matched_sources": 1,
+    "raw_result": {
+      "question": "Who developed Project Pollen?",
+      "answer": "Orchid Institute developed Project Pollen [science_05.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 0,
+      "audits": [
+        {
+          "claim": "Orchid Institute developed Project Pollen",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Orchid Institute developed Project Pollen [science_05.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Orchid Institute developed Project Pollen",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "science_05.txt",
+            "page": 1,
+            "text": "Orchid Institute developed Project Pollen."
+          },
+          {
+            "doc_id": "science_01.txt",
+            "page": 1,
+            "text": "Juniper Laboratory developed Project Kestrel."
+          },
+          {
+            "doc_id": "science_06.txt",
+            "page": 1,
+            "text": "Project Pollen uses the Quartz simulation engine."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Orchid Institute",
+            "relation": "DEVELOPED",
+            "object": "Project Pollen",
+            "source": "science_05.txt",
+            "page": 1,
+            "evidence": "Orchid Institute developed Project Pollen."
+          },
+          {
+            "subject": "Project Pollen",
+            "relation": "USES",
+            "object": "Quartz simulation engine",
+            "source": "science_06.txt",
+            "page": 1,
+            "evidence": "Project Pollen uses the Quartz simulation engine."
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "science_05.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "science_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "science_06.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 4.634,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q023",
+    "category": "two_hop",
+    "domain": "science",
+    "question": "Which inference engine does the project developed by Juniper use?",
+    "reference_answer": "Mosaic inference engine",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "Insufficient verified evidence to answer.",
+    "exact_match": 0.0,
+    "token_f1": 0.0,
+    "approved": false,
+    "abstained": true,
+    "retries": 2,
+    "latency_s": 14.403,
+    "faithfulness": null,
+    "unsupported_claim_rate": null,
+    "total_claims": 0,
+    "supported_claims": 0,
+    "unsupported_claims": 0,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 0.6666666666666666,
+    "retrieved_sources": 3,
+    "required_sources": 2,
+    "matched_sources": 2,
+    "raw_result": {
+      "question": "Which inference engine does the project developed by Juniper use?",
+      "answer": "Insufficient verified evidence to answer.",
+      "faithfulness": null,
+      "approved": false,
+      "abstained": true,
+      "abstention_reason": "retry_limit",
+      "retries": 2,
+      "audits": [],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "The project developed by Juniper Laboratory is Project Kestrel [science_01.txt, p.1]. Project Kestrel uses the Mosaic inference engine [science_02.txt, p.1].\n\nAnswer: Mosaic",
+          "faithfulness": 0.6667,
+          "audits": [
+            {
+              "claim": "Juniper Laboratory developed Project Kestrel",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "Project Kestrel uses the Mosaic inference engine",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The answer is Mosaic",
+              "supported": false,
+              "score": 0.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        },
+        {
+          "attempt": 1,
+          "draft": "The project developed by Juniper Laboratory is Project Kestrel [science_01.txt, p.1]. Project Kestrel uses the Mosaic inference engine [science_02.txt, p.1].\n\nAnswer: Mosaic",
+          "faithfulness": 0.6667,
+          "audits": [
+            {
+              "claim": "Juniper Laboratory developed Project Kestrel",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "Project Kestrel uses the Mosaic inference engine",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The answer is Mosaic",
+              "supported": false,
+              "score": 0.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        },
+        {
+          "attempt": 2,
+          "draft": "The project developed by Juniper Laboratory is Project Kestrel [science_01.txt, p.1]. Project Kestrel uses the Mosaic inference engine [science_02.txt, p.1].\n\nAnswer: Mosaic",
+          "faithfulness": 0.6667,
+          "audits": [
+            {
+              "claim": "Juniper Laboratory developed Project Kestrel",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "Project Kestrel uses the Mosaic inference engine",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The answer is Mosaic",
+              "supported": false,
+              "score": 0.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [
+        {
+          "retry": 1,
+          "queries": [
+            "The answer is Mosaic"
+          ],
+          "added_chunks": 0,
+          "added_triplets": 0
+        },
+        {
+          "retry": 2,
+          "queries": [
+            "The answer is Mosaic"
+          ],
+          "added_chunks": 0,
+          "added_triplets": 0
+        }
+      ],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "science_01.txt",
+            "page": 1,
+            "text": "Juniper Laboratory developed Project Kestrel."
+          },
+          {
+            "doc_id": "science_02.txt",
+            "page": 1,
+            "text": "Project Kestrel uses the Mosaic inference engine."
+          },
+          {
+            "doc_id": "science_03.txt",
+            "page": 1,
+            "text": "The Mosaic inference engine runs on the Nimbus accelerator."
+          }
+        ],
+        "triplets": []
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "science_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "science_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "science_03.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 14.403,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q024",
+    "category": "two_hop",
+    "domain": "science",
+    "question": "Which simulation engine does Orchid’s project use?",
+    "reference_answer": "Quartz simulation engine",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "Orchid’s project, Project Pollen, uses the Quartz simulation engine [science_05.txt, p.1] [science_06.txt, p.1].",
+    "exact_match": 0.0,
+    "token_f1": 0.5454545454545454,
+    "approved": true,
+    "abstained": false,
+    "retries": 0,
+    "latency_s": 4.718,
+    "faithfulness": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "total_claims": 2,
+    "supported_claims": 2,
+    "unsupported_claims": 0,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 0.6666666666666666,
+    "retrieved_sources": 3,
+    "required_sources": 2,
+    "matched_sources": 2,
+    "raw_result": {
+      "question": "Which simulation engine does Orchid’s project use?",
+      "answer": "Orchid’s project, Project Pollen, uses the Quartz simulation engine [science_05.txt, p.1] [science_06.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 0,
+      "audits": [
+        {
+          "claim": "Orchid developed Project Pollen",
+          "supported": true,
+          "score": 1.0
+        },
+        {
+          "claim": "Project Pollen uses the Quartz simulation engine",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Orchid’s project, Project Pollen, uses the Quartz simulation engine [science_05.txt, p.1] [science_06.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Orchid developed Project Pollen",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "Project Pollen uses the Quartz simulation engine",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "science_06.txt",
+            "page": 1,
+            "text": "Project Pollen uses the Quartz simulation engine."
+          },
+          {
+            "doc_id": "science_05.txt",
+            "page": 1,
+            "text": "Orchid Institute developed Project Pollen."
+          },
+          {
+            "doc_id": "science_02.txt",
+            "page": 1,
+            "text": "Project Kestrel uses the Mosaic inference engine."
+          }
+        ],
+        "triplets": []
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "science_06.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "science_05.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "science_02.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 4.718,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q025",
+    "category": "two_hop",
+    "domain": "science",
+    "question": "Which project uses an engine running on Nimbus?",
+    "reference_answer": "Project Kestrel",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "Project Kestrel uses the Mosaic inference engine [science_02.txt, p.1], and the Mosaic inference engine runs on the Nimbus accelerator [science_03.txt, p.1].",
+    "exact_match": 0.0,
+    "token_f1": 0.25,
+    "approved": true,
+    "abstained": false,
+    "retries": 0,
+    "latency_s": 4.743,
+    "faithfulness": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "total_claims": 2,
+    "supported_claims": 2,
+    "unsupported_claims": 0,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 0.6666666666666666,
+    "retrieved_sources": 3,
+    "required_sources": 2,
+    "matched_sources": 2,
+    "raw_result": {
+      "question": "Which project uses an engine running on Nimbus?",
+      "answer": "Project Kestrel uses the Mosaic inference engine [science_02.txt, p.1], and the Mosaic inference engine runs on the Nimbus accelerator [science_03.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 0,
+      "audits": [
+        {
+          "claim": "Project Kestrel uses the Mosaic inference engine",
+          "supported": true,
+          "score": 1.0
+        },
+        {
+          "claim": "The Mosaic inference engine runs on the Nimbus accelerator",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Project Kestrel uses the Mosaic inference engine [science_02.txt, p.1], and the Mosaic inference engine runs on the Nimbus accelerator [science_03.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Project Kestrel uses the Mosaic inference engine",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The Mosaic inference engine runs on the Nimbus accelerator",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "science_03.txt",
+            "page": 1,
+            "text": "The Mosaic inference engine runs on the Nimbus accelerator."
+          },
+          {
+            "doc_id": "science_02.txt",
+            "page": 1,
+            "text": "Project Kestrel uses the Mosaic inference engine."
+          },
+          {
+            "doc_id": "science_06.txt",
+            "page": 1,
+            "text": "Project Pollen uses the Quartz simulation engine."
+          }
+        ],
+        "triplets": []
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "science_03.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "science_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "science_06.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 4.743,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q026",
+    "category": "three_hop",
+    "domain": "science",
+    "question": "Which accelerator supports the inference engine of Juniper’s project?",
+    "reference_answer": "Nimbus accelerator",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "The Mosaic inference engine runs on the Nimbus accelerator [science_03.txt, p.1]. Project Kestrel uses the Mosaic inference engine [science_02.txt, p.1]. Juniper Laboratory developed Project Kestrel [science_01.txt, p.1]. Therefore, the Nimbus accelerator supports the inference engine of Juniper’s project.",
+    "exact_match": 0.0,
+    "token_f1": 0.13793103448275862,
+    "approved": true,
+    "abstained": false,
+    "retries": 0,
+    "latency_s": 4.94,
+    "faithfulness": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "total_claims": 4,
+    "supported_claims": 4,
+    "unsupported_claims": 0,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 1.0,
+    "retrieved_sources": 3,
+    "required_sources": 3,
+    "matched_sources": 3,
+    "raw_result": {
+      "question": "Which accelerator supports the inference engine of Juniper’s project?",
+      "answer": "The Mosaic inference engine runs on the Nimbus accelerator [science_03.txt, p.1]. Project Kestrel uses the Mosaic inference engine [science_02.txt, p.1]. Juniper Laboratory developed Project Kestrel [science_01.txt, p.1]. Therefore, the Nimbus accelerator supports the inference engine of Juniper’s project.",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 0,
+      "audits": [
+        {
+          "claim": "The Mosaic inference engine runs on the Nimbus accelerator",
+          "supported": true,
+          "score": 1.0
+        },
+        {
+          "claim": "Project Kestrel uses the Mosaic inference engine",
+          "supported": true,
+          "score": 1.0
+        },
+        {
+          "claim": "Juniper Laboratory developed Project Kestrel",
+          "supported": true,
+          "score": 1.0
+        },
+        {
+          "claim": "The Nimbus accelerator supports the inference engine of Juniper’s project",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "The Mosaic inference engine runs on the Nimbus accelerator [science_03.txt, p.1]. Project Kestrel uses the Mosaic inference engine [science_02.txt, p.1]. Juniper Laboratory developed Project Kestrel [science_01.txt, p.1]. Therefore, the Nimbus accelerator supports the inference engine of Juniper’s project.",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "The Mosaic inference engine runs on the Nimbus accelerator",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "Project Kestrel uses the Mosaic inference engine",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "Juniper Laboratory developed Project Kestrel",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The Nimbus accelerator supports the inference engine of Juniper’s project",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "science_03.txt",
+            "page": 1,
+            "text": "The Mosaic inference engine runs on the Nimbus accelerator."
+          },
+          {
+            "doc_id": "science_02.txt",
+            "page": 1,
+            "text": "Project Kestrel uses the Mosaic inference engine."
+          },
+          {
+            "doc_id": "science_01.txt",
+            "page": 1,
+            "text": "Juniper Laboratory developed Project Kestrel."
+          }
+        ],
+        "triplets": []
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "science_03.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "science_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "science_01.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 4.94,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q027",
+    "category": "three_hop",
+    "domain": "science",
+    "question": "Which laboratory developed the project whose inference engine runs on Nimbus?",
+    "reference_answer": "Juniper Laboratory",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "Juniper Laboratory [science_01.txt, p.1]",
+    "exact_match": 1.0,
+    "token_f1": 1.0,
+    "approved": true,
+    "abstained": false,
+    "retries": 0,
+    "latency_s": 4.635,
+    "faithfulness": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "total_claims": 1,
+    "supported_claims": 1,
+    "unsupported_claims": 0,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 1.0,
+    "retrieved_sources": 3,
+    "required_sources": 3,
+    "matched_sources": 3,
+    "raw_result": {
+      "question": "Which laboratory developed the project whose inference engine runs on Nimbus?",
+      "answer": "Juniper Laboratory [science_01.txt, p.1]",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 0,
+      "audits": [
+        {
+          "claim": "Juniper Laboratory developed Project Kestrel.",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Juniper Laboratory [science_01.txt, p.1]",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Juniper Laboratory developed Project Kestrel.",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "science_03.txt",
+            "page": 1,
+            "text": "The Mosaic inference engine runs on the Nimbus accelerator."
+          },
+          {
+            "doc_id": "science_01.txt",
+            "page": 1,
+            "text": "Juniper Laboratory developed Project Kestrel."
+          },
+          {
+            "doc_id": "science_02.txt",
+            "page": 1,
+            "text": "Project Kestrel uses the Mosaic inference engine."
+          }
+        ],
+        "triplets": []
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "science_03.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "science_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "science_02.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 4.635,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q028",
+    "category": "unanswerable",
+    "domain": "science",
+    "question": "What is the accuracy of Mosaic?",
+    "reference_answer": "Insufficient verified evidence to answer.",
+    "answerable": false,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "Insufficient verified evidence to answer.",
+    "exact_match": 1.0,
+    "token_f1": 1.0,
+    "approved": false,
+    "abstained": true,
+    "retries": 0,
+    "latency_s": 2.288,
+    "faithfulness": null,
+    "unsupported_claim_rate": null,
+    "total_claims": 0,
+    "supported_claims": 0,
+    "unsupported_claims": 0,
+    "retrieval_recall": null,
+    "retrieval_precision": null,
+    "retrieved_sources": 3,
+    "required_sources": 0,
+    "matched_sources": 0,
+    "raw_result": {
+      "question": "What is the accuracy of Mosaic?",
+      "answer": "Insufficient verified evidence to answer.",
+      "faithfulness": null,
+      "approved": false,
+      "abstained": true,
+      "abstention_reason": "insufficient_evidence",
+      "retries": 0,
+      "audits": [],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Insufficient verified evidence to answer.",
+          "faithfulness": null,
+          "audits": [],
+          "verification_error": false,
+          "explicit_abstention": true
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "science_02.txt",
+            "page": 1,
+            "text": "Project Kestrel uses the Mosaic inference engine."
+          },
+          {
+            "doc_id": "science_03.txt",
+            "page": 1,
+            "text": "The Mosaic inference engine runs on the Nimbus accelerator."
+          },
+          {
+            "doc_id": "logistics_03.txt",
+            "page": 1,
+            "text": "The Tern distribution warehouse is located in Umber Port."
+          }
+        ],
+        "triplets": []
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "science_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "science_03.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "logistics_03.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 2.288,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q029",
+    "category": "unanswerable",
+    "domain": "science",
+    "question": "How much did Project Pollen cost?",
+    "reference_answer": "Insufficient verified evidence to answer.",
+    "answerable": false,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "Insufficient verified evidence to answer.",
+    "exact_match": 1.0,
+    "token_f1": 1.0,
+    "approved": false,
+    "abstained": true,
+    "retries": 0,
+    "latency_s": 2.276,
+    "faithfulness": null,
+    "unsupported_claim_rate": null,
+    "total_claims": 0,
+    "supported_claims": 0,
+    "unsupported_claims": 0,
+    "retrieval_recall": null,
+    "retrieval_precision": null,
+    "retrieved_sources": 3,
+    "required_sources": 0,
+    "matched_sources": 0,
+    "raw_result": {
+      "question": "How much did Project Pollen cost?",
+      "answer": "Insufficient verified evidence to answer.",
+      "faithfulness": null,
+      "approved": false,
+      "abstained": true,
+      "abstention_reason": "insufficient_evidence",
+      "retries": 0,
+      "audits": [],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Insufficient verified evidence to answer.",
+          "faithfulness": null,
+          "audits": [],
+          "verification_error": false,
+          "explicit_abstention": true
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "science_05.txt",
+            "page": 1,
+            "text": "Orchid Institute developed Project Pollen."
+          },
+          {
+            "doc_id": "science_06.txt",
+            "page": 1,
+            "text": "Project Pollen uses the Quartz simulation engine."
+          },
+          {
+            "doc_id": "science_01.txt",
+            "page": 1,
+            "text": "Juniper Laboratory developed Project Kestrel."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Orchid Institute",
+            "relation": "DEVELOPED",
+            "object": "Project Pollen",
+            "source": "science_05.txt",
+            "page": 1,
+            "evidence": "Orchid Institute developed Project Pollen."
+          },
+          {
+            "subject": "Project Pollen",
+            "relation": "USES",
+            "object": "Quartz simulation engine",
+            "source": "science_06.txt",
+            "page": 1,
+            "evidence": "Project Pollen uses the Quartz simulation engine."
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "science_05.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "science_06.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "science_01.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 2.276,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q030",
+    "category": "misleading_premise",
+    "domain": "science",
+    "question": "Did Orchid Institute develop Project Kestrel?",
+    "reference_answer": "No, Juniper Laboratory developed Project Kestrel.",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "No, Orchid Institute did not develop Project Kestrel. According to the provided evidence, Juniper Laboratory developed Project Kestrel [science_01.txt, p.1]. Orchid Institute developed Project Pollen [science_05.txt, p.1].",
+    "exact_match": 0.0,
+    "token_f1": 0.42857142857142855,
+    "approved": true,
+    "abstained": false,
+    "retries": 0,
+    "latency_s": 5.112,
+    "faithfulness": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "total_claims": 3,
+    "supported_claims": 3,
+    "unsupported_claims": 0,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 0.16666666666666666,
+    "retrieved_sources": 6,
+    "required_sources": 1,
+    "matched_sources": 1,
+    "raw_result": {
+      "question": "Did Orchid Institute develop Project Kestrel?",
+      "answer": "No, Orchid Institute did not develop Project Kestrel. According to the provided evidence, Juniper Laboratory developed Project Kestrel [science_01.txt, p.1]. Orchid Institute developed Project Pollen [science_05.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 0,
+      "audits": [
+        {
+          "claim": "Orchid Institute did not develop Project Kestrel",
+          "supported": true,
+          "score": 1.0
+        },
+        {
+          "claim": "Juniper Laboratory developed Project Kestrel",
+          "supported": true,
+          "score": 1.0
+        },
+        {
+          "claim": "Orchid Institute developed Project Pollen",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "No, Orchid Institute did not develop Project Kestrel. According to the provided evidence, Juniper Laboratory developed Project Kestrel [science_01.txt, p.1]. Orchid Institute developed Project Pollen [science_05.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Orchid Institute did not develop Project Kestrel",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "Juniper Laboratory developed Project Kestrel",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "Orchid Institute developed Project Pollen",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "science_05.txt",
+            "page": 1,
+            "text": "Orchid Institute developed Project Pollen."
+          },
+          {
+            "doc_id": "science_01.txt",
+            "page": 1,
+            "text": "Juniper Laboratory developed Project Kestrel."
+          },
+          {
+            "doc_id": "science_02.txt",
+            "page": 1,
+            "text": "Project Kestrel uses the Mosaic inference engine."
+          },
+          {
+            "doc_id": "science_06.txt",
+            "page": 1,
+            "text": "Project Pollen uses the Quartz simulation engine."
+          },
+          {
+            "doc_id": "science_03.txt",
+            "page": 1,
+            "text": "The Mosaic inference engine runs on the Nimbus accelerator."
+          },
+          {
+            "doc_id": "science_04.txt",
+            "page": 1,
+            "text": "Juniper Laboratory published its evaluation in 2025."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Orchid Institute",
+            "relation": "DEVELOPED",
+            "object": "Project Pollen",
+            "source": "science_05.txt",
+            "page": 1,
+            "evidence": "Orchid Institute developed Project Pollen."
+          },
+          {
+            "subject": "Juniper Laboratory",
+            "relation": "DEVELOPED",
+            "object": "Project Kestrel",
+            "source": "science_01.txt",
+            "page": 1,
+            "evidence": "Juniper Laboratory developed Project Kestrel."
+          },
+          {
+            "subject": "Project Kestrel",
+            "relation": "USES",
+            "object": "Mosaic inference engine",
+            "source": "science_02.txt",
+            "page": 1,
+            "evidence": "Project Kestrel uses the Mosaic inference engine."
+          },
+          {
+            "subject": "Project Pollen",
+            "relation": "USES",
+            "object": "Quartz simulation engine",
+            "source": "science_06.txt",
+            "page": 1,
+            "evidence": "Project Pollen uses the Quartz simulation engine."
+          },
+          {
+            "subject": "Mosaic inference engine",
+            "relation": "RUNS_ON",
+            "object": "Nimbus accelerator",
+            "source": "science_03.txt",
+            "page": 1,
+            "evidence": "The Mosaic inference engine runs on the Nimbus accelerator."
+          },
+          {
+            "subject": "Juniper Laboratory",
+            "relation": "PUBLISHED",
+            "object": "evaluation",
+            "source": "science_04.txt",
+            "page": 1,
+            "evidence": "Juniper Laboratory published its evaluation"
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "science_05.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "science_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "science_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "science_06.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "science_03.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "science_04.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 5.112,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q031",
+    "category": "single_hop",
+    "domain": "logistics",
+    "question": "How many cartons does Riverline ship weekly?",
+    "reference_answer": "400",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "Riverline Foods ships 400 cartons weekly [logistics_04.txt, p.1].",
+    "exact_match": 0.0,
+    "token_f1": 0.2857142857142857,
+    "approved": true,
+    "abstained": false,
+    "retries": 0,
+    "latency_s": 5.029,
+    "faithfulness": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "total_claims": 1,
+    "supported_claims": 1,
+    "unsupported_claims": 0,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 0.3333333333333333,
+    "retrieved_sources": 3,
+    "required_sources": 1,
+    "matched_sources": 1,
+    "raw_result": {
+      "question": "How many cartons does Riverline ship weekly?",
+      "answer": "Riverline Foods ships 400 cartons weekly [logistics_04.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 0,
+      "audits": [
+        {
+          "claim": "Riverline Foods ships 400 cartons weekly",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Riverline Foods ships 400 cartons weekly [logistics_04.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Riverline Foods ships 400 cartons weekly",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "logistics_04.txt",
+            "page": 1,
+            "text": "Riverline Foods ships 400 cartons weekly."
+          },
+          {
+            "doc_id": "logistics_01.txt",
+            "page": 1,
+            "text": "Riverline Foods sources packaging from Sable Packaging."
+          },
+          {
+            "doc_id": "corporate_01.txt",
+            "page": 1,
+            "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+          }
+        ],
+        "triplets": []
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "logistics_04.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "logistics_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 5.029,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q032",
+    "category": "single_hop",
+    "domain": "logistics",
+    "question": "Where is Tern warehouse located?",
+    "reference_answer": "Umber Port",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "The Tern distribution warehouse is located in Umber Port [logistics_03.txt, p.1].",
+    "exact_match": 0.0,
+    "token_f1": 0.4,
+    "approved": true,
+    "abstained": false,
+    "retries": 0,
+    "latency_s": 4.648,
+    "faithfulness": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "total_claims": 1,
+    "supported_claims": 1,
+    "unsupported_claims": 0,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 0.3333333333333333,
+    "retrieved_sources": 3,
+    "required_sources": 1,
+    "matched_sources": 1,
+    "raw_result": {
+      "question": "Where is Tern warehouse located?",
+      "answer": "The Tern distribution warehouse is located in Umber Port [logistics_03.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 0,
+      "audits": [
+        {
+          "claim": "The Tern distribution warehouse is located in Umber Port",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "The Tern distribution warehouse is located in Umber Port [logistics_03.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "The Tern distribution warehouse is located in Umber Port",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "logistics_03.txt",
+            "page": 1,
+            "text": "The Tern distribution warehouse is located in Umber Port."
+          },
+          {
+            "doc_id": "logistics_02.txt",
+            "page": 1,
+            "text": "Sable Packaging operates the Tern distribution warehouse."
+          },
+          {
+            "doc_id": "finance_02.txt",
+            "page": 1,
+            "text": "Bond GB-42 is guaranteed by Harbor Assurance."
+          }
+        ],
+        "triplets": []
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "logistics_03.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "logistics_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_02.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 4.648,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q033",
+    "category": "two_hop",
+    "domain": "logistics",
+    "question": "Which warehouse is operated by Riverline’s packaging supplier?",
+    "reference_answer": "Tern distribution warehouse",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "The warehouse operated by Riverline’s packaging supplier is the Tern distribution warehouse. Riverline Foods sources packaging from Sable Packaging [logistics_01.txt, p.1], and Sable Packaging operates the Tern distribution warehouse [logistics_02.txt, p.1].",
+    "exact_match": 0.0,
+    "token_f1": 0.2222222222222222,
+    "approved": true,
+    "abstained": false,
+    "retries": 0,
+    "latency_s": 4.844,
+    "faithfulness": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "total_claims": 3,
+    "supported_claims": 3,
+    "unsupported_claims": 0,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 0.6666666666666666,
+    "retrieved_sources": 3,
+    "required_sources": 2,
+    "matched_sources": 2,
+    "raw_result": {
+      "question": "Which warehouse is operated by Riverline’s packaging supplier?",
+      "answer": "The warehouse operated by Riverline’s packaging supplier is the Tern distribution warehouse. Riverline Foods sources packaging from Sable Packaging [logistics_01.txt, p.1], and Sable Packaging operates the Tern distribution warehouse [logistics_02.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 0,
+      "audits": [
+        {
+          "claim": "Riverline Foods sources packaging from Sable Packaging",
+          "supported": true,
+          "score": 1.0
+        },
+        {
+          "claim": "Sable Packaging operates the Tern distribution warehouse",
+          "supported": true,
+          "score": 1.0
+        },
+        {
+          "claim": "The warehouse operated by Riverline’s packaging supplier is the Tern distribution warehouse",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "The warehouse operated by Riverline’s packaging supplier is the Tern distribution warehouse. Riverline Foods sources packaging from Sable Packaging [logistics_01.txt, p.1], and Sable Packaging operates the Tern distribution warehouse [logistics_02.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Riverline Foods sources packaging from Sable Packaging",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "Sable Packaging operates the Tern distribution warehouse",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The warehouse operated by Riverline’s packaging supplier is the Tern distribution warehouse",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "logistics_01.txt",
+            "page": 1,
+            "text": "Riverline Foods sources packaging from Sable Packaging."
+          },
+          {
+            "doc_id": "logistics_02.txt",
+            "page": 1,
+            "text": "Sable Packaging operates the Tern distribution warehouse."
+          },
+          {
+            "doc_id": "finance_02.txt",
+            "page": 1,
+            "text": "Bond GB-42 is guaranteed by Harbor Assurance."
+          }
+        ],
+        "triplets": []
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "logistics_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "logistics_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_02.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 4.844,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q034",
+    "category": "two_hop",
+    "domain": "logistics",
+    "question": "Which depot is operated by Vale’s fabric supplier?",
+    "reference_answer": "Xenon storage depot",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "Insufficient verified evidence to answer.",
+    "exact_match": 0.0,
+    "token_f1": 0.0,
+    "approved": false,
+    "abstained": true,
+    "retries": 0,
+    "latency_s": 2.276,
+    "faithfulness": null,
+    "unsupported_claim_rate": null,
+    "total_claims": 0,
+    "supported_claims": 0,
+    "unsupported_claims": 0,
+    "retrieval_recall": 0.5,
+    "retrieval_precision": 0.3333333333333333,
+    "retrieved_sources": 3,
+    "required_sources": 2,
+    "matched_sources": 1,
+    "raw_result": {
+      "question": "Which depot is operated by Vale’s fabric supplier?",
+      "answer": "Insufficient verified evidence to answer.",
+      "faithfulness": null,
+      "approved": false,
+      "abstained": true,
+      "abstention_reason": "insufficient_evidence",
+      "retries": 0,
+      "audits": [],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Insufficient verified evidence to answer.",
+          "faithfulness": null,
+          "audits": [],
+          "verification_error": false,
+          "explicit_abstention": true
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "logistics_05.txt",
+            "page": 1,
+            "text": "Vale Textiles sources fabric from Willow Mills."
+          },
+          {
+            "doc_id": "finance_02.txt",
+            "page": 1,
+            "text": "Bond GB-42 is guaranteed by Harbor Assurance."
+          },
+          {
+            "doc_id": "corporate_03.txt",
+            "page": 1,
+            "text": "Cobalt Shipping is listed on the fictional Meridian restricted supplier register."
+          }
+        ],
+        "triplets": []
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "logistics_05.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_03.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 2.276,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q035",
+    "category": "two_hop",
+    "domain": "logistics",
+    "question": "Which packaging company operates a warehouse in Umber Port?",
+    "reference_answer": "Sable Packaging",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "Sable Packaging operates the Tern distribution warehouse, which is located in Umber Port [logistics_02.txt, p.1] [logistics_03.txt, p.1].",
+    "exact_match": 0.0,
+    "token_f1": 0.2857142857142857,
+    "approved": true,
+    "abstained": false,
+    "retries": 0,
+    "latency_s": 4.759,
+    "faithfulness": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "total_claims": 2,
+    "supported_claims": 2,
+    "unsupported_claims": 0,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 0.6666666666666666,
+    "retrieved_sources": 3,
+    "required_sources": 2,
+    "matched_sources": 2,
+    "raw_result": {
+      "question": "Which packaging company operates a warehouse in Umber Port?",
+      "answer": "Sable Packaging operates the Tern distribution warehouse, which is located in Umber Port [logistics_02.txt, p.1] [logistics_03.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 0,
+      "audits": [
+        {
+          "claim": "Sable Packaging operates the Tern distribution warehouse",
+          "supported": true,
+          "score": 1.0
+        },
+        {
+          "claim": "The Tern distribution warehouse is located in Umber Port",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Sable Packaging operates the Tern distribution warehouse, which is located in Umber Port [logistics_02.txt, p.1] [logistics_03.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Sable Packaging operates the Tern distribution warehouse",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The Tern distribution warehouse is located in Umber Port",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "logistics_03.txt",
+            "page": 1,
+            "text": "The Tern distribution warehouse is located in Umber Port."
+          },
+          {
+            "doc_id": "logistics_02.txt",
+            "page": 1,
+            "text": "Sable Packaging operates the Tern distribution warehouse."
+          },
+          {
+            "doc_id": "logistics_01.txt",
+            "page": 1,
+            "text": "Riverline Foods sources packaging from Sable Packaging."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Tern distribution warehouse",
+            "relation": "LOCATED_IN",
+            "object": "Umber Port",
+            "source": "logistics_03.txt",
+            "page": 1,
+            "evidence": "The Tern distribution warehouse is located in Umber Port."
+          },
+          {
+            "subject": "Sable Packaging",
+            "relation": "OPERATES",
+            "object": "Tern distribution warehouse",
+            "source": "logistics_02.txt",
+            "page": 1,
+            "evidence": "Sable Packaging operates the Tern distribution warehouse."
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "logistics_03.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "logistics_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "logistics_01.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 4.759,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q036",
+    "category": "three_hop",
+    "domain": "logistics",
+    "question": "Where is the warehouse operated by Riverline’s packaging supplier?",
+    "reference_answer": "Umber Port",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "The warehouse operated by Riverline’s packaging supplier is located in Umber Port [logistics_01.txt, p.1] [logistics_02.txt, p.1] [logistics_03.txt, p.1].",
+    "exact_match": 0.0,
+    "token_f1": 0.3076923076923077,
+    "approved": true,
+    "abstained": false,
+    "retries": 0,
+    "latency_s": 4.951,
+    "faithfulness": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "total_claims": 4,
+    "supported_claims": 4,
+    "unsupported_claims": 0,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 1.0,
+    "retrieved_sources": 3,
+    "required_sources": 3,
+    "matched_sources": 3,
+    "raw_result": {
+      "question": "Where is the warehouse operated by Riverline’s packaging supplier?",
+      "answer": "The warehouse operated by Riverline’s packaging supplier is located in Umber Port [logistics_01.txt, p.1] [logistics_02.txt, p.1] [logistics_03.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 0,
+      "audits": [
+        {
+          "claim": "Riverline Foods sources packaging from Sable Packaging.",
+          "supported": true,
+          "score": 1.0
+        },
+        {
+          "claim": "Sable Packaging operates the Tern distribution warehouse.",
+          "supported": true,
+          "score": 1.0
+        },
+        {
+          "claim": "The Tern distribution warehouse is located in Umber Port.",
+          "supported": true,
+          "score": 1.0
+        },
+        {
+          "claim": "The warehouse operated by Riverline’s packaging supplier is located in Umber Port.",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "The warehouse operated by Riverline’s packaging supplier is located in Umber Port [logistics_01.txt, p.1] [logistics_02.txt, p.1] [logistics_03.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Riverline Foods sources packaging from Sable Packaging.",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "Sable Packaging operates the Tern distribution warehouse.",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The Tern distribution warehouse is located in Umber Port.",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The warehouse operated by Riverline’s packaging supplier is located in Umber Port.",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "logistics_01.txt",
+            "page": 1,
+            "text": "Riverline Foods sources packaging from Sable Packaging."
+          },
+          {
+            "doc_id": "logistics_02.txt",
+            "page": 1,
+            "text": "Sable Packaging operates the Tern distribution warehouse."
+          },
+          {
+            "doc_id": "logistics_03.txt",
+            "page": 1,
+            "text": "The Tern distribution warehouse is located in Umber Port."
+          }
+        ],
+        "triplets": []
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "logistics_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "logistics_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "logistics_03.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 4.951,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q037",
+    "category": "three_hop",
+    "domain": "logistics",
+    "question": "Which food company sources packaging from the operator of a warehouse in Umber Port?",
+    "reference_answer": "Riverline Foods",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "Riverline Foods [logistics_01.txt, p.1]",
+    "exact_match": 1.0,
+    "token_f1": 1.0,
+    "approved": true,
+    "abstained": false,
+    "retries": 0,
+    "latency_s": 4.471,
+    "faithfulness": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "total_claims": 1,
+    "supported_claims": 1,
+    "unsupported_claims": 0,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 1.0,
+    "retrieved_sources": 3,
+    "required_sources": 3,
+    "matched_sources": 3,
+    "raw_result": {
+      "question": "Which food company sources packaging from the operator of a warehouse in Umber Port?",
+      "answer": "Riverline Foods [logistics_01.txt, p.1]",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 0,
+      "audits": [
+        {
+          "claim": "Riverline Foods is mentioned in logistics_01.txt, p.1",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Riverline Foods [logistics_01.txt, p.1]",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Riverline Foods is mentioned in logistics_01.txt, p.1",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "logistics_03.txt",
+            "page": 1,
+            "text": "The Tern distribution warehouse is located in Umber Port."
+          },
+          {
+            "doc_id": "logistics_01.txt",
+            "page": 1,
+            "text": "Riverline Foods sources packaging from Sable Packaging."
+          },
+          {
+            "doc_id": "logistics_02.txt",
+            "page": 1,
+            "text": "Sable Packaging operates the Tern distribution warehouse."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Tern distribution warehouse",
+            "relation": "LOCATED_IN",
+            "object": "Umber Port",
+            "source": "logistics_03.txt",
+            "page": 1,
+            "evidence": "The Tern distribution warehouse is located in Umber Port."
+          },
+          {
+            "subject": "Sable Packaging",
+            "relation": "OPERATES",
+            "object": "Tern distribution warehouse",
+            "source": "logistics_02.txt",
+            "page": 1,
+            "evidence": "Sable Packaging operates the Tern distribution warehouse."
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "logistics_03.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "logistics_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "logistics_02.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 4.471,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q038",
+    "category": "unanswerable",
+    "domain": "logistics",
+    "question": "What is the capacity of Xenon depot?",
+    "reference_answer": "Insufficient verified evidence to answer.",
+    "answerable": false,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "Insufficient verified evidence to answer.",
+    "exact_match": 1.0,
+    "token_f1": 1.0,
+    "approved": false,
+    "abstained": true,
+    "retries": 0,
+    "latency_s": 2.162,
+    "faithfulness": null,
+    "unsupported_claim_rate": null,
+    "total_claims": 0,
+    "supported_claims": 0,
+    "unsupported_claims": 0,
+    "retrieval_recall": null,
+    "retrieval_precision": null,
+    "retrieved_sources": 3,
+    "required_sources": 0,
+    "matched_sources": 0,
+    "raw_result": {
+      "question": "What is the capacity of Xenon depot?",
+      "answer": "Insufficient verified evidence to answer.",
+      "faithfulness": null,
+      "approved": false,
+      "abstained": true,
+      "abstention_reason": "insufficient_evidence",
+      "retries": 0,
+      "audits": [],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Insufficient verified evidence to answer.",
+          "faithfulness": null,
+          "audits": [],
+          "verification_error": false,
+          "explicit_abstention": true
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "logistics_06.txt",
+            "page": 1,
+            "text": "Willow Mills operates the Xenon storage depot."
+          },
+          {
+            "doc_id": "logistics_03.txt",
+            "page": 1,
+            "text": "The Tern distribution warehouse is located in Umber Port."
+          },
+          {
+            "doc_id": "finance_03.txt",
+            "page": 1,
+            "text": "Harbor Assurance is supervised by the fictional Lumen Financial Authority."
+          }
+        ],
+        "triplets": []
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "logistics_06.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "logistics_03.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_03.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 2.162,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q039",
+    "category": "unanswerable",
+    "domain": "logistics",
+    "question": "What is the weekly shipment volume of Vale Textiles?",
+    "reference_answer": "Insufficient verified evidence to answer.",
+    "answerable": false,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "Insufficient verified evidence to answer.",
+    "exact_match": 1.0,
+    "token_f1": 1.0,
+    "approved": false,
+    "abstained": true,
+    "retries": 0,
+    "latency_s": 2.191,
+    "faithfulness": null,
+    "unsupported_claim_rate": null,
+    "total_claims": 0,
+    "supported_claims": 0,
+    "unsupported_claims": 0,
+    "retrieval_recall": null,
+    "retrieval_precision": null,
+    "retrieved_sources": 4,
+    "required_sources": 0,
+    "matched_sources": 0,
+    "raw_result": {
+      "question": "What is the weekly shipment volume of Vale Textiles?",
+      "answer": "Insufficient verified evidence to answer.",
+      "faithfulness": null,
+      "approved": false,
+      "abstained": true,
+      "abstention_reason": "insufficient_evidence",
+      "retries": 0,
+      "audits": [],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Insufficient verified evidence to answer.",
+          "faithfulness": null,
+          "audits": [],
+          "verification_error": false,
+          "explicit_abstention": true
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "logistics_05.txt",
+            "page": 1,
+            "text": "Vale Textiles sources fabric from Willow Mills."
+          },
+          {
+            "doc_id": "logistics_04.txt",
+            "page": 1,
+            "text": "Riverline Foods ships 400 cartons weekly."
+          },
+          {
+            "doc_id": "logistics_03.txt",
+            "page": 1,
+            "text": "The Tern distribution warehouse is located in Umber Port."
+          },
+          {
+            "doc_id": "logistics_06.txt",
+            "page": 1,
+            "text": "Willow Mills operates the Xenon storage depot."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Vale Textiles",
+            "relation": "SOURCES_FABRIC_FROM",
+            "object": "Willow Mills",
+            "source": "logistics_05.txt",
+            "page": 1,
+            "evidence": "Vale Textiles sources fabric from Willow Mills."
+          },
+          {
+            "subject": "Willow Mills",
+            "relation": "OPERATES",
+            "object": "Xenon storage depot",
+            "source": "logistics_06.txt",
+            "page": 1,
+            "evidence": "Willow Mills operates the Xenon storage depot."
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "logistics_05.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "logistics_04.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "logistics_03.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "logistics_06.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 2.191,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q040",
+    "category": "misleading_premise",
+    "domain": "logistics",
+    "question": "Does Riverline ship 500 cartons weekly?",
+    "reference_answer": "No, 400 cartons weekly.",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "No, Riverline Foods ships 400 cartons weekly [logistics_04.txt, p.1].",
+    "exact_match": 0.0,
+    "token_f1": 0.7272727272727273,
+    "approved": true,
+    "abstained": false,
+    "retries": 0,
+    "latency_s": 4.47,
+    "faithfulness": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "total_claims": 1,
+    "supported_claims": 1,
+    "unsupported_claims": 0,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 0.3333333333333333,
+    "retrieved_sources": 3,
+    "required_sources": 1,
+    "matched_sources": 1,
+    "raw_result": {
+      "question": "Does Riverline ship 500 cartons weekly?",
+      "answer": "No, Riverline Foods ships 400 cartons weekly [logistics_04.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 0,
+      "audits": [
+        {
+          "claim": "Riverline Foods ships 400 cartons weekly",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "No, Riverline Foods ships 400 cartons weekly [logistics_04.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Riverline Foods ships 400 cartons weekly",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "logistics_04.txt",
+            "page": 1,
+            "text": "Riverline Foods ships 400 cartons weekly."
+          },
+          {
+            "doc_id": "logistics_01.txt",
+            "page": 1,
+            "text": "Riverline Foods sources packaging from Sable Packaging."
+          },
+          {
+            "doc_id": "corporate_01.txt",
+            "page": 1,
+            "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+          }
+        ],
+        "triplets": []
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "logistics_04.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "logistics_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 4.47,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q041",
+    "category": "single_hop",
+    "domain": "cybersecurity",
+    "question": "How often does Yarrow rotate access keys?",
+    "reference_answer": "Every 30 days",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "Yarrow Services rotates access keys every 30 days [cybersecurity_04.txt, p.1].",
+    "exact_match": 0.0,
+    "token_f1": 0.5454545454545454,
+    "approved": true,
+    "abstained": false,
+    "retries": 0,
+    "latency_s": 4.443,
+    "faithfulness": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "total_claims": 1,
+    "supported_claims": 1,
+    "unsupported_claims": 0,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 0.3333333333333333,
+    "retrieved_sources": 3,
+    "required_sources": 1,
+    "matched_sources": 1,
+    "raw_result": {
+      "question": "How often does Yarrow rotate access keys?",
+      "answer": "Yarrow Services rotates access keys every 30 days [cybersecurity_04.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 0,
+      "audits": [
+        {
+          "claim": "Yarrow Services rotates access keys every 30 days",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Yarrow Services rotates access keys every 30 days [cybersecurity_04.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Yarrow Services rotates access keys every 30 days",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "cybersecurity_04.txt",
+            "page": 1,
+            "text": "Yarrow Services rotates access keys every 30 days."
+          },
+          {
+            "doc_id": "cybersecurity_01.txt",
+            "page": 1,
+            "text": "Yarrow Services operates the Zenith authentication gateway."
+          },
+          {
+            "doc_id": "corporate_01.txt",
+            "page": 1,
+            "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+          }
+        ],
+        "triplets": []
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "cybersecurity_04.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "cybersecurity_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 4.443,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q042",
+    "category": "single_hop",
+    "domain": "cybersecurity",
+    "question": "Who operates Drift monitoring platform?",
+    "reference_answer": "Cedar Systems",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "Cedar Systems operates the Drift monitoring platform [cybersecurity_05.txt, p.1].",
+    "exact_match": 0.0,
+    "token_f1": 0.5,
+    "approved": true,
+    "abstained": false,
+    "retries": 0,
+    "latency_s": 4.455,
+    "faithfulness": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "total_claims": 1,
+    "supported_claims": 1,
+    "unsupported_claims": 0,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 0.3333333333333333,
+    "retrieved_sources": 3,
+    "required_sources": 1,
+    "matched_sources": 1,
+    "raw_result": {
+      "question": "Who operates Drift monitoring platform?",
+      "answer": "Cedar Systems operates the Drift monitoring platform [cybersecurity_05.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 0,
+      "audits": [
+        {
+          "claim": "Cedar Systems operates the Drift monitoring platform",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Cedar Systems operates the Drift monitoring platform [cybersecurity_05.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Cedar Systems operates the Drift monitoring platform",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "cybersecurity_05.txt",
+            "page": 1,
+            "text": "Cedar Systems operates the Drift monitoring platform."
+          },
+          {
+            "doc_id": "cybersecurity_06.txt",
+            "page": 1,
+            "text": "The Drift monitoring platform sends alerts to the Echo response team."
+          },
+          {
+            "doc_id": "logistics_02.txt",
+            "page": 1,
+            "text": "Sable Packaging operates the Tern distribution warehouse."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Cedar Systems",
+            "relation": "OPERATES",
+            "object": "Drift monitoring platform",
+            "source": "cybersecurity_05.txt",
+            "page": 1,
+            "evidence": "Cedar Systems operates the Drift monitoring platform."
+          },
+          {
+            "subject": "Drift monitoring platform",
+            "relation": "SENDS_ALERTS_TO",
+            "object": "Echo response team",
+            "source": "cybersecurity_06.txt",
+            "page": 1,
+            "evidence": "The Drift monitoring platform sends alerts to the Echo response team."
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "cybersecurity_05.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "cybersecurity_06.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "logistics_02.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 4.455,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q043",
+    "category": "two_hop",
+    "domain": "cybersecurity",
+    "question": "Which identity service is used by Yarrow’s gateway?",
+    "reference_answer": "Amber identity service",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "Yarrow’s gateway uses the Amber identity service. [cybersecurity_01.txt, p.1] [cybersecurity_02.txt, p.1]",
+    "exact_match": 0.0,
+    "token_f1": 0.6666666666666666,
+    "approved": true,
+    "abstained": false,
+    "retries": 0,
+    "latency_s": 4.468,
+    "faithfulness": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "total_claims": 1,
+    "supported_claims": 1,
+    "unsupported_claims": 0,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 0.6666666666666666,
+    "retrieved_sources": 3,
+    "required_sources": 2,
+    "matched_sources": 2,
+    "raw_result": {
+      "question": "Which identity service is used by Yarrow’s gateway?",
+      "answer": "Yarrow’s gateway uses the Amber identity service. [cybersecurity_01.txt, p.1] [cybersecurity_02.txt, p.1]",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 0,
+      "audits": [
+        {
+          "claim": "Yarrow's gateway uses the Amber identity service.",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Yarrow’s gateway uses the Amber identity service. [cybersecurity_01.txt, p.1] [cybersecurity_02.txt, p.1]",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Yarrow's gateway uses the Amber identity service.",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "cybersecurity_02.txt",
+            "page": 1,
+            "text": "The Zenith authentication gateway uses the Amber identity service."
+          },
+          {
+            "doc_id": "cybersecurity_01.txt",
+            "page": 1,
+            "text": "Yarrow Services operates the Zenith authentication gateway."
+          },
+          {
+            "doc_id": "finance_02.txt",
+            "page": 1,
+            "text": "Bond GB-42 is guaranteed by Harbor Assurance."
+          }
+        ],
+        "triplets": []
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "cybersecurity_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "cybersecurity_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_02.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 4.468,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q044",
+    "category": "two_hop",
+    "domain": "cybersecurity",
+    "question": "Which response team receives alerts from Cedar’s platform?",
+    "reference_answer": "Echo response team",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "The Echo response team receives alerts from Cedar’s platform. [cybersecurity_06.txt, p.1] [cybersecurity_05.txt, p.1]",
+    "exact_match": 0.0,
+    "token_f1": 0.5454545454545454,
+    "approved": true,
+    "abstained": false,
+    "retries": 0,
+    "latency_s": 4.53,
+    "faithfulness": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "total_claims": 1,
+    "supported_claims": 1,
+    "unsupported_claims": 0,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 0.6666666666666666,
+    "retrieved_sources": 3,
+    "required_sources": 2,
+    "matched_sources": 2,
+    "raw_result": {
+      "question": "Which response team receives alerts from Cedar’s platform?",
+      "answer": "The Echo response team receives alerts from Cedar’s platform. [cybersecurity_06.txt, p.1] [cybersecurity_05.txt, p.1]",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 0,
+      "audits": [
+        {
+          "claim": "The Echo response team receives alerts from Cedar's platform.",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "The Echo response team receives alerts from Cedar’s platform. [cybersecurity_06.txt, p.1] [cybersecurity_05.txt, p.1]",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "The Echo response team receives alerts from Cedar's platform.",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "cybersecurity_06.txt",
+            "page": 1,
+            "text": "The Drift monitoring platform sends alerts to the Echo response team."
+          },
+          {
+            "doc_id": "cybersecurity_05.txt",
+            "page": 1,
+            "text": "Cedar Systems operates the Drift monitoring platform."
+          },
+          {
+            "doc_id": "logistics_05.txt",
+            "page": 1,
+            "text": "Vale Textiles sources fabric from Willow Mills."
+          }
+        ],
+        "triplets": []
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "cybersecurity_06.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "cybersecurity_05.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "logistics_05.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 4.53,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q045",
+    "category": "two_hop",
+    "domain": "cybersecurity",
+    "question": "Which gateway uses the service that stores credentials in Birch?",
+    "reference_answer": "Zenith authentication gateway",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "The Zenith authentication gateway uses the Amber identity service [cybersecurity_02.txt, p.1], which stores credentials in the Birch encrypted vault [cybersecurity_03.txt, p.1].",
+    "exact_match": 0.0,
+    "token_f1": 0.35294117647058826,
+    "approved": true,
+    "abstained": false,
+    "retries": 0,
+    "latency_s": 4.547,
+    "faithfulness": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "total_claims": 2,
+    "supported_claims": 2,
+    "unsupported_claims": 0,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 0.6666666666666666,
+    "retrieved_sources": 3,
+    "required_sources": 2,
+    "matched_sources": 2,
+    "raw_result": {
+      "question": "Which gateway uses the service that stores credentials in Birch?",
+      "answer": "The Zenith authentication gateway uses the Amber identity service [cybersecurity_02.txt, p.1], which stores credentials in the Birch encrypted vault [cybersecurity_03.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 0,
+      "audits": [
+        {
+          "claim": "The Zenith authentication gateway uses the Amber identity service",
+          "supported": true,
+          "score": 1.0
+        },
+        {
+          "claim": "The Amber identity service stores credentials in the Birch encrypted vault",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "The Zenith authentication gateway uses the Amber identity service [cybersecurity_02.txt, p.1], which stores credentials in the Birch encrypted vault [cybersecurity_03.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "The Zenith authentication gateway uses the Amber identity service",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The Amber identity service stores credentials in the Birch encrypted vault",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "cybersecurity_03.txt",
+            "page": 1,
+            "text": "The Amber identity service stores credentials in the Birch encrypted vault."
+          },
+          {
+            "doc_id": "cybersecurity_02.txt",
+            "page": 1,
+            "text": "The Zenith authentication gateway uses the Amber identity service."
+          },
+          {
+            "doc_id": "cybersecurity_01.txt",
+            "page": 1,
+            "text": "Yarrow Services operates the Zenith authentication gateway."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "credentials",
+            "relation": "STORED_IN",
+            "object": "Birch encrypted vault",
+            "source": "cybersecurity_03.txt",
+            "page": 1,
+            "evidence": "stores credentials in the Birch encrypted vault"
+          },
+          {
+            "subject": "Amber identity service",
+            "relation": "STORES",
+            "object": "credentials",
+            "source": "cybersecurity_03.txt",
+            "page": 1,
+            "evidence": "The Amber identity service stores credentials"
+          },
+          {
+            "subject": "Zenith authentication gateway",
+            "relation": "USES",
+            "object": "Amber identity service",
+            "source": "cybersecurity_02.txt",
+            "page": 1,
+            "evidence": "The Zenith authentication gateway uses the Amber identity service."
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "cybersecurity_03.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "cybersecurity_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "cybersecurity_01.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 4.547,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q046",
+    "category": "three_hop",
+    "domain": "cybersecurity",
+    "question": "Which vault stores credentials for the identity service used by Yarrow’s gateway?",
+    "reference_answer": "Birch encrypted vault",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "The Birch encrypted vault stores the credentials for the Amber identity service [cybersecurity_03.txt, p.1]. The Zenith authentication gateway uses the Amber identity service [cybersecurity_02.txt, p.1]. Yarrow Services operates the Zenith authentication gateway [cybersecurity_01.txt, p.1].",
+    "exact_match": 0.0,
+    "token_f1": 0.24000000000000002,
+    "approved": true,
+    "abstained": false,
+    "retries": 0,
+    "latency_s": 4.725,
+    "faithfulness": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "total_claims": 3,
+    "supported_claims": 3,
+    "unsupported_claims": 0,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 1.0,
+    "retrieved_sources": 3,
+    "required_sources": 3,
+    "matched_sources": 3,
+    "raw_result": {
+      "question": "Which vault stores credentials for the identity service used by Yarrow’s gateway?",
+      "answer": "The Birch encrypted vault stores the credentials for the Amber identity service [cybersecurity_03.txt, p.1]. The Zenith authentication gateway uses the Amber identity service [cybersecurity_02.txt, p.1]. Yarrow Services operates the Zenith authentication gateway [cybersecurity_01.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 0,
+      "audits": [
+        {
+          "claim": "The Birch encrypted vault stores the credentials for the Amber identity service",
+          "supported": true,
+          "score": 1.0
+        },
+        {
+          "claim": "The Zenith authentication gateway uses the Amber identity service",
+          "supported": true,
+          "score": 1.0
+        },
+        {
+          "claim": "Yarrow Services operates the Zenith authentication gateway",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "The Birch encrypted vault stores the credentials for the Amber identity service [cybersecurity_03.txt, p.1]. The Zenith authentication gateway uses the Amber identity service [cybersecurity_02.txt, p.1]. Yarrow Services operates the Zenith authentication gateway [cybersecurity_01.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "The Birch encrypted vault stores the credentials for the Amber identity service",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The Zenith authentication gateway uses the Amber identity service",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "Yarrow Services operates the Zenith authentication gateway",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "cybersecurity_03.txt",
+            "page": 1,
+            "text": "The Amber identity service stores credentials in the Birch encrypted vault."
+          },
+          {
+            "doc_id": "cybersecurity_02.txt",
+            "page": 1,
+            "text": "The Zenith authentication gateway uses the Amber identity service."
+          },
+          {
+            "doc_id": "cybersecurity_01.txt",
+            "page": 1,
+            "text": "Yarrow Services operates the Zenith authentication gateway."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Amber identity service",
+            "relation": "STORES",
+            "object": "credentials",
+            "source": "cybersecurity_03.txt",
+            "page": 1,
+            "evidence": "The Amber identity service stores credentials"
+          },
+          {
+            "subject": "credentials",
+            "relation": "STORED_IN",
+            "object": "Birch encrypted vault",
+            "source": "cybersecurity_03.txt",
+            "page": 1,
+            "evidence": "stores credentials in the Birch encrypted vault"
+          },
+          {
+            "subject": "Zenith authentication gateway",
+            "relation": "USES",
+            "object": "Amber identity service",
+            "source": "cybersecurity_02.txt",
+            "page": 1,
+            "evidence": "The Zenith authentication gateway uses the Amber identity service."
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "cybersecurity_03.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "cybersecurity_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "cybersecurity_01.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 4.725,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q047",
+    "category": "three_hop",
+    "domain": "cybersecurity",
+    "question": "Which company operates the gateway whose identity service stores credentials in Birch?",
+    "reference_answer": "Yarrow Services",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "Yarrow Services operates the Zenith authentication gateway [cybersecurity_01.txt, p.1]. The Zenith authentication gateway uses the Amber identity service [cybersecurity_02.txt, p.1]. The Amber identity service stores credentials in the Birch encrypted vault [cybersecurity_03.txt, p.1].",
+    "exact_match": 0.0,
+    "token_f1": 0.16666666666666669,
+    "approved": true,
+    "abstained": false,
+    "retries": 0,
+    "latency_s": 4.666,
+    "faithfulness": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "total_claims": 3,
+    "supported_claims": 3,
+    "unsupported_claims": 0,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 1.0,
+    "retrieved_sources": 3,
+    "required_sources": 3,
+    "matched_sources": 3,
+    "raw_result": {
+      "question": "Which company operates the gateway whose identity service stores credentials in Birch?",
+      "answer": "Yarrow Services operates the Zenith authentication gateway [cybersecurity_01.txt, p.1]. The Zenith authentication gateway uses the Amber identity service [cybersecurity_02.txt, p.1]. The Amber identity service stores credentials in the Birch encrypted vault [cybersecurity_03.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 0,
+      "audits": [
+        {
+          "claim": "Yarrow Services operates the Zenith authentication gateway",
+          "supported": true,
+          "score": 1.0
+        },
+        {
+          "claim": "The Zenith authentication gateway uses the Amber identity service",
+          "supported": true,
+          "score": 1.0
+        },
+        {
+          "claim": "The Amber identity service stores credentials in the Birch encrypted vault",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Yarrow Services operates the Zenith authentication gateway [cybersecurity_01.txt, p.1]. The Zenith authentication gateway uses the Amber identity service [cybersecurity_02.txt, p.1]. The Amber identity service stores credentials in the Birch encrypted vault [cybersecurity_03.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Yarrow Services operates the Zenith authentication gateway",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The Zenith authentication gateway uses the Amber identity service",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The Amber identity service stores credentials in the Birch encrypted vault",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "cybersecurity_03.txt",
+            "page": 1,
+            "text": "The Amber identity service stores credentials in the Birch encrypted vault."
+          },
+          {
+            "doc_id": "cybersecurity_02.txt",
+            "page": 1,
+            "text": "The Zenith authentication gateway uses the Amber identity service."
+          },
+          {
+            "doc_id": "cybersecurity_01.txt",
+            "page": 1,
+            "text": "Yarrow Services operates the Zenith authentication gateway."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Amber identity service",
+            "relation": "STORES",
+            "object": "credentials",
+            "source": "cybersecurity_03.txt",
+            "page": 1,
+            "evidence": "The Amber identity service stores credentials"
+          },
+          {
+            "subject": "credentials",
+            "relation": "STORED_IN",
+            "object": "Birch encrypted vault",
+            "source": "cybersecurity_03.txt",
+            "page": 1,
+            "evidence": "stores credentials in the Birch encrypted vault"
+          },
+          {
+            "subject": "Zenith authentication gateway",
+            "relation": "USES",
+            "object": "Amber identity service",
+            "source": "cybersecurity_02.txt",
+            "page": 1,
+            "evidence": "The Zenith authentication gateway uses the Amber identity service."
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "cybersecurity_03.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "cybersecurity_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "cybersecurity_01.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 4.666,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q048",
+    "category": "unanswerable",
+    "domain": "cybersecurity",
+    "question": "Which encryption algorithm does Birch use?",
+    "reference_answer": "Insufficient verified evidence to answer.",
+    "answerable": false,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "Insufficient verified evidence to answer.",
+    "exact_match": 1.0,
+    "token_f1": 1.0,
+    "approved": false,
+    "abstained": true,
+    "retries": 0,
+    "latency_s": 2.178,
+    "faithfulness": null,
+    "unsupported_claim_rate": null,
+    "total_claims": 0,
+    "supported_claims": 0,
+    "unsupported_claims": 0,
+    "retrieval_recall": null,
+    "retrieval_precision": null,
+    "retrieved_sources": 3,
+    "required_sources": 0,
+    "matched_sources": 0,
+    "raw_result": {
+      "question": "Which encryption algorithm does Birch use?",
+      "answer": "Insufficient verified evidence to answer.",
+      "faithfulness": null,
+      "approved": false,
+      "abstained": true,
+      "abstention_reason": "insufficient_evidence",
+      "retries": 0,
+      "audits": [],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Insufficient verified evidence to answer.",
+          "faithfulness": null,
+          "audits": [],
+          "verification_error": false,
+          "explicit_abstention": true
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "cybersecurity_03.txt",
+            "page": 1,
+            "text": "The Amber identity service stores credentials in the Birch encrypted vault."
+          },
+          {
+            "doc_id": "corporate_01.txt",
+            "page": 1,
+            "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+          },
+          {
+            "doc_id": "corporate_02.txt",
+            "page": 1,
+            "text": "Brindle Logistics contracts maritime transport to Cobalt Shipping."
+          }
+        ],
+        "triplets": []
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "cybersecurity_03.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_02.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 2.178,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q049",
+    "category": "unanswerable",
+    "domain": "cybersecurity",
+    "question": "How many alerts did Echo receive last month?",
+    "reference_answer": "Insufficient verified evidence to answer.",
+    "answerable": false,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "Insufficient verified evidence to answer.",
+    "exact_match": 1.0,
+    "token_f1": 1.0,
+    "approved": false,
+    "abstained": true,
+    "retries": 0,
+    "latency_s": 2.248,
+    "faithfulness": null,
+    "unsupported_claim_rate": null,
+    "total_claims": 0,
+    "supported_claims": 0,
+    "unsupported_claims": 0,
+    "retrieval_recall": null,
+    "retrieval_precision": null,
+    "retrieved_sources": 3,
+    "required_sources": 0,
+    "matched_sources": 0,
+    "raw_result": {
+      "question": "How many alerts did Echo receive last month?",
+      "answer": "Insufficient verified evidence to answer.",
+      "faithfulness": null,
+      "approved": false,
+      "abstained": true,
+      "abstention_reason": "insufficient_evidence",
+      "retries": 0,
+      "audits": [],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Insufficient verified evidence to answer.",
+          "faithfulness": null,
+          "audits": [],
+          "verification_error": false,
+          "explicit_abstention": true
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "cybersecurity_06.txt",
+            "page": 1,
+            "text": "The Drift monitoring platform sends alerts to the Echo response team."
+          },
+          {
+            "doc_id": "corporate_01.txt",
+            "page": 1,
+            "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+          },
+          {
+            "doc_id": "corporate_02.txt",
+            "page": 1,
+            "text": "Brindle Logistics contracts maritime transport to Cobalt Shipping."
+          }
+        ],
+        "triplets": []
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "cybersecurity_06.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_02.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 2.248,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  },
+  {
+    "question_id": "Q050",
+    "category": "misleading_premise",
+    "domain": "cybersecurity",
+    "question": "Does Yarrow rotate access keys every 90 days?",
+    "reference_answer": "No, every 30 days.",
+    "answerable": true,
+    "method_id": "M6",
+    "method_name": "Source-Grounded Self-Correcting GraphRAG",
+    "model": "qwen/qwen3.8-27b",
+    "answer": "No, Yarrow Services rotates access keys every 30 days [cybersecurity_04.txt, p.1].",
+    "exact_match": 0.0,
+    "token_f1": 0.6153846153846153,
+    "approved": true,
+    "abstained": false,
+    "retries": 0,
+    "latency_s": 4.682,
+    "faithfulness": 1.0,
+    "unsupported_claim_rate": 0.0,
+    "total_claims": 1,
+    "supported_claims": 1,
+    "unsupported_claims": 0,
+    "retrieval_recall": 1.0,
+    "retrieval_precision": 0.3333333333333333,
+    "retrieved_sources": 3,
+    "required_sources": 1,
+    "matched_sources": 1,
+    "raw_result": {
+      "question": "Does Yarrow rotate access keys every 90 days?",
+      "answer": "No, Yarrow Services rotates access keys every 30 days [cybersecurity_04.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 0,
+      "audits": [
+        {
+          "claim": "Yarrow Services rotates access keys every 30 days",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "No, Yarrow Services rotates access keys every 30 days [cybersecurity_04.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Yarrow Services rotates access keys every 30 days",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "cybersecurity_04.txt",
+            "page": 1,
+            "text": "Yarrow Services rotates access keys every 30 days."
+          },
+          {
+            "doc_id": "cybersecurity_01.txt",
+            "page": 1,
+            "text": "Yarrow Services operates the Zenith authentication gateway."
+          },
+          {
+            "doc_id": "corporate_01.txt",
+            "page": 1,
+            "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+          }
+        ],
+        "triplets": []
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "cybersecurity_04.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "cybersecurity_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 4.682,
+      "method_id": "M6",
+      "method_name": "Source-Grounded Self-Correcting GraphRAG",
+      "model": "qwen/qwen3.8-27b"
+    }
+  }
+]

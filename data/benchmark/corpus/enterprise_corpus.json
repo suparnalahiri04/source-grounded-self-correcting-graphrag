@@ -1,0 +1,152 @@
+[
+  {
+    "doc_id": "corporate_01.txt",
+    "page": 1,
+    "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+  },
+  {
+    "doc_id": "corporate_02.txt",
+    "page": 1,
+    "text": "Brindle Logistics contracts maritime transport to Cobalt Shipping."
+  },
+  {
+    "doc_id": "corporate_03.txt",
+    "page": 1,
+    "text": "Cobalt Shipping is listed on the fictional Meridian restricted supplier register."
+  },
+  {
+    "doc_id": "corporate_04.txt",
+    "page": 1,
+    "text": "Aster Holdings maintains its headquarters in Northport."
+  },
+  {
+    "doc_id": "corporate_05.txt",
+    "page": 1,
+    "text": "Dovetail Retail acquired Elm Foods in 2024."
+  },
+  {
+    "doc_id": "corporate_06.txt",
+    "page": 1,
+    "text": "Elm Foods contracts freight to Finch Transport."
+  },
+  {
+    "doc_id": "finance_01.txt",
+    "page": 1,
+    "text": "Garnet Bank issued bond GB-42 with a principal of 20 million credits."
+  },
+  {
+    "doc_id": "finance_02.txt",
+    "page": 1,
+    "text": "Bond GB-42 is guaranteed by Harbor Assurance."
+  },
+  {
+    "doc_id": "finance_03.txt",
+    "page": 1,
+    "text": "Harbor Assurance is supervised by the fictional Lumen Financial Authority."
+  },
+  {
+    "doc_id": "finance_04.txt",
+    "page": 1,
+    "text": "Garnet Bank reported a capital ratio of 14 percent."
+  },
+  {
+    "doc_id": "finance_05.txt",
+    "page": 1,
+    "text": "Indigo Credit issued bond IC-19 with a principal of 8 million credits."
+  },
+  {
+    "doc_id": "finance_06.txt",
+    "page": 1,
+    "text": "Bond IC-19 matures in June 2029."
+  },
+  {
+    "doc_id": "science_01.txt",
+    "page": 1,
+    "text": "Juniper Laboratory developed Project Kestrel."
+  },
+  {
+    "doc_id": "science_02.txt",
+    "page": 1,
+    "text": "Project Kestrel uses the Mosaic inference engine."
+  },
+  {
+    "doc_id": "science_03.txt",
+    "page": 1,
+    "text": "The Mosaic inference engine runs on the Nimbus accelerator."
+  },
+  {
+    "doc_id": "science_04.txt",
+    "page": 1,
+    "text": "Juniper Laboratory published its evaluation in 2025."
+  },
+  {
+    "doc_id": "science_05.txt",
+    "page": 1,
+    "text": "Orchid Institute developed Project Pollen."
+  },
+  {
+    "doc_id": "science_06.txt",
+    "page": 1,
+    "text": "Project Pollen uses the Quartz simulation engine."
+  },
+  {
+    "doc_id": "logistics_01.txt",
+    "page": 1,
+    "text": "Riverline Foods sources packaging from Sable Packaging."
+  },
+  {
+    "doc_id": "logistics_02.txt",
+    "page": 1,
+    "text": "Sable Packaging operates the Tern distribution warehouse."
+  },
+  {
+    "doc_id": "logistics_03.txt",
+    "page": 1,
+    "text": "The Tern distribution warehouse is located in Umber Port."
+  },
+  {
+    "doc_id": "logistics_04.txt",
+    "page": 1,
+    "text": "Riverline Foods ships 400 cartons weekly."
+  },
+  {
+    "doc_id": "logistics_05.txt",
+    "page": 1,
+    "text": "Vale Textiles sources fabric from Willow Mills."
+  },
+  {
+    "doc_id": "logistics_06.txt",
+    "page": 1,
+    "text": "Willow Mills operates the Xenon storage depot."
+  },
+  {
+    "doc_id": "cybersecurity_01.txt",
+    "page": 1,
+    "text": "Yarrow Services operates the Zenith authentication gateway."
+  },
+  {
+    "doc_id": "cybersecurity_02.txt",
+    "page": 1,
+    "text": "The Zenith authentication gateway uses the Amber identity service."
+  },
+  {
+    "doc_id": "cybersecurity_03.txt",
+    "page": 1,
+    "text": "The Amber identity service stores credentials in the Birch encrypted vault."
+  },
+  {
+    "doc_id": "cybersecurity_04.txt",
+    "page": 1,
+    "text": "Yarrow Services rotates access keys every 30 days."
+  },
+  {
+    "doc_id": "cybersecurity_05.txt",
+    "page": 1,
+    "text": "Cedar Systems operates the Drift monitoring platform."
+  },
+  {
+    "doc_id": "cybersecurity_06.txt",
+    "page": 1,
+    "text": "The Drift monitoring platform sends alerts to the Echo response team."
+  }
+]

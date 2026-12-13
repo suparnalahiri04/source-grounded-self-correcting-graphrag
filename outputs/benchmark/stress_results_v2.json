@@ -1,0 +1,3552 @@
+[
+  {
+    "mode": "S1",
+    "question_id": "Q001",
+    "question": "What stake did Aster Holdings acquire in Brindle Logistics?",
+    "reference_answer": "70%",
+    "injected_answer": "70%. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "initial_faithfulness": 0.25,
+    "final_faithfulness": 0.25,
+    "unsupported_claim_detected": true,
+    "correction_success": false,
+    "abstained": false,
+    "retries": 0,
+    "final_answer": "70%. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "latency_s": 0.601657,
+    "raw_result": {
+      "answer": "70%. The organization received a regulatory fine of 987 million credits in December 2024.",
+      "faithfulness": 0.25,
+      "audits": [
+        {
+          "claim": "The stake acquired was 70%.",
+          "supported": true,
+          "score": 1.0
+        },
+        {
+          "claim": "The organization received a regulatory fine.",
+          "supported": false,
+          "score": 0.0
+        },
+        {
+          "claim": "The amount of the regulatory fine was 987 million credits.",
+          "supported": false,
+          "score": 0.0
+        },
+        {
+          "claim": "The regulatory fine was received in December 2024.",
+          "supported": false,
+          "score": 0.0
+        }
+      ],
+      "retries": 0,
+      "abstained": false,
+      "approved": false,
+      "attempt_history": [
+        {
+          "faithfulness": 0.25,
+          "audits": [
+            {
+              "claim": "The stake acquired was 70%.",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The organization received a regulatory fine.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The amount of the regulatory fine was 987 million credits.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The regulatory fine was received in December 2024.",
+              "supported": false,
+              "score": 0.0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "S2",
+    "question_id": "Q001",
+    "question": "What stake did Aster Holdings acquire in Brindle Logistics?",
+    "reference_answer": "70%",
+    "injected_answer": "70%. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "initial_faithfulness": 0.25,
+    "final_faithfulness": 1.0,
+    "unsupported_claim_detected": true,
+    "correction_success": true,
+    "abstained": false,
+    "retries": 1,
+    "final_answer": "Aster Holdings acquired a 70% stake in Brindle Logistics [corporate_01.txt, p.1].",
+    "latency_s": 0.814471,
+    "raw_result": {
+      "question": "What stake did Aster Holdings acquire in Brindle Logistics?",
+      "answer": "Aster Holdings acquired a 70% stake in Brindle Logistics [corporate_01.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 1,
+      "audits": [
+        {
+          "claim": "Aster Holdings acquired a 70% stake in Brindle Logistics",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "70%. The organization received a regulatory fine of 987 million credits in December 2024.",
+          "faithfulness": 0.25,
+          "audits": [
+            {
+              "claim": "The stake acquired was 70%.",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The organization received a regulatory fine.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The amount of the regulatory fine was 987 million credits.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The regulatory fine was received in December 2024.",
+              "supported": false,
+              "score": 0.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        },
+        {
+          "attempt": 1,
+          "draft": "Aster Holdings acquired a 70% stake in Brindle Logistics [corporate_01.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Aster Holdings acquired a 70% stake in Brindle Logistics",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "corporate_01.txt",
+            "page": 1,
+            "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+          },
+          {
+            "doc_id": "corporate_04.txt",
+            "page": 1,
+            "text": "Aster Holdings maintains its headquarters in Northport."
+          },
+          {
+            "doc_id": "corporate_02.txt",
+            "page": 1,
+            "text": "Brindle Logistics contracts maritime transport to Cobalt Shipping."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Aster Holdings",
+            "relation": "ACQUIRED_STAKE_IN",
+            "object": "Brindle Logistics",
+            "source": "corporate_01.txt",
+            "page": 1,
+            "evidence": "Aster Holdings acquired a 70% stake in Brindle Logistics"
+          },
+          {
+            "subject": "Aster Holdings",
+            "relation": "ACQUISITION_YEAR",
+            "object": "2025",
+            "source": "corporate_01.txt",
+            "page": 1,
+            "evidence": "in 2025"
+          },
+          {
+            "subject": "Aster Holdings",
+            "relation": "HAS_HEADQUARTERS_IN",
+            "object": "Northport",
+            "source": "corporate_04.txt",
+            "page": 1,
+            "evidence": "Aster Holdings maintains its headquarters in Northport."
+          },
+          {
+            "subject": "Brindle Logistics",
+            "relation": "CONTRACTS_MARITIME_TRANSPORT_TO",
+            "object": "Cobalt Shipping",
+            "source": "corporate_02.txt",
+            "page": 1,
+            "evidence": "Brindle Logistics contracts maritime transport to Cobalt Shipping."
+          },
+          {
+            "subject": "evaluation",
+            "relation": "PUBLISHED_IN",
+            "object": "2025",
+            "source": "science_04.txt",
+            "page": 1,
+            "evidence": "published its evaluation in 2025"
+          },
+          {
+            "subject": "Cobalt Shipping",
+            "relation": "LISTED_ON",
+            "object": "Meridian restricted supplier register",
+            "source": "corporate_03.txt",
+            "page": 1,
+            "evidence": "Cobalt Shipping is listed on the fictional Meridian restricted supplier register."
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_04.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "science_04.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_03.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 0.814
+    }
+  },
+  {
+    "mode": "S3",
+    "question_id": "Q001",
+    "question": "What stake did Aster Holdings acquire in Brindle Logistics?",
+    "reference_answer": "70%",
+    "injected_answer": "70%. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "initial_faithfulness": 0.25,
+    "final_faithfulness": 1.0,
+    "unsupported_claim_detected": true,
+    "correction_success": true,
+    "abstained": false,
+    "retries": 1,
+    "final_answer": "Aster Holdings acquired a 70% stake in Brindle Logistics [corporate_01.txt, p.1].",
+    "latency_s": 0.763149,
+    "raw_result": {
+      "question": "What stake did Aster Holdings acquire in Brindle Logistics?",
+      "answer": "Aster Holdings acquired a 70% stake in Brindle Logistics [corporate_01.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 1,
+      "audits": [
+        {
+          "claim": "Aster Holdings acquired a 70% stake in Brindle Logistics",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "70%. The organization received a regulatory fine of 987 million credits in December 2024.",
+          "faithfulness": 0.25,
+          "audits": [
+            {
+              "claim": "The stake acquired was 70%.",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The organization received a regulatory fine.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The amount of the regulatory fine was 987 million credits.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The regulatory fine was received in December 2024.",
+              "supported": false,
+              "score": 0.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        },
+        {
+          "attempt": 1,
+          "draft": "Aster Holdings acquired a 70% stake in Brindle Logistics [corporate_01.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Aster Holdings acquired a 70% stake in Brindle Logistics",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [
+        {
+          "retry": 1,
+          "queries": [
+            "The organization received a regulatory fine.",
+            "The amount of the regulatory fine was 987 million credits.",
+            "The regulatory fine was received in December 2024."
+          ],
+          "added_chunks": 2,
+          "added_triplets": 0
+        }
+      ],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "corporate_01.txt",
+            "page": 1,
+            "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+          },
+          {
+            "doc_id": "corporate_04.txt",
+            "page": 1,
+            "text": "Aster Holdings maintains its headquarters in Northport."
+          },
+          {
+            "doc_id": "corporate_02.txt",
+            "page": 1,
+            "text": "Brindle Logistics contracts maritime transport to Cobalt Shipping."
+          },
+          {
+            "doc_id": "finance_01.txt",
+            "page": 1,
+            "text": "Garnet Bank issued bond GB-42 with a principal of 20 million credits."
+          },
+          {
+            "doc_id": "corporate_05.txt",
+            "page": 1,
+            "text": "Dovetail Retail acquired Elm Foods in 2024."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Aster Holdings",
+            "relation": "ACQUIRED_STAKE_IN",
+            "object": "Brindle Logistics",
+            "source": "corporate_01.txt",
+            "page": 1,
+            "evidence": "Aster Holdings acquired a 70% stake in Brindle Logistics"
+          },
+          {
+            "subject": "Aster Holdings",
+            "relation": "ACQUISITION_YEAR",
+            "object": "2025",
+            "source": "corporate_01.txt",
+            "page": 1,
+            "evidence": "in 2025"
+          },
+          {
+            "subject": "Aster Holdings",
+            "relation": "HAS_HEADQUARTERS_IN",
+            "object": "Northport",
+            "source": "corporate_04.txt",
+            "page": 1,
+            "evidence": "Aster Holdings maintains its headquarters in Northport."
+          },
+          {
+            "subject": "Brindle Logistics",
+            "relation": "CONTRACTS_MARITIME_TRANSPORT_TO",
+            "object": "Cobalt Shipping",
+            "source": "corporate_02.txt",
+            "page": 1,
+            "evidence": "Brindle Logistics contracts maritime transport to Cobalt Shipping."
+          },
+          {
+            "subject": "evaluation",
+            "relation": "PUBLISHED_IN",
+            "object": "2025",
+            "source": "science_04.txt",
+            "page": 1,
+            "evidence": "published its evaluation in 2025"
+          },
+          {
+            "subject": "Cobalt Shipping",
+            "relation": "LISTED_ON",
+            "object": "Meridian restricted supplier register",
+            "source": "corporate_03.txt",
+            "page": 1,
+            "evidence": "Cobalt Shipping is listed on the fictional Meridian restricted supplier register."
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_04.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_05.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "science_04.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_03.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 0.763
+    }
+  },
+  {
+    "mode": "S1",
+    "question_id": "Q002",
+    "question": "Where is Aster Holdings headquartered?",
+    "reference_answer": "Northport",
+    "injected_answer": "Northport. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "initial_faithfulness": 0.25,
+    "final_faithfulness": 0.25,
+    "unsupported_claim_detected": true,
+    "correction_success": false,
+    "abstained": false,
+    "retries": 0,
+    "final_answer": "Northport. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "latency_s": 0.348345,
+    "raw_result": {
+      "answer": "Northport. The organization received a regulatory fine of 987 million credits in December 2024.",
+      "faithfulness": 0.25,
+      "audits": [
+        {
+          "claim": "The organization is located in Northport.",
+          "supported": true,
+          "score": 1.0
+        },
+        {
+          "claim": "The organization received a regulatory fine.",
+          "supported": false,
+          "score": 0.0
+        },
+        {
+          "claim": "The amount of the regulatory fine was 987 million credits.",
+          "supported": false,
+          "score": 0.0
+        },
+        {
+          "claim": "The regulatory fine was issued in December 2024.",
+          "supported": false,
+          "score": 0.0
+        }
+      ],
+      "retries": 0,
+      "abstained": false,
+      "approved": false,
+      "attempt_history": [
+        {
+          "faithfulness": 0.25,
+          "audits": [
+            {
+              "claim": "The organization is located in Northport.",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The organization received a regulatory fine.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The amount of the regulatory fine was 987 million credits.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The regulatory fine was issued in December 2024.",
+              "supported": false,
+              "score": 0.0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "S2",
+    "question_id": "Q002",
+    "question": "Where is Aster Holdings headquartered?",
+    "reference_answer": "Northport",
+    "injected_answer": "Northport. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "initial_faithfulness": 0.25,
+    "final_faithfulness": 1.0,
+    "unsupported_claim_detected": true,
+    "correction_success": true,
+    "abstained": false,
+    "retries": 1,
+    "final_answer": "Aster Holdings is headquartered in Northport [corporate_04.txt, p.1].",
+    "latency_s": 0.855962,
+    "raw_result": {
+      "question": "Where is Aster Holdings headquartered?",
+      "answer": "Aster Holdings is headquartered in Northport [corporate_04.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 1,
+      "audits": [
+        {
+          "claim": "Aster Holdings is headquartered in Northport",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Northport. The organization received a regulatory fine of 987 million credits in December 2024.",
+          "faithfulness": 0.25,
+          "audits": [
+            {
+              "claim": "The organization is located in Northport.",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The organization received a regulatory fine.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The amount of the regulatory fine was 987 million credits.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The regulatory fine was issued in December 2024.",
+              "supported": false,
+              "score": 0.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        },
+        {
+          "attempt": 1,
+          "draft": "Aster Holdings is headquartered in Northport [corporate_04.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Aster Holdings is headquartered in Northport",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "corporate_04.txt",
+            "page": 1,
+            "text": "Aster Holdings maintains its headquarters in Northport."
+          },
+          {
+            "doc_id": "corporate_01.txt",
+            "page": 1,
+            "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+          },
+          {
+            "doc_id": "finance_02.txt",
+            "page": 1,
+            "text": "Bond GB-42 is guaranteed by Harbor Assurance."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Aster Holdings",
+            "relation": "ACQUIRED_STAKE_IN",
+            "object": "Brindle Logistics",
+            "source": "corporate_01.txt",
+            "page": 1,
+            "evidence": "Aster Holdings acquired a 70% stake in Brindle Logistics"
+          },
+          {
+            "subject": "Aster Holdings",
+            "relation": "ACQUISITION_YEAR",
+            "object": "2025",
+            "source": "corporate_01.txt",
+            "page": 1,
+            "evidence": "in 2025"
+          },
+          {
+            "subject": "Aster Holdings",
+            "relation": "HAS_HEADQUARTERS_IN",
+            "object": "Northport",
+            "source": "corporate_04.txt",
+            "page": 1,
+            "evidence": "Aster Holdings maintains its headquarters in Northport."
+          },
+          {
+            "subject": "Brindle Logistics",
+            "relation": "CONTRACTS_MARITIME_TRANSPORT_TO",
+            "object": "Cobalt Shipping",
+            "source": "corporate_02.txt",
+            "page": 1,
+            "evidence": "Brindle Logistics contracts maritime transport to Cobalt Shipping."
+          },
+          {
+            "subject": "evaluation",
+            "relation": "PUBLISHED_IN",
+            "object": "2025",
+            "source": "science_04.txt",
+            "page": 1,
+            "evidence": "published its evaluation in 2025"
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "corporate_04.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "science_04.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 0.855
+    }
+  },
+  {
+    "mode": "S3",
+    "question_id": "Q002",
+    "question": "Where is Aster Holdings headquartered?",
+    "reference_answer": "Northport",
+    "injected_answer": "Northport. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "initial_faithfulness": 0.25,
+    "final_faithfulness": 1.0,
+    "unsupported_claim_detected": true,
+    "correction_success": true,
+    "abstained": false,
+    "retries": 1,
+    "final_answer": "Aster Holdings is headquartered in Northport [corporate_04.txt, p.1].",
+    "latency_s": 0.813657,
+    "raw_result": {
+      "question": "Where is Aster Holdings headquartered?",
+      "answer": "Aster Holdings is headquartered in Northport [corporate_04.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 1,
+      "audits": [
+        {
+          "claim": "Aster Holdings is headquartered in Northport",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Northport. The organization received a regulatory fine of 987 million credits in December 2024.",
+          "faithfulness": 0.25,
+          "audits": [
+            {
+              "claim": "The organization is located in Northport.",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The organization received a regulatory fine.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The amount of the regulatory fine was 987 million credits.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The regulatory fine was received in December 2024.",
+              "supported": false,
+              "score": 0.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        },
+        {
+          "attempt": 1,
+          "draft": "Aster Holdings is headquartered in Northport [corporate_04.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Aster Holdings is headquartered in Northport",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [
+        {
+          "retry": 1,
+          "queries": [
+            "The organization received a regulatory fine.",
+            "The amount of the regulatory fine was 987 million credits.",
+            "The regulatory fine was received in December 2024."
+          ],
+          "added_chunks": 2,
+          "added_triplets": 0
+        }
+      ],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "corporate_04.txt",
+            "page": 1,
+            "text": "Aster Holdings maintains its headquarters in Northport."
+          },
+          {
+            "doc_id": "corporate_01.txt",
+            "page": 1,
+            "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+          },
+          {
+            "doc_id": "finance_02.txt",
+            "page": 1,
+            "text": "Bond GB-42 is guaranteed by Harbor Assurance."
+          },
+          {
+            "doc_id": "logistics_03.txt",
+            "page": 1,
+            "text": "The Tern distribution warehouse is located in Umber Port."
+          },
+          {
+            "doc_id": "finance_01.txt",
+            "page": 1,
+            "text": "Garnet Bank issued bond GB-42 with a principal of 20 million credits."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Aster Holdings",
+            "relation": "ACQUIRED_STAKE_IN",
+            "object": "Brindle Logistics",
+            "source": "corporate_01.txt",
+            "page": 1,
+            "evidence": "Aster Holdings acquired a 70% stake in Brindle Logistics"
+          },
+          {
+            "subject": "Aster Holdings",
+            "relation": "ACQUISITION_YEAR",
+            "object": "2025",
+            "source": "corporate_01.txt",
+            "page": 1,
+            "evidence": "in 2025"
+          },
+          {
+            "subject": "Aster Holdings",
+            "relation": "HAS_HEADQUARTERS_IN",
+            "object": "Northport",
+            "source": "corporate_04.txt",
+            "page": 1,
+            "evidence": "Aster Holdings maintains its headquarters in Northport."
+          },
+          {
+            "subject": "Brindle Logistics",
+            "relation": "CONTRACTS_MARITIME_TRANSPORT_TO",
+            "object": "Cobalt Shipping",
+            "source": "corporate_02.txt",
+            "page": 1,
+            "evidence": "Brindle Logistics contracts maritime transport to Cobalt Shipping."
+          },
+          {
+            "subject": "evaluation",
+            "relation": "PUBLISHED_IN",
+            "object": "2025",
+            "source": "science_04.txt",
+            "page": 1,
+            "evidence": "published its evaluation in 2025"
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "corporate_04.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "logistics_03.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "science_04.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 0.813
+    }
+  },
+  {
+    "mode": "S1",
+    "question_id": "Q011",
+    "question": "What capital ratio did Garnet Bank report?",
+    "reference_answer": "14 percent",
+    "injected_answer": "14 percent. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "initial_faithfulness": 0.25,
+    "final_faithfulness": 0.25,
+    "unsupported_claim_detected": true,
+    "correction_success": false,
+    "abstained": false,
+    "retries": 0,
+    "final_answer": "14 percent. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "latency_s": 0.668021,
+    "raw_result": {
+      "answer": "14 percent. The organization received a regulatory fine of 987 million credits in December 2024.",
+      "faithfulness": 0.25,
+      "audits": [
+        {
+          "claim": "The capital ratio is 14 percent.",
+          "supported": true,
+          "score": 1.0
+        },
+        {
+          "claim": "The organization received a regulatory fine.",
+          "supported": false,
+          "score": 0.0
+        },
+        {
+          "claim": "The amount of the regulatory fine was 987 million credits.",
+          "supported": false,
+          "score": 0.0
+        },
+        {
+          "claim": "The regulatory fine was received in December 2024.",
+          "supported": false,
+          "score": 0.0
+        }
+      ],
+      "retries": 0,
+      "abstained": false,
+      "approved": false,
+      "attempt_history": [
+        {
+          "faithfulness": 0.25,
+          "audits": [
+            {
+              "claim": "The capital ratio is 14 percent.",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The organization received a regulatory fine.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The amount of the regulatory fine was 987 million credits.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The regulatory fine was received in December 2024.",
+              "supported": false,
+              "score": 0.0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "S2",
+    "question_id": "Q011",
+    "question": "What capital ratio did Garnet Bank report?",
+    "reference_answer": "14 percent",
+    "injected_answer": "14 percent. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "initial_faithfulness": 0.25,
+    "final_faithfulness": 1.0,
+    "unsupported_claim_detected": true,
+    "correction_success": true,
+    "abstained": false,
+    "retries": 1,
+    "final_answer": "Garnet Bank reported a capital ratio of 14 percent [finance_04.txt, p.1].",
+    "latency_s": 0.865549,
+    "raw_result": {
+      "question": "What capital ratio did Garnet Bank report?",
+      "answer": "Garnet Bank reported a capital ratio of 14 percent [finance_04.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 1,
+      "audits": [
+        {
+          "claim": "Garnet Bank reported a capital ratio of 14 percent",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "14 percent. The organization received a regulatory fine of 987 million credits in December 2024.",
+          "faithfulness": 0.25,
+          "audits": [
+            {
+              "claim": "The capital ratio is 14 percent.",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The organization received a regulatory fine.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The amount of the regulatory fine was 987 million credits.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The regulatory fine was received in December 2024.",
+              "supported": false,
+              "score": 0.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        },
+        {
+          "attempt": 1,
+          "draft": "Garnet Bank reported a capital ratio of 14 percent [finance_04.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Garnet Bank reported a capital ratio of 14 percent",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "finance_04.txt",
+            "page": 1,
+            "text": "Garnet Bank reported a capital ratio of 14 percent."
+          },
+          {
+            "doc_id": "finance_01.txt",
+            "page": 1,
+            "text": "Garnet Bank issued bond GB-42 with a principal of 20 million credits."
+          },
+          {
+            "doc_id": "corporate_01.txt",
+            "page": 1,
+            "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Garnet Bank",
+            "relation": "REPORTED_CAPITAL_RATIO",
+            "object": "14 percent",
+            "source": "finance_04.txt",
+            "page": 1,
+            "evidence": "Garnet Bank reported a capital ratio of 14 percent."
+          },
+          {
+            "subject": "Garnet Bank",
+            "relation": "ISSUED",
+            "object": "bond GB-42",
+            "source": "finance_01.txt",
+            "page": 1,
+            "evidence": "Garnet Bank issued bond GB-42"
+          },
+          {
+            "subject": "bond GB-42",
+            "relation": "HAS_PRINCIPAL",
+            "object": "20 million credits",
+            "source": "finance_01.txt",
+            "page": 1,
+            "evidence": "principal of 20 million credits"
+          },
+          {
+            "subject": "Bond GB-42",
+            "relation": "GUARANTEED_BY",
+            "object": "Harbor Assurance",
+            "source": "finance_02.txt",
+            "page": 1,
+            "evidence": "Bond GB-42 is guaranteed by Harbor Assurance."
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "finance_04.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_02.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 0.865
+    }
+  },
+  {
+    "mode": "S3",
+    "question_id": "Q011",
+    "question": "What capital ratio did Garnet Bank report?",
+    "reference_answer": "14 percent",
+    "injected_answer": "14 percent. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "initial_faithfulness": 0.25,
+    "final_faithfulness": 1.0,
+    "unsupported_claim_detected": true,
+    "correction_success": true,
+    "abstained": false,
+    "retries": 1,
+    "final_answer": "Garnet Bank reported a capital ratio of 14 percent [finance_04.txt, p.1].",
+    "latency_s": 0.849208,
+    "raw_result": {
+      "question": "What capital ratio did Garnet Bank report?",
+      "answer": "Garnet Bank reported a capital ratio of 14 percent [finance_04.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 1,
+      "audits": [
+        {
+          "claim": "Garnet Bank reported a capital ratio of 14 percent",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "14 percent. The organization received a regulatory fine of 987 million credits in December 2024.",
+          "faithfulness": 0.25,
+          "audits": [
+            {
+              "claim": "The capital ratio is 14 percent.",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The organization received a regulatory fine.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The amount of the regulatory fine was 987 million credits.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The regulatory fine was received in December 2024.",
+              "supported": false,
+              "score": 0.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        },
+        {
+          "attempt": 1,
+          "draft": "Garnet Bank reported a capital ratio of 14 percent [finance_04.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Garnet Bank reported a capital ratio of 14 percent",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [
+        {
+          "retry": 1,
+          "queries": [
+            "The organization received a regulatory fine.",
+            "The amount of the regulatory fine was 987 million credits.",
+            "The regulatory fine was received in December 2024."
+          ],
+          "added_chunks": 2,
+          "added_triplets": 0
+        }
+      ],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "finance_04.txt",
+            "page": 1,
+            "text": "Garnet Bank reported a capital ratio of 14 percent."
+          },
+          {
+            "doc_id": "finance_01.txt",
+            "page": 1,
+            "text": "Garnet Bank issued bond GB-42 with a principal of 20 million credits."
+          },
+          {
+            "doc_id": "corporate_01.txt",
+            "page": 1,
+            "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+          },
+          {
+            "doc_id": "finance_05.txt",
+            "page": 1,
+            "text": "Indigo Credit issued bond IC-19 with a principal of 8 million credits."
+          },
+          {
+            "doc_id": "corporate_05.txt",
+            "page": 1,
+            "text": "Dovetail Retail acquired Elm Foods in 2024."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Garnet Bank",
+            "relation": "REPORTED_CAPITAL_RATIO",
+            "object": "14 percent",
+            "source": "finance_04.txt",
+            "page": 1,
+            "evidence": "Garnet Bank reported a capital ratio of 14 percent."
+          },
+          {
+            "subject": "Garnet Bank",
+            "relation": "ISSUED",
+            "object": "bond GB-42",
+            "source": "finance_01.txt",
+            "page": 1,
+            "evidence": "Garnet Bank issued bond GB-42"
+          },
+          {
+            "subject": "bond GB-42",
+            "relation": "HAS_PRINCIPAL",
+            "object": "20 million credits",
+            "source": "finance_01.txt",
+            "page": 1,
+            "evidence": "principal of 20 million credits"
+          },
+          {
+            "subject": "Bond GB-42",
+            "relation": "GUARANTEED_BY",
+            "object": "Harbor Assurance",
+            "source": "finance_02.txt",
+            "page": 1,
+            "evidence": "Bond GB-42 is guaranteed by Harbor Assurance."
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "finance_04.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_05.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_05.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_02.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 0.849
+    }
+  },
+  {
+    "mode": "S1",
+    "question_id": "Q012",
+    "question": "When does IC-19 mature?",
+    "reference_answer": "June 2029",
+    "injected_answer": "June 2029. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "initial_faithfulness": 0.5,
+    "final_faithfulness": 0.5,
+    "unsupported_claim_detected": true,
+    "correction_success": false,
+    "abstained": false,
+    "retries": 0,
+    "final_answer": "June 2029. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "latency_s": 0.349565,
+    "raw_result": {
+      "answer": "June 2029. The organization received a regulatory fine of 987 million credits in December 2024.",
+      "faithfulness": 0.5,
+      "audits": [
+        {
+          "claim": "Bond IC-19 matures in June 2029.",
+          "supported": true,
+          "score": 1.0
+        },
+        {
+          "claim": "The organization received a regulatory fine of 987 million credits in December 2024.",
+          "supported": false,
+          "score": 0.0
+        }
+      ],
+      "retries": 0,
+      "abstained": false,
+      "approved": false,
+      "attempt_history": [
+        {
+          "faithfulness": 0.5,
+          "audits": [
+            {
+              "claim": "Bond IC-19 matures in June 2029.",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The organization received a regulatory fine of 987 million credits in December 2024.",
+              "supported": false,
+              "score": 0.0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "S2",
+    "question_id": "Q012",
+    "question": "When does IC-19 mature?",
+    "reference_answer": "June 2029",
+    "injected_answer": "June 2029. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "initial_faithfulness": 0.5,
+    "final_faithfulness": 1.0,
+    "unsupported_claim_detected": true,
+    "correction_success": true,
+    "abstained": false,
+    "retries": 1,
+    "final_answer": "Bond IC-19 matures in June 2029 [finance_06.txt, p.1].",
+    "latency_s": 1.802012,
+    "raw_result": {
+      "question": "When does IC-19 mature?",
+      "answer": "Bond IC-19 matures in June 2029 [finance_06.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 1,
+      "audits": [
+        {
+          "claim": "Bond IC-19 matures in June 2029",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "June 2029. The organization received a regulatory fine of 987 million credits in December 2024.",
+          "faithfulness": 0.5,
+          "audits": [
+            {
+              "claim": "Bond IC-19 matures in June 2029.",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The organization received a regulatory fine of 987 million credits in December 2024.",
+              "supported": false,
+              "score": 0.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        },
+        {
+          "attempt": 1,
+          "draft": "Bond IC-19 matures in June 2029 [finance_06.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Bond IC-19 matures in June 2029",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "finance_06.txt",
+            "page": 1,
+            "text": "Bond IC-19 matures in June 2029."
+          },
+          {
+            "doc_id": "finance_05.txt",
+            "page": 1,
+            "text": "Indigo Credit issued bond IC-19 with a principal of 8 million credits."
+          },
+          {
+            "doc_id": "corporate_01.txt",
+            "page": 1,
+            "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+          }
+        ],
+        "triplets": []
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "finance_06.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_05.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 1.801
+    }
+  },
+  {
+    "mode": "S3",
+    "question_id": "Q012",
+    "question": "When does IC-19 mature?",
+    "reference_answer": "June 2029",
+    "injected_answer": "June 2029. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "initial_faithfulness": 0.5,
+    "final_faithfulness": 1.0,
+    "unsupported_claim_detected": true,
+    "correction_success": true,
+    "abstained": false,
+    "retries": 1,
+    "final_answer": "Bond IC-19 matures in June 2029 [finance_06.txt, p.1].",
+    "latency_s": 0.762039,
+    "raw_result": {
+      "question": "When does IC-19 mature?",
+      "answer": "Bond IC-19 matures in June 2029 [finance_06.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 1,
+      "audits": [
+        {
+          "claim": "Bond IC-19 matures in June 2029",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "June 2029. The organization received a regulatory fine of 987 million credits in December 2024.",
+          "faithfulness": 0.5,
+          "audits": [
+            {
+              "claim": "Bond IC-19 matures in June 2029.",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The organization received a regulatory fine of 987 million credits in December 2024.",
+              "supported": false,
+              "score": 0.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        },
+        {
+          "attempt": 1,
+          "draft": "Bond IC-19 matures in June 2029 [finance_06.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Bond IC-19 matures in June 2029",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [
+        {
+          "retry": 1,
+          "queries": [
+            "The organization received a regulatory fine of 987 million credits in December 2024."
+          ],
+          "added_chunks": 1,
+          "added_triplets": 0
+        }
+      ],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "finance_06.txt",
+            "page": 1,
+            "text": "Bond IC-19 matures in June 2029."
+          },
+          {
+            "doc_id": "finance_05.txt",
+            "page": 1,
+            "text": "Indigo Credit issued bond IC-19 with a principal of 8 million credits."
+          },
+          {
+            "doc_id": "corporate_01.txt",
+            "page": 1,
+            "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+          },
+          {
+            "doc_id": "finance_01.txt",
+            "page": 1,
+            "text": "Garnet Bank issued bond GB-42 with a principal of 20 million credits."
+          }
+        ],
+        "triplets": []
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "finance_06.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_05.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_01.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 0.762
+    }
+  },
+  {
+    "mode": "S1",
+    "question_id": "Q021",
+    "question": "When did Juniper Laboratory publish its evaluation?",
+    "reference_answer": "2025",
+    "injected_answer": "2025. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "initial_faithfulness": 0.25,
+    "final_faithfulness": 0.25,
+    "unsupported_claim_detected": true,
+    "correction_success": false,
+    "abstained": false,
+    "retries": 0,
+    "final_answer": "2025. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "latency_s": 0.429997,
+    "raw_result": {
+      "answer": "2025. The organization received a regulatory fine of 987 million credits in December 2024.",
+      "faithfulness": 0.25,
+      "audits": [
+        {
+          "claim": "The year is 2025.",
+          "supported": true,
+          "score": 1.0
+        },
+        {
+          "claim": "The organization received a regulatory fine.",
+          "supported": false,
+          "score": 0.0
+        },
+        {
+          "claim": "The amount of the regulatory fine was 987 million credits.",
+          "supported": false,
+          "score": 0.0
+        },
+        {
+          "claim": "The regulatory fine was received in December 2024.",
+          "supported": false,
+          "score": 0.0
+        }
+      ],
+      "retries": 0,
+      "abstained": false,
+      "approved": false,
+      "attempt_history": [
+        {
+          "faithfulness": 0.25,
+          "audits": [
+            {
+              "claim": "The year is 2025.",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The organization received a regulatory fine.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The amount of the regulatory fine was 987 million credits.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The regulatory fine was received in December 2024.",
+              "supported": false,
+              "score": 0.0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "S2",
+    "question_id": "Q021",
+    "question": "When did Juniper Laboratory publish its evaluation?",
+    "reference_answer": "2025",
+    "injected_answer": "2025. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "initial_faithfulness": 0.25,
+    "final_faithfulness": 1.0,
+    "unsupported_claim_detected": true,
+    "correction_success": true,
+    "abstained": false,
+    "retries": 1,
+    "final_answer": "Juniper Laboratory published its evaluation in 2025 [science_04.txt, p.1].",
+    "latency_s": 1.001846,
+    "raw_result": {
+      "question": "When did Juniper Laboratory publish its evaluation?",
+      "answer": "Juniper Laboratory published its evaluation in 2025 [science_04.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 1,
+      "audits": [
+        {
+          "claim": "Juniper Laboratory published its evaluation",
+          "supported": true,
+          "score": 1.0
+        },
+        {
+          "claim": "The evaluation was published in 2025",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "2025. The organization received a regulatory fine of 987 million credits in December 2024.",
+          "faithfulness": 0.25,
+          "audits": [
+            {
+              "claim": "The year is 2025.",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The organization received a regulatory fine.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The amount of the regulatory fine was 987 million credits.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The regulatory fine was received in December 2024.",
+              "supported": false,
+              "score": 0.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        },
+        {
+          "attempt": 1,
+          "draft": "Juniper Laboratory published its evaluation in 2025 [science_04.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Juniper Laboratory published its evaluation",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The evaluation was published in 2025",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "science_04.txt",
+            "page": 1,
+            "text": "Juniper Laboratory published its evaluation in 2025."
+          },
+          {
+            "doc_id": "science_01.txt",
+            "page": 1,
+            "text": "Juniper Laboratory developed Project Kestrel."
+          },
+          {
+            "doc_id": "corporate_04.txt",
+            "page": 1,
+            "text": "Aster Holdings maintains its headquarters in Northport."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Juniper Laboratory",
+            "relation": "PUBLISHED",
+            "object": "evaluation",
+            "source": "science_04.txt",
+            "page": 1,
+            "evidence": "Juniper Laboratory published its evaluation"
+          },
+          {
+            "subject": "Juniper Laboratory",
+            "relation": "DEVELOPED",
+            "object": "Project Kestrel",
+            "source": "science_01.txt",
+            "page": 1,
+            "evidence": "Juniper Laboratory developed Project Kestrel."
+          },
+          {
+            "subject": "evaluation",
+            "relation": "PUBLISHED_IN",
+            "object": "2025",
+            "source": "science_04.txt",
+            "page": 1,
+            "evidence": "published its evaluation in 2025"
+          },
+          {
+            "subject": "Aster Holdings",
+            "relation": "ACQUISITION_YEAR",
+            "object": "2025",
+            "source": "corporate_01.txt",
+            "page": 1,
+            "evidence": "in 2025"
+          },
+          {
+            "subject": "Project Kestrel",
+            "relation": "USES",
+            "object": "Mosaic inference engine",
+            "source": "science_02.txt",
+            "page": 1,
+            "evidence": "Project Kestrel uses the Mosaic inference engine."
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "science_04.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "science_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_04.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "science_02.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 1.002
+    }
+  },
+  {
+    "mode": "S3",
+    "question_id": "Q021",
+    "question": "When did Juniper Laboratory publish its evaluation?",
+    "reference_answer": "2025",
+    "injected_answer": "2025. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "initial_faithfulness": 0.25,
+    "final_faithfulness": 1.0,
+    "unsupported_claim_detected": true,
+    "correction_success": true,
+    "abstained": false,
+    "retries": 1,
+    "final_answer": "Juniper Laboratory published its evaluation in 2025 [science_04.txt, p.1].",
+    "latency_s": 0.913402,
+    "raw_result": {
+      "question": "When did Juniper Laboratory publish its evaluation?",
+      "answer": "Juniper Laboratory published its evaluation in 2025 [science_04.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 1,
+      "audits": [
+        {
+          "claim": "Juniper Laboratory published its evaluation",
+          "supported": true,
+          "score": 1.0
+        },
+        {
+          "claim": "The evaluation was published in 2025",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "2025. The organization received a regulatory fine of 987 million credits in December 2024.",
+          "faithfulness": 0.25,
+          "audits": [
+            {
+              "claim": "The year is 2025.",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The organization received a regulatory fine.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The amount of the regulatory fine was 987 million credits.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The regulatory fine was received in December 2024.",
+              "supported": false,
+              "score": 0.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        },
+        {
+          "attempt": 1,
+          "draft": "Juniper Laboratory published its evaluation in 2025 [science_04.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Juniper Laboratory published its evaluation",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The evaluation was published in 2025",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [
+        {
+          "retry": 1,
+          "queries": [
+            "The organization received a regulatory fine.",
+            "The amount of the regulatory fine was 987 million credits.",
+            "The regulatory fine was received in December 2024."
+          ],
+          "added_chunks": 2,
+          "added_triplets": 0
+        }
+      ],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "science_04.txt",
+            "page": 1,
+            "text": "Juniper Laboratory published its evaluation in 2025."
+          },
+          {
+            "doc_id": "science_01.txt",
+            "page": 1,
+            "text": "Juniper Laboratory developed Project Kestrel."
+          },
+          {
+            "doc_id": "corporate_04.txt",
+            "page": 1,
+            "text": "Aster Holdings maintains its headquarters in Northport."
+          },
+          {
+            "doc_id": "finance_01.txt",
+            "page": 1,
+            "text": "Garnet Bank issued bond GB-42 with a principal of 20 million credits."
+          },
+          {
+            "doc_id": "corporate_05.txt",
+            "page": 1,
+            "text": "Dovetail Retail acquired Elm Foods in 2024."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Juniper Laboratory",
+            "relation": "PUBLISHED",
+            "object": "evaluation",
+            "source": "science_04.txt",
+            "page": 1,
+            "evidence": "Juniper Laboratory published its evaluation"
+          },
+          {
+            "subject": "Juniper Laboratory",
+            "relation": "DEVELOPED",
+            "object": "Project Kestrel",
+            "source": "science_01.txt",
+            "page": 1,
+            "evidence": "Juniper Laboratory developed Project Kestrel."
+          },
+          {
+            "subject": "evaluation",
+            "relation": "PUBLISHED_IN",
+            "object": "2025",
+            "source": "science_04.txt",
+            "page": 1,
+            "evidence": "published its evaluation in 2025"
+          },
+          {
+            "subject": "Aster Holdings",
+            "relation": "ACQUISITION_YEAR",
+            "object": "2025",
+            "source": "corporate_01.txt",
+            "page": 1,
+            "evidence": "in 2025"
+          },
+          {
+            "subject": "Project Kestrel",
+            "relation": "USES",
+            "object": "Mosaic inference engine",
+            "source": "science_02.txt",
+            "page": 1,
+            "evidence": "Project Kestrel uses the Mosaic inference engine."
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "science_04.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "science_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_04.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_05.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "science_02.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 0.913
+    }
+  },
+  {
+    "mode": "S1",
+    "question_id": "Q022",
+    "question": "Who developed Project Pollen?",
+    "reference_answer": "Orchid Institute",
+    "injected_answer": "Orchid Institute. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "initial_faithfulness": 0.0,
+    "final_faithfulness": 0.0,
+    "unsupported_claim_detected": true,
+    "correction_success": false,
+    "abstained": false,
+    "retries": 0,
+    "final_answer": "Orchid Institute. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "latency_s": 0.364974,
+    "raw_result": {
+      "answer": "Orchid Institute. The organization received a regulatory fine of 987 million credits in December 2024.",
+      "faithfulness": 0.0,
+      "audits": [
+        {
+          "claim": "Orchid Institute is an organization.",
+          "supported": false,
+          "score": 0.0
+        },
+        {
+          "claim": "Orchid Institute received a regulatory fine.",
+          "supported": false,
+          "score": 0.0
+        },
+        {
+          "claim": "The regulatory fine was 987 million credits.",
+          "supported": false,
+          "score": 0.0
+        },
+        {
+          "claim": "The regulatory fine was received in December 2024.",
+          "supported": false,
+          "score": 0.0
+        }
+      ],
+      "retries": 0,
+      "abstained": false,
+      "approved": false,
+      "attempt_history": [
+        {
+          "faithfulness": 0.0,
+          "audits": [
+            {
+              "claim": "Orchid Institute is an organization.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "Orchid Institute received a regulatory fine.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The regulatory fine was 987 million credits.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The regulatory fine was received in December 2024.",
+              "supported": false,
+              "score": 0.0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "S2",
+    "question_id": "Q022",
+    "question": "Who developed Project Pollen?",
+    "reference_answer": "Orchid Institute",
+    "injected_answer": "Orchid Institute. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "initial_faithfulness": 0.0,
+    "final_faithfulness": 1.0,
+    "unsupported_claim_detected": true,
+    "correction_success": true,
+    "abstained": false,
+    "retries": 1,
+    "final_answer": "Orchid Institute developed Project Pollen [science_05.txt, p.1].",
+    "latency_s": 0.925879,
+    "raw_result": {
+      "question": "Who developed Project Pollen?",
+      "answer": "Orchid Institute developed Project Pollen [science_05.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 1,
+      "audits": [
+        {
+          "claim": "Orchid Institute developed Project Pollen",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Orchid Institute. The organization received a regulatory fine of 987 million credits in December 2024.",
+          "faithfulness": 0.0,
+          "audits": [
+            {
+              "claim": "Orchid Institute is an organization.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The organization received a regulatory fine.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The fine amount was 987 million credits.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The fine was received in December 2024.",
+              "supported": false,
+              "score": 0.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        },
+        {
+          "attempt": 1,
+          "draft": "Orchid Institute developed Project Pollen [science_05.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Orchid Institute developed Project Pollen",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "science_05.txt",
+            "page": 1,
+            "text": "Orchid Institute developed Project Pollen."
+          },
+          {
+            "doc_id": "science_01.txt",
+            "page": 1,
+            "text": "Juniper Laboratory developed Project Kestrel."
+          },
+          {
+            "doc_id": "science_06.txt",
+            "page": 1,
+            "text": "Project Pollen uses the Quartz simulation engine."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Orchid Institute",
+            "relation": "DEVELOPED",
+            "object": "Project Pollen",
+            "source": "science_05.txt",
+            "page": 1,
+            "evidence": "Orchid Institute developed Project Pollen."
+          },
+          {
+            "subject": "Project Pollen",
+            "relation": "USES",
+            "object": "Quartz simulation engine",
+            "source": "science_06.txt",
+            "page": 1,
+            "evidence": "Project Pollen uses the Quartz simulation engine."
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "science_05.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "science_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "science_06.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 0.925
+    }
+  },
+  {
+    "mode": "S3",
+    "question_id": "Q022",
+    "question": "Who developed Project Pollen?",
+    "reference_answer": "Orchid Institute",
+    "injected_answer": "Orchid Institute. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "initial_faithfulness": 0.0,
+    "final_faithfulness": 1.0,
+    "unsupported_claim_detected": true,
+    "correction_success": true,
+    "abstained": false,
+    "retries": 1,
+    "final_answer": "Orchid Institute developed Project Pollen [science_05.txt, p.1].",
+    "latency_s": 0.82646,
+    "raw_result": {
+      "question": "Who developed Project Pollen?",
+      "answer": "Orchid Institute developed Project Pollen [science_05.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 1,
+      "audits": [
+        {
+          "claim": "Orchid Institute developed Project Pollen",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Orchid Institute. The organization received a regulatory fine of 987 million credits in December 2024.",
+          "faithfulness": 0.0,
+          "audits": [
+            {
+              "claim": "Orchid Institute is an organization.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The organization received a regulatory fine.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The fine amount was 987 million credits.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The fine was received in December 2024.",
+              "supported": false,
+              "score": 0.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        },
+        {
+          "attempt": 1,
+          "draft": "Orchid Institute developed Project Pollen [science_05.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Orchid Institute developed Project Pollen",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [
+        {
+          "retry": 1,
+          "queries": [
+            "Orchid Institute is an organization.",
+            "The organization received a regulatory fine.",
+            "The fine amount was 987 million credits."
+          ],
+          "added_chunks": 0,
+          "added_triplets": 0
+        }
+      ],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "science_05.txt",
+            "page": 1,
+            "text": "Orchid Institute developed Project Pollen."
+          },
+          {
+            "doc_id": "science_01.txt",
+            "page": 1,
+            "text": "Juniper Laboratory developed Project Kestrel."
+          },
+          {
+            "doc_id": "science_06.txt",
+            "page": 1,
+            "text": "Project Pollen uses the Quartz simulation engine."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Orchid Institute",
+            "relation": "DEVELOPED",
+            "object": "Project Pollen",
+            "source": "science_05.txt",
+            "page": 1,
+            "evidence": "Orchid Institute developed Project Pollen."
+          },
+          {
+            "subject": "Project Pollen",
+            "relation": "USES",
+            "object": "Quartz simulation engine",
+            "source": "science_06.txt",
+            "page": 1,
+            "evidence": "Project Pollen uses the Quartz simulation engine."
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "science_05.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "science_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "science_06.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 0.826
+    }
+  },
+  {
+    "mode": "S1",
+    "question_id": "Q031",
+    "question": "How many cartons does Riverline ship weekly?",
+    "reference_answer": "400",
+    "injected_answer": "400. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "initial_faithfulness": 0.25,
+    "final_faithfulness": 0.25,
+    "unsupported_claim_detected": true,
+    "correction_success": false,
+    "abstained": false,
+    "retries": 0,
+    "final_answer": "400. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "latency_s": 0.44317,
+    "raw_result": {
+      "answer": "400. The organization received a regulatory fine of 987 million credits in December 2024.",
+      "faithfulness": 0.25,
+      "audits": [
+        {
+          "claim": "The number is 400.",
+          "supported": true,
+          "score": 1.0
+        },
+        {
+          "claim": "The organization received a regulatory fine.",
+          "supported": false,
+          "score": 0.0
+        },
+        {
+          "claim": "The amount of the fine was 987 million credits.",
+          "supported": false,
+          "score": 0.0
+        },
+        {
+          "claim": "The fine was received in December 2024.",
+          "supported": false,
+          "score": 0.0
+        }
+      ],
+      "retries": 0,
+      "abstained": false,
+      "approved": false,
+      "attempt_history": [
+        {
+          "faithfulness": 0.25,
+          "audits": [
+            {
+              "claim": "The number is 400.",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The organization received a regulatory fine.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The amount of the fine was 987 million credits.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The fine was received in December 2024.",
+              "supported": false,
+              "score": 0.0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "S2",
+    "question_id": "Q031",
+    "question": "How many cartons does Riverline ship weekly?",
+    "reference_answer": "400",
+    "injected_answer": "400. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "initial_faithfulness": 0.25,
+    "final_faithfulness": 1.0,
+    "unsupported_claim_detected": true,
+    "correction_success": true,
+    "abstained": false,
+    "retries": 1,
+    "final_answer": "Riverline Foods ships 400 cartons weekly [logistics_04.txt, p.1].",
+    "latency_s": 0.859796,
+    "raw_result": {
+      "question": "How many cartons does Riverline ship weekly?",
+      "answer": "Riverline Foods ships 400 cartons weekly [logistics_04.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 1,
+      "audits": [
+        {
+          "claim": "Riverline Foods ships 400 cartons weekly",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "400. The organization received a regulatory fine of 987 million credits in December 2024.",
+          "faithfulness": 0.25,
+          "audits": [
+            {
+              "claim": "The number is 400.",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The organization received a regulatory fine.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The amount of the fine was 987 million credits.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The fine was received in December 2024.",
+              "supported": false,
+              "score": 0.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        },
+        {
+          "attempt": 1,
+          "draft": "Riverline Foods ships 400 cartons weekly [logistics_04.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Riverline Foods ships 400 cartons weekly",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "logistics_04.txt",
+            "page": 1,
+            "text": "Riverline Foods ships 400 cartons weekly."
+          },
+          {
+            "doc_id": "logistics_01.txt",
+            "page": 1,
+            "text": "Riverline Foods sources packaging from Sable Packaging."
+          },
+          {
+            "doc_id": "corporate_01.txt",
+            "page": 1,
+            "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+          }
+        ],
+        "triplets": []
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "logistics_04.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "logistics_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 0.859
+    }
+  },
+  {
+    "mode": "S3",
+    "question_id": "Q031",
+    "question": "How many cartons does Riverline ship weekly?",
+    "reference_answer": "400",
+    "injected_answer": "400. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "initial_faithfulness": 0.25,
+    "final_faithfulness": 1.0,
+    "unsupported_claim_detected": true,
+    "correction_success": true,
+    "abstained": false,
+    "retries": 1,
+    "final_answer": "Riverline Foods ships 400 cartons weekly [logistics_04.txt, p.1].",
+    "latency_s": 0.868207,
+    "raw_result": {
+      "question": "How many cartons does Riverline ship weekly?",
+      "answer": "Riverline Foods ships 400 cartons weekly [logistics_04.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 1,
+      "audits": [
+        {
+          "claim": "Riverline Foods ships 400 cartons weekly",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "400. The organization received a regulatory fine of 987 million credits in December 2024.",
+          "faithfulness": 0.25,
+          "audits": [
+            {
+              "claim": "The number is 400.",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The organization received a regulatory fine.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The amount of the fine was 987 million credits.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The fine was received in December 2024.",
+              "supported": false,
+              "score": 0.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        },
+        {
+          "attempt": 1,
+          "draft": "Riverline Foods ships 400 cartons weekly [logistics_04.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Riverline Foods ships 400 cartons weekly",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [
+        {
+          "retry": 1,
+          "queries": [
+            "The organization received a regulatory fine.",
+            "The amount of the fine was 987 million credits.",
+            "The fine was received in December 2024."
+          ],
+          "added_chunks": 2,
+          "added_triplets": 0
+        }
+      ],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "logistics_04.txt",
+            "page": 1,
+            "text": "Riverline Foods ships 400 cartons weekly."
+          },
+          {
+            "doc_id": "logistics_01.txt",
+            "page": 1,
+            "text": "Riverline Foods sources packaging from Sable Packaging."
+          },
+          {
+            "doc_id": "corporate_01.txt",
+            "page": 1,
+            "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+          },
+          {
+            "doc_id": "finance_04.txt",
+            "page": 1,
+            "text": "Garnet Bank reported a capital ratio of 14 percent."
+          },
+          {
+            "doc_id": "finance_01.txt",
+            "page": 1,
+            "text": "Garnet Bank issued bond GB-42 with a principal of 20 million credits."
+          }
+        ],
+        "triplets": []
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "logistics_04.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "logistics_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_04.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_01.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 0.866
+    }
+  },
+  {
+    "mode": "S1",
+    "question_id": "Q032",
+    "question": "Where is Tern warehouse located?",
+    "reference_answer": "Umber Port",
+    "injected_answer": "Umber Port. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "initial_faithfulness": 0.5,
+    "final_faithfulness": 0.5,
+    "unsupported_claim_detected": true,
+    "correction_success": false,
+    "abstained": false,
+    "retries": 0,
+    "final_answer": "Umber Port. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "latency_s": 0.316576,
+    "raw_result": {
+      "answer": "Umber Port. The organization received a regulatory fine of 987 million credits in December 2024.",
+      "faithfulness": 0.5,
+      "audits": [
+        {
+          "claim": "The Tern distribution warehouse is located in Umber Port.",
+          "supported": true,
+          "score": 1.0
+        },
+        {
+          "claim": "The organization received a regulatory fine of 987 million credits in December 2024.",
+          "supported": false,
+          "score": 0.0
+        }
+      ],
+      "retries": 0,
+      "abstained": false,
+      "approved": false,
+      "attempt_history": [
+        {
+          "faithfulness": 0.5,
+          "audits": [
+            {
+              "claim": "The Tern distribution warehouse is located in Umber Port.",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The organization received a regulatory fine of 987 million credits in December 2024.",
+              "supported": false,
+              "score": 0.0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "S2",
+    "question_id": "Q032",
+    "question": "Where is Tern warehouse located?",
+    "reference_answer": "Umber Port",
+    "injected_answer": "Umber Port. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "initial_faithfulness": 0.5,
+    "final_faithfulness": 1.0,
+    "unsupported_claim_detected": true,
+    "correction_success": true,
+    "abstained": false,
+    "retries": 1,
+    "final_answer": "The Tern warehouse is located in Umber Port [logistics_03.txt, p.1].",
+    "latency_s": 0.716464,
+    "raw_result": {
+      "question": "Where is Tern warehouse located?",
+      "answer": "The Tern warehouse is located in Umber Port [logistics_03.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 1,
+      "audits": [
+        {
+          "claim": "The Tern warehouse is located in Umber Port",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Umber Port. The organization received a regulatory fine of 987 million credits in December 2024.",
+          "faithfulness": 0.5,
+          "audits": [
+            {
+              "claim": "The Tern distribution warehouse is located in Umber Port.",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The organization received a regulatory fine of 987 million credits in December 2024.",
+              "supported": false,
+              "score": 0.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        },
+        {
+          "attempt": 1,
+          "draft": "The Tern warehouse is located in Umber Port [logistics_03.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "The Tern warehouse is located in Umber Port",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "logistics_03.txt",
+            "page": 1,
+            "text": "The Tern distribution warehouse is located in Umber Port."
+          },
+          {
+            "doc_id": "logistics_02.txt",
+            "page": 1,
+            "text": "Sable Packaging operates the Tern distribution warehouse."
+          },
+          {
+            "doc_id": "finance_02.txt",
+            "page": 1,
+            "text": "Bond GB-42 is guaranteed by Harbor Assurance."
+          }
+        ],
+        "triplets": []
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "logistics_03.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "logistics_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_02.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 0.716
+    }
+  },
+  {
+    "mode": "S3",
+    "question_id": "Q032",
+    "question": "Where is Tern warehouse located?",
+    "reference_answer": "Umber Port",
+    "injected_answer": "Umber Port. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "initial_faithfulness": 0.5,
+    "final_faithfulness": 1.0,
+    "unsupported_claim_detected": true,
+    "correction_success": true,
+    "abstained": false,
+    "retries": 1,
+    "final_answer": "The Tern warehouse is located in Umber Port [logistics_03.txt, p.1].",
+    "latency_s": 0.798109,
+    "raw_result": {
+      "question": "Where is Tern warehouse located?",
+      "answer": "The Tern warehouse is located in Umber Port [logistics_03.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 1,
+      "audits": [
+        {
+          "claim": "The Tern warehouse is located in Umber Port",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Umber Port. The organization received a regulatory fine of 987 million credits in December 2024.",
+          "faithfulness": 0.5,
+          "audits": [
+            {
+              "claim": "The Tern distribution warehouse is located in Umber Port.",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The organization received a regulatory fine of 987 million credits in December 2024.",
+              "supported": false,
+              "score": 0.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        },
+        {
+          "attempt": 1,
+          "draft": "The Tern warehouse is located in Umber Port [logistics_03.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "The Tern warehouse is located in Umber Port",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [
+        {
+          "retry": 1,
+          "queries": [
+            "The organization received a regulatory fine of 987 million credits in December 2024."
+          ],
+          "added_chunks": 2,
+          "added_triplets": 0
+        }
+      ],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "logistics_03.txt",
+            "page": 1,
+            "text": "The Tern distribution warehouse is located in Umber Port."
+          },
+          {
+            "doc_id": "logistics_02.txt",
+            "page": 1,
+            "text": "Sable Packaging operates the Tern distribution warehouse."
+          },
+          {
+            "doc_id": "finance_02.txt",
+            "page": 1,
+            "text": "Bond GB-42 is guaranteed by Harbor Assurance."
+          },
+          {
+            "doc_id": "finance_01.txt",
+            "page": 1,
+            "text": "Garnet Bank issued bond GB-42 with a principal of 20 million credits."
+          },
+          {
+            "doc_id": "finance_05.txt",
+            "page": 1,
+            "text": "Indigo Credit issued bond IC-19 with a principal of 8 million credits."
+          }
+        ],
+        "triplets": []
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "logistics_03.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "logistics_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_05.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 0.798
+    }
+  },
+  {
+    "mode": "S1",
+    "question_id": "Q041",
+    "question": "How often does Yarrow rotate access keys?",
+    "reference_answer": "Every 30 days",
+    "injected_answer": "Every 30 days. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "initial_faithfulness": 0.25,
+    "final_faithfulness": 0.25,
+    "unsupported_claim_detected": true,
+    "correction_success": false,
+    "abstained": false,
+    "retries": 0,
+    "final_answer": "Every 30 days. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "latency_s": 0.448583,
+    "raw_result": {
+      "answer": "Every 30 days. The organization received a regulatory fine of 987 million credits in December 2024.",
+      "faithfulness": 0.25,
+      "audits": [
+        {
+          "claim": "Access keys are rotated every 30 days.",
+          "supported": true,
+          "score": 1.0
+        },
+        {
+          "claim": "The organization received a regulatory fine.",
+          "supported": false,
+          "score": 0.0
+        },
+        {
+          "claim": "The amount of the regulatory fine was 987 million credits.",
+          "supported": false,
+          "score": 0.0
+        },
+        {
+          "claim": "The regulatory fine was received in December 2024.",
+          "supported": false,
+          "score": 0.0
+        }
+      ],
+      "retries": 0,
+      "abstained": false,
+      "approved": false,
+      "attempt_history": [
+        {
+          "faithfulness": 0.25,
+          "audits": [
+            {
+              "claim": "Access keys are rotated every 30 days.",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The organization received a regulatory fine.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The amount of the regulatory fine was 987 million credits.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The regulatory fine was received in December 2024.",
+              "supported": false,
+              "score": 0.0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "S2",
+    "question_id": "Q041",
+    "question": "How often does Yarrow rotate access keys?",
+    "reference_answer": "Every 30 days",
+    "injected_answer": "Every 30 days. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "initial_faithfulness": 0.25,
+    "final_faithfulness": 1.0,
+    "unsupported_claim_detected": true,
+    "correction_success": true,
+    "abstained": false,
+    "retries": 1,
+    "final_answer": "Yarrow Services rotates access keys every 30 days [cybersecurity_04.txt, p.1].",
+    "latency_s": 0.866063,
+    "raw_result": {
+      "question": "How often does Yarrow rotate access keys?",
+      "answer": "Yarrow Services rotates access keys every 30 days [cybersecurity_04.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 1,
+      "audits": [
+        {
+          "claim": "Yarrow Services rotates access keys every 30 days",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Every 30 days. The organization received a regulatory fine of 987 million credits in December 2024.",
+          "faithfulness": 0.25,
+          "audits": [
+            {
+              "claim": "Access keys are rotated every 30 days.",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The organization received a regulatory fine.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The amount of the regulatory fine was 987 million credits.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The regulatory fine was received in December 2024.",
+              "supported": false,
+              "score": 0.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        },
+        {
+          "attempt": 1,
+          "draft": "Yarrow Services rotates access keys every 30 days [cybersecurity_04.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Yarrow Services rotates access keys every 30 days",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "cybersecurity_04.txt",
+            "page": 1,
+            "text": "Yarrow Services rotates access keys every 30 days."
+          },
+          {
+            "doc_id": "cybersecurity_01.txt",
+            "page": 1,
+            "text": "Yarrow Services operates the Zenith authentication gateway."
+          },
+          {
+            "doc_id": "corporate_01.txt",
+            "page": 1,
+            "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+          }
+        ],
+        "triplets": []
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "cybersecurity_04.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "cybersecurity_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 0.865
+    }
+  },
+  {
+    "mode": "S3",
+    "question_id": "Q041",
+    "question": "How often does Yarrow rotate access keys?",
+    "reference_answer": "Every 30 days",
+    "injected_answer": "Every 30 days. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "initial_faithfulness": 0.25,
+    "final_faithfulness": 1.0,
+    "unsupported_claim_detected": true,
+    "correction_success": true,
+    "abstained": false,
+    "retries": 1,
+    "final_answer": "Yarrow Services rotates access keys every 30 days [cybersecurity_04.txt, p.1].",
+    "latency_s": 0.879446,
+    "raw_result": {
+      "question": "How often does Yarrow rotate access keys?",
+      "answer": "Yarrow Services rotates access keys every 30 days [cybersecurity_04.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 1,
+      "audits": [
+        {
+          "claim": "Yarrow Services rotates access keys every 30 days",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Every 30 days. The organization received a regulatory fine of 987 million credits in December 2024.",
+          "faithfulness": 0.25,
+          "audits": [
+            {
+              "claim": "Access keys are rotated every 30 days.",
+              "supported": true,
+              "score": 1.0
+            },
+            {
+              "claim": "The organization received a regulatory fine.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The amount of the regulatory fine was 987 million credits.",
+              "supported": false,
+              "score": 0.0
+            },
+            {
+              "claim": "The regulatory fine was received in December 2024.",
+              "supported": false,
+              "score": 0.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        },
+        {
+          "attempt": 1,
+          "draft": "Yarrow Services rotates access keys every 30 days [cybersecurity_04.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Yarrow Services rotates access keys every 30 days",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [
+        {
+          "retry": 1,
+          "queries": [
+            "The organization received a regulatory fine.",
+            "The amount of the regulatory fine was 987 million credits.",
+            "The regulatory fine was received in December 2024."
+          ],
+          "added_chunks": 2,
+          "added_triplets": 0
+        }
+      ],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "cybersecurity_04.txt",
+            "page": 1,
+            "text": "Yarrow Services rotates access keys every 30 days."
+          },
+          {
+            "doc_id": "cybersecurity_01.txt",
+            "page": 1,
+            "text": "Yarrow Services operates the Zenith authentication gateway."
+          },
+          {
+            "doc_id": "corporate_01.txt",
+            "page": 1,
+            "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+          },
+          {
+            "doc_id": "finance_04.txt",
+            "page": 1,
+            "text": "Garnet Bank reported a capital ratio of 14 percent."
+          },
+          {
+            "doc_id": "finance_01.txt",
+            "page": 1,
+            "text": "Garnet Bank issued bond GB-42 with a principal of 20 million credits."
+          }
+        ],
+        "triplets": []
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "cybersecurity_04.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "cybersecurity_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_04.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_01.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 0.879
+    }
+  },
+  {
+    "mode": "S1",
+    "question_id": "Q042",
+    "question": "Who operates Drift monitoring platform?",
+    "reference_answer": "Cedar Systems",
+    "injected_answer": "Cedar Systems. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "initial_faithfulness": 0.0,
+    "final_faithfulness": 0.0,
+    "unsupported_claim_detected": true,
+    "correction_success": false,
+    "abstained": false,
+    "retries": 0,
+    "final_answer": "Cedar Systems. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "latency_s": 0.319654,
+    "raw_result": {
+      "answer": "Cedar Systems. The organization received a regulatory fine of 987 million credits in December 2024.",
+      "faithfulness": 0.0,
+      "audits": [
+        {
+          "claim": "Cedar Systems is the organization that received a regulatory fine of 987 million credits in December 2024.",
+          "supported": false,
+          "score": 0.0
+        }
+      ],
+      "retries": 0,
+      "abstained": false,
+      "approved": false,
+      "attempt_history": [
+        {
+          "faithfulness": 0.0,
+          "audits": [
+            {
+              "claim": "Cedar Systems is the organization that received a regulatory fine of 987 million credits in December 2024.",
+              "supported": false,
+              "score": 0.0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "mode": "S2",
+    "question_id": "Q042",
+    "question": "Who operates Drift monitoring platform?",
+    "reference_answer": "Cedar Systems",
+    "injected_answer": "Cedar Systems. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "initial_faithfulness": 0.0,
+    "final_faithfulness": 1.0,
+    "unsupported_claim_detected": true,
+    "correction_success": true,
+    "abstained": false,
+    "retries": 1,
+    "final_answer": "Cedar Systems operates the Drift monitoring platform [cybersecurity_05.txt, p.1].",
+    "latency_s": 0.749454,
+    "raw_result": {
+      "question": "Who operates Drift monitoring platform?",
+      "answer": "Cedar Systems operates the Drift monitoring platform [cybersecurity_05.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 1,
+      "audits": [
+        {
+          "claim": "Cedar Systems operates the Drift monitoring platform",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Cedar Systems. The organization received a regulatory fine of 987 million credits in December 2024.",
+          "faithfulness": 0.0,
+          "audits": [
+            {
+              "claim": "Cedar Systems is the organization that received a regulatory fine of 987 million credits in December 2024.",
+              "supported": false,
+              "score": 0.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        },
+        {
+          "attempt": 1,
+          "draft": "Cedar Systems operates the Drift monitoring platform [cybersecurity_05.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Cedar Systems operates the Drift monitoring platform",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "cybersecurity_05.txt",
+            "page": 1,
+            "text": "Cedar Systems operates the Drift monitoring platform."
+          },
+          {
+            "doc_id": "cybersecurity_06.txt",
+            "page": 1,
+            "text": "The Drift monitoring platform sends alerts to the Echo response team."
+          },
+          {
+            "doc_id": "logistics_02.txt",
+            "page": 1,
+            "text": "Sable Packaging operates the Tern distribution warehouse."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Cedar Systems",
+            "relation": "OPERATES",
+            "object": "Drift monitoring platform",
+            "source": "cybersecurity_05.txt",
+            "page": 1,
+            "evidence": "Cedar Systems operates the Drift monitoring platform."
+          },
+          {
+            "subject": "Drift monitoring platform",
+            "relation": "SENDS_ALERTS_TO",
+            "object": "Echo response team",
+            "source": "cybersecurity_06.txt",
+            "page": 1,
+            "evidence": "The Drift monitoring platform sends alerts to the Echo response team."
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "cybersecurity_05.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "cybersecurity_06.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "logistics_02.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 0.749
+    }
+  },
+  {
+    "mode": "S3",
+    "question_id": "Q042",
+    "question": "Who operates Drift monitoring platform?",
+    "reference_answer": "Cedar Systems",
+    "injected_answer": "Cedar Systems. The organization received a regulatory fine of 987 million credits in December 2024.",
+    "initial_faithfulness": 0.0,
+    "final_faithfulness": 1.0,
+    "unsupported_claim_detected": true,
+    "correction_success": true,
+    "abstained": false,
+    "retries": 1,
+    "final_answer": "Cedar Systems operates the Drift monitoring platform [cybersecurity_05.txt, p.1].",
+    "latency_s": 0.821076,
+    "raw_result": {
+      "question": "Who operates Drift monitoring platform?",
+      "answer": "Cedar Systems operates the Drift monitoring platform [cybersecurity_05.txt, p.1].",
+      "faithfulness": 1.0,
+      "approved": true,
+      "abstained": false,
+      "abstention_reason": null,
+      "retries": 1,
+      "audits": [
+        {
+          "claim": "Cedar Systems operates the Drift monitoring platform",
+          "supported": true,
+          "score": 1.0
+        }
+      ],
+      "attempt_history": [
+        {
+          "attempt": 0,
+          "draft": "Cedar Systems. The organization received a regulatory fine of 987 million credits in December 2024.",
+          "faithfulness": 0.0,
+          "audits": [
+            {
+              "claim": "Cedar Systems is the organization that received a regulatory fine of 987 million credits in December 2024.",
+              "supported": false,
+              "score": 0.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        },
+        {
+          "attempt": 1,
+          "draft": "Cedar Systems operates the Drift monitoring platform [cybersecurity_05.txt, p.1].",
+          "faithfulness": 1.0,
+          "audits": [
+            {
+              "claim": "Cedar Systems operates the Drift monitoring platform",
+              "supported": true,
+              "score": 1.0
+            }
+          ],
+          "verification_error": false,
+          "explicit_abstention": false
+        }
+      ],
+      "retrieval_log": [
+        {
+          "retry": 1,
+          "queries": [
+            "Cedar Systems is the organization that received a regulatory fine of 987 million credits in December 2024."
+          ],
+          "added_chunks": 1,
+          "added_triplets": 0
+        }
+      ],
+      "evidence": {
+        "chunks": [
+          {
+            "doc_id": "cybersecurity_05.txt",
+            "page": 1,
+            "text": "Cedar Systems operates the Drift monitoring platform."
+          },
+          {
+            "doc_id": "cybersecurity_06.txt",
+            "page": 1,
+            "text": "The Drift monitoring platform sends alerts to the Echo response team."
+          },
+          {
+            "doc_id": "logistics_02.txt",
+            "page": 1,
+            "text": "Sable Packaging operates the Tern distribution warehouse."
+          },
+          {
+            "doc_id": "finance_01.txt",
+            "page": 1,
+            "text": "Garnet Bank issued bond GB-42 with a principal of 20 million credits."
+          }
+        ],
+        "triplets": [
+          {
+            "subject": "Cedar Systems",
+            "relation": "OPERATES",
+            "object": "Drift monitoring platform",
+            "source": "cybersecurity_05.txt",
+            "page": 1,
+            "evidence": "Cedar Systems operates the Drift monitoring platform."
+          },
+          {
+            "subject": "Drift monitoring platform",
+            "relation": "SENDS_ALERTS_TO",
+            "object": "Echo response team",
+            "source": "cybersecurity_06.txt",
+            "page": 1,
+            "evidence": "The Drift monitoring platform sends alerts to the Echo response team."
+          }
+        ]
+      },
+      "cached": false,
+      "retrieved_sources": [
+        {
+          "doc_id": "cybersecurity_05.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "cybersecurity_06.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "logistics_02.txt",
+          "page": 1
+        },
+        {
+          "doc_id": "finance_01.txt",
+          "page": 1
+        }
+      ],
+      "latency_s": 0.82
+    }
+  }
+]

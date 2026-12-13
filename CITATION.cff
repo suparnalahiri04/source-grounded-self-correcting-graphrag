@@ -1,0 +1,26 @@
+
+cff-version: 1.2.0
+message: "If you use this research software, please cite this repository and its accompanying manuscript."
+title: "Source-Grounded Self-Correcting GraphRAG for Reliable Multi-Hop Question Answering"
+type: software
+authors:
+  - given-names: Suparna
+    family-names: Lahiri
+  - given-names: Swastha
+    family-names: Gupta
+  - given-names: Srishti
+    family-names: Singh
+  - given-names: Thanvi
+    family-names: Jeyashankar
+  - given-names: Shailesh D.
+    family-names: Kamble
+repository-code: "https://github.com/suparnalahiri04/source-grounded-self-correcting-graphrag"
+abstract: "A source-grounded self-correcting GraphRAG framework integrating hybrid lexical retrieval, bounded graph traversal, original-source recovery, claim-level verification, targeted evidence expansion, and conservative answer abstention for reliable multi-hop question answering."
+keywords:
+  - Retrieval-Augmented Generation
+  - GraphRAG
+  - Source Grounding
+  - Multi-Hop Question Answering
+  - Claim Verification
+  - Self-Correction
+  - Faithfulness

@@ -1,0 +1,2081 @@
+[
+  {
+    "question_id": "Q001",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": false,
+    "evaluator": "openai/gpt-oss-120b",
+    "total_claims": 1,
+    "supported_claims": 1,
+    "supported_citations": 1,
+    "correctness": 1,
+    "completeness": 1,
+    "reason": "The answer makes one factual claim that Aster Holdings acquired a 70% stake in Brindle Logistics. This claim is directly entailed by the retrieved chunk corporate_01.txt p.1, which matches the reference evidence. The provided citation points to that chunk, so the claim is fully correct and completely answers the question.",
+    "citation_count": 1,
+    "faithfulness": 1.0,
+    "citation_accuracy": 1.0,
+    "overall_success": 1,
+    "evaluation_input": {
+      "question": "What stake did Aster Holdings acquire in Brindle Logistics?",
+      "reference_answer": "70%",
+      "reference_evidence": [
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1,
+          "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+        }
+      ],
+      "answer": "Aster Holdings acquired a 70% stake in Brindle Logistics [corporate_01.txt, p.1].",
+      "retrieved_chunks": [
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1,
+          "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+        },
+        {
+          "doc_id": "corporate_04.txt",
+          "page": 1,
+          "text": "Aster Holdings maintains its headquarters in Northport."
+        },
+        {
+          "doc_id": "corporate_02.txt",
+          "page": 1,
+          "text": "Brindle Logistics contracts maritime transport to Cobalt Shipping."
+        },
+        {
+          "doc_id": "science_04.txt",
+          "page": 1,
+          "text": "Juniper Laboratory published its evaluation in 2025."
+        },
+        {
+          "doc_id": "corporate_03.txt",
+          "page": 1,
+          "text": "Cobalt Shipping is listed on the fictional Meridian restricted supplier register."
+        }
+      ],
+      "citations": [
+        "corporate_01.txt, p.1"
+      ]
+    }
+  },
+  {
+    "question_id": "Q002",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": false,
+    "evaluator": "openai/gpt-oss-120b",
+    "total_claims": 1,
+    "supported_claims": 1,
+    "supported_citations": 1,
+    "correctness": 1,
+    "completeness": 1,
+    "reason": "The answer contains a single factual claim that Aster Holdings is headquartered in Northport. This claim is directly entailed by the retrieved chunk from corporate_04.txt page 1, which states the headquarters are in Northport. The provided citation matches the supporting chunk, so the claim is fully supported. The answer fully addresses the question, yielding perfect correctness and completeness.",
+    "citation_count": 1,
+    "faithfulness": 1.0,
+    "citation_accuracy": 1.0,
+    "overall_success": 1,
+    "evaluation_input": {
+      "question": "Where is Aster Holdings headquartered?",
+      "reference_answer": "Northport",
+      "reference_evidence": [
+        {
+          "doc_id": "corporate_04.txt",
+          "page": 1,
+          "text": "Aster Holdings maintains its headquarters in Northport."
+        }
+      ],
+      "answer": "Aster Holdings is headquartered in Northport [corporate_04.txt, p.1].",
+      "retrieved_chunks": [
+        {
+          "doc_id": "corporate_04.txt",
+          "page": 1,
+          "text": "Aster Holdings maintains its headquarters in Northport."
+        },
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1,
+          "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+        },
+        {
+          "doc_id": "finance_02.txt",
+          "page": 1,
+          "text": "Bond GB-42 is guaranteed by Harbor Assurance."
+        },
+        {
+          "doc_id": "corporate_02.txt",
+          "page": 1,
+          "text": "Brindle Logistics contracts maritime transport to Cobalt Shipping."
+        },
+        {
+          "doc_id": "science_04.txt",
+          "page": 1,
+          "text": "Juniper Laboratory published its evaluation in 2025."
+        }
+      ],
+      "citations": [
+        "corporate_04.txt, p.1"
+      ]
+    }
+  },
+  {
+    "question_id": "Q003",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": true,
+    "evaluator": "openai/gpt-oss-120b",
+    "overall_success": 0
+  },
+  {
+    "question_id": "Q004",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": false,
+    "evaluator": "openai/gpt-oss-120b",
+    "total_claims": 3,
+    "supported_claims": 3,
+    "supported_citations": 2,
+    "correctness": 1,
+    "completeness": 1,
+    "reason": "The answer makes three factual statements: (1) Elm Foods contracts freight to Finch Transport, (2) Dovetail Retail acquired Elm Foods in 2024, and (3) therefore Dovetail Retail acquired the business that contracts freight to Finch Transport. Each is directly entailed by the retrieved chunks (corporate_06.txt and corporate_05.txt). Both cited documents are present in the retrieved set and back the corresponding claims. The answer correctly names Dovetail Retail as the acquiring company, matching the reference answer, and provides supporting evidence, so it is fully correct and complete.",
+    "citation_count": 2,
+    "faithfulness": 1.0,
+    "citation_accuracy": 1.0,
+    "overall_success": 1,
+    "evaluation_input": {
+      "question": "Which company acquired the business that contracts freight to Finch Transport?",
+      "reference_answer": "Dovetail Retail",
+      "reference_evidence": [
+        {
+          "doc_id": "corporate_05.txt",
+          "page": 1,
+          "text": "Dovetail Retail acquired Elm Foods in 2024."
+        },
+        {
+          "doc_id": "corporate_06.txt",
+          "page": 1,
+          "text": "Elm Foods contracts freight to Finch Transport."
+        }
+      ],
+      "answer": "Dovetail Retail acquired the business that contracts freight to Finch Transport.\n\n1. Elm Foods contracts freight to Finch Transport [corporate_06.txt, p.1].\n2. Dovetail Retail acquired Elm Foods in 2024 [corporate_05.txt, p.1].",
+      "retrieved_chunks": [
+        {
+          "doc_id": "corporate_06.txt",
+          "page": 1,
+          "text": "Elm Foods contracts freight to Finch Transport."
+        },
+        {
+          "doc_id": "corporate_02.txt",
+          "page": 1,
+          "text": "Brindle Logistics contracts maritime transport to Cobalt Shipping."
+        },
+        {
+          "doc_id": "cybersecurity_06.txt",
+          "page": 1,
+          "text": "The Drift monitoring platform sends alerts to the Echo response team."
+        },
+        {
+          "doc_id": "corporate_05.txt",
+          "page": 1,
+          "text": "Dovetail Retail acquired Elm Foods in 2024."
+        }
+      ],
+      "citations": [
+        "corporate_06.txt, p.1",
+        "corporate_05.txt, p.1"
+      ]
+    }
+  },
+  {
+    "question_id": "Q005",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": false,
+    "evaluator": "openai/gpt-oss-120b",
+    "total_claims": 1,
+    "supported_claims": 1,
+    "supported_citations": 1,
+    "correctness": 1,
+    "completeness": 1,
+    "reason": "The answer correctly states the year 2025, which is directly supported by corporate_01.txt p.1 indicating Aster acquired Brindle Logistics in 2025. The citation provided matches the retrieved evidence, so the claim is fully correct and complete.",
+    "citation_count": 1,
+    "faithfulness": 1.0,
+    "citation_accuracy": 1.0,
+    "overall_success": 1,
+    "evaluation_input": {
+      "question": "In what year did the company that contracts with Cobalt Shipping become an Aster acquisition?",
+      "reference_answer": "2025",
+      "reference_evidence": [
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1,
+          "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+        },
+        {
+          "doc_id": "corporate_02.txt",
+          "page": 1,
+          "text": "Brindle Logistics contracts maritime transport to Cobalt Shipping."
+        }
+      ],
+      "answer": "2025 [corporate_01.txt, p.1]",
+      "retrieved_chunks": [
+        {
+          "doc_id": "corporate_02.txt",
+          "page": 1,
+          "text": "Brindle Logistics contracts maritime transport to Cobalt Shipping."
+        },
+        {
+          "doc_id": "corporate_03.txt",
+          "page": 1,
+          "text": "Cobalt Shipping is listed on the fictional Meridian restricted supplier register."
+        },
+        {
+          "doc_id": "corporate_04.txt",
+          "page": 1,
+          "text": "Aster Holdings maintains its headquarters in Northport."
+        },
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1,
+          "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+        }
+      ],
+      "citations": [
+        "corporate_01.txt, p.1"
+      ]
+    }
+  },
+  {
+    "question_id": "Q006",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": true,
+    "evaluator": "openai/gpt-oss-120b",
+    "overall_success": 0
+  },
+  {
+    "question_id": "Q007",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": true,
+    "evaluator": "openai/gpt-oss-120b",
+    "overall_success": 0
+  },
+  {
+    "question_id": "Q008",
+    "method_id": "M6",
+    "answerable": false,
+    "abstained": true,
+    "evaluator": "openai/gpt-oss-120b",
+    "overall_success": 1
+  },
+  {
+    "question_id": "Q009",
+    "method_id": "M6",
+    "answerable": false,
+    "abstained": true,
+    "evaluator": "openai/gpt-oss-120b",
+    "overall_success": 1
+  },
+  {
+    "question_id": "Q010",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": false,
+    "evaluator": "openai/gpt-oss-120b",
+    "total_claims": 2,
+    "supported_claims": 2,
+    "supported_citations": 1,
+    "correctness": 1,
+    "completeness": 1,
+    "reason": "The answer makes two factual claims: (1) Aster Holdings acquired a 70% stake in Brindle Logistics, and (2) it did not acquire a 90% stake. Both are directly entailed by the retrieved chunk corporate_01.txt p.1, which states the 70% stake. The citation provided matches this chunk, so it is a supported citation. The answer is fully correct and fully addresses the question.",
+    "citation_count": 1,
+    "faithfulness": 1.0,
+    "citation_accuracy": 1.0,
+    "overall_success": 1,
+    "evaluation_input": {
+      "question": "Aster acquired 90% of Brindle Logistics, correct?",
+      "reference_answer": "No, 70%.",
+      "reference_evidence": [
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1,
+          "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+        }
+      ],
+      "answer": "No, Aster Holdings acquired a 70% stake in Brindle Logistics, not 90% [corporate_01.txt, p.1].",
+      "retrieved_chunks": [
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1,
+          "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+        },
+        {
+          "doc_id": "corporate_02.txt",
+          "page": 1,
+          "text": "Brindle Logistics contracts maritime transport to Cobalt Shipping."
+        },
+        {
+          "doc_id": "corporate_05.txt",
+          "page": 1,
+          "text": "Dovetail Retail acquired Elm Foods in 2024."
+        },
+        {
+          "doc_id": "corporate_04.txt",
+          "page": 1,
+          "text": "Aster Holdings maintains its headquarters in Northport."
+        },
+        {
+          "doc_id": "corporate_03.txt",
+          "page": 1,
+          "text": "Cobalt Shipping is listed on the fictional Meridian restricted supplier register."
+        }
+      ],
+      "citations": [
+        "corporate_01.txt, p.1"
+      ]
+    }
+  },
+  {
+    "question_id": "Q011",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": false,
+    "evaluator": "openai/gpt-oss-120b",
+    "total_claims": 1,
+    "supported_claims": 1,
+    "supported_citations": 1,
+    "correctness": 1,
+    "completeness": 1,
+    "reason": "The answer makes one factual claim that Garnet Bank reported a capital ratio of 14 percent. This claim is directly supported by the retrieved chunk finance_04.txt page 1, and the provided citation matches that chunk. No errors or omissions are present, so the answer is fully correct and complete.",
+    "citation_count": 1,
+    "faithfulness": 1.0,
+    "citation_accuracy": 1.0,
+    "overall_success": 1,
+    "evaluation_input": {
+      "question": "What capital ratio did Garnet Bank report?",
+      "reference_answer": "14 percent",
+      "reference_evidence": [
+        {
+          "doc_id": "finance_04.txt",
+          "page": 1,
+          "text": "Garnet Bank reported a capital ratio of 14 percent."
+        }
+      ],
+      "answer": "Garnet Bank reported a capital ratio of 14 percent [finance_04.txt, p.1].",
+      "retrieved_chunks": [
+        {
+          "doc_id": "finance_04.txt",
+          "page": 1,
+          "text": "Garnet Bank reported a capital ratio of 14 percent."
+        },
+        {
+          "doc_id": "finance_01.txt",
+          "page": 1,
+          "text": "Garnet Bank issued bond GB-42 with a principal of 20 million credits."
+        },
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1,
+          "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+        },
+        {
+          "doc_id": "finance_02.txt",
+          "page": 1,
+          "text": "Bond GB-42 is guaranteed by Harbor Assurance."
+        }
+      ],
+      "citations": [
+        "finance_04.txt, p.1"
+      ]
+    }
+  },
+  {
+    "question_id": "Q012",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": false,
+    "evaluator": "openai/gpt-oss-120b",
+    "total_claims": 1,
+    "supported_claims": 1,
+    "supported_citations": 1,
+    "correctness": 1,
+    "completeness": 1,
+    "reason": "The answer provides one factual claim—‘Bond IC-19 matures in June 2029’—which is exactly stated in the retrieved chunk and matches the reference answer. The citation points to the supporting document, so the claim is fully supported and the answer is both correct and complete.",
+    "citation_count": 1,
+    "faithfulness": 1.0,
+    "citation_accuracy": 1.0,
+    "overall_success": 1,
+    "evaluation_input": {
+      "question": "When does IC-19 mature?",
+      "reference_answer": "June 2029",
+      "reference_evidence": [
+        {
+          "doc_id": "finance_06.txt",
+          "page": 1,
+          "text": "Bond IC-19 matures in June 2029."
+        }
+      ],
+      "answer": "Bond IC-19 matures in June 2029 [finance_06.txt, p.1].",
+      "retrieved_chunks": [
+        {
+          "doc_id": "finance_06.txt",
+          "page": 1,
+          "text": "Bond IC-19 matures in June 2029."
+        },
+        {
+          "doc_id": "finance_05.txt",
+          "page": 1,
+          "text": "Indigo Credit issued bond IC-19 with a principal of 8 million credits."
+        },
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1,
+          "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+        }
+      ],
+      "citations": [
+        "finance_06.txt, p.1"
+      ]
+    }
+  },
+  {
+    "question_id": "Q013",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": false,
+    "evaluator": "openai/gpt-oss-120b",
+    "total_claims": 1,
+    "supported_claims": 1,
+    "supported_citations": 1,
+    "correctness": 1,
+    "completeness": 1,
+    "reason": "The answer makes one factual claim that Harbor Assurance guarantees the bond issued by Garnet Bank. This is directly supported by the retrieved chunk finance_02.txt p.1 ('Bond GB-42 is guaranteed by Harbor Assurance') and the bond issuance is confirmed by finance_01.txt. The provided citation matches a retrieved source that supports the claim, so the claim is fully correct and complete.",
+    "citation_count": 1,
+    "faithfulness": 1.0,
+    "citation_accuracy": 1.0,
+    "overall_success": 1,
+    "evaluation_input": {
+      "question": "Who guarantees the bond issued by Garnet Bank?",
+      "reference_answer": "Harbor Assurance",
+      "reference_evidence": [
+        {
+          "doc_id": "finance_01.txt",
+          "page": 1,
+          "text": "Garnet Bank issued bond GB-42 with a principal of 20 million credits."
+        },
+        {
+          "doc_id": "finance_02.txt",
+          "page": 1,
+          "text": "Bond GB-42 is guaranteed by Harbor Assurance."
+        }
+      ],
+      "answer": "Harbor Assurance guarantees the bond issued by Garnet Bank [finance_02.txt, p.1].",
+      "retrieved_chunks": [
+        {
+          "doc_id": "finance_01.txt",
+          "page": 1,
+          "text": "Garnet Bank issued bond GB-42 with a principal of 20 million credits."
+        },
+        {
+          "doc_id": "finance_04.txt",
+          "page": 1,
+          "text": "Garnet Bank reported a capital ratio of 14 percent."
+        },
+        {
+          "doc_id": "finance_02.txt",
+          "page": 1,
+          "text": "Bond GB-42 is guaranteed by Harbor Assurance."
+        }
+      ],
+      "citations": [
+        "finance_02.txt, p.1"
+      ]
+    }
+  },
+  {
+    "question_id": "Q014",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": false,
+    "evaluator": "openai/gpt-oss-120b",
+    "total_claims": 2,
+    "supported_claims": 2,
+    "supported_citations": 2,
+    "correctness": 1,
+    "completeness": 1,
+    "reason": "The answer makes two factual claims: (1) Indigo Credit's bond is IC-19, which is directly supported by finance_05.txt p.1; (2) the bond matures in June 2029, directly supported by finance_06.txt p.1. Both citations correspond to retrieved evidence and substantiate the claims. The answer correctly and completely answers the question about the bond's maturity date with no material errors.",
+    "citation_count": 2,
+    "faithfulness": 1.0,
+    "citation_accuracy": 1.0,
+    "overall_success": 1,
+    "evaluation_input": {
+      "question": "When does the bond issued by Indigo Credit mature?",
+      "reference_answer": "June 2029",
+      "reference_evidence": [
+        {
+          "doc_id": "finance_05.txt",
+          "page": 1,
+          "text": "Indigo Credit issued bond IC-19 with a principal of 8 million credits."
+        },
+        {
+          "doc_id": "finance_06.txt",
+          "page": 1,
+          "text": "Bond IC-19 matures in June 2029."
+        }
+      ],
+      "answer": "The bond issued by Indigo Credit, identified as IC-19 [finance_05.txt, p.1], matures in June 2029 [finance_06.txt, p.1].",
+      "retrieved_chunks": [
+        {
+          "doc_id": "finance_05.txt",
+          "page": 1,
+          "text": "Indigo Credit issued bond IC-19 with a principal of 8 million credits."
+        },
+        {
+          "doc_id": "finance_02.txt",
+          "page": 1,
+          "text": "Bond GB-42 is guaranteed by Harbor Assurance."
+        },
+        {
+          "doc_id": "finance_01.txt",
+          "page": 1,
+          "text": "Garnet Bank issued bond GB-42 with a principal of 20 million credits."
+        },
+        {
+          "doc_id": "finance_06.txt",
+          "page": 1,
+          "text": "Bond IC-19 matures in June 2029."
+        }
+      ],
+      "citations": [
+        "finance_05.txt, p.1",
+        "finance_06.txt, p.1"
+      ]
+    }
+  },
+  {
+    "question_id": "Q015",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": false,
+    "evaluator": "openai/gpt-oss-120b",
+    "total_claims": 3,
+    "supported_claims": 3,
+    "supported_citations": 2,
+    "correctness": 1,
+    "completeness": 1,
+    "reason": "The answer makes three factual claims: (1) the bond principal backed by Harbor Assurance is 20 million credits, (2) Bond GB‑42 is guaranteed by Harbor Assurance, and (3) Bond GB‑42 has a principal of 20 million credits. All three are entailed by the retrieved chunks (finance_01 provides the principal, finance_02 provides the guarantee). The citations to finance_02 and the second citation to finance_01 correctly support claims 2 and 3; the first citation to finance_01 does not alone substantiate claim 1 because it lacks the guarantee information, so only two citation occurrences are counted as supported. The answer is factually accurate and includes all required information, thus correctness and completeness are both rated full.",
+    "citation_count": 3,
+    "faithfulness": 1.0,
+    "citation_accuracy": 0.6666666666666666,
+    "overall_success": 1,
+    "evaluation_input": {
+      "question": "Which bond principal is backed by Harbor Assurance?",
+      "reference_answer": "20 million credits",
+      "reference_evidence": [
+        {
+          "doc_id": "finance_01.txt",
+          "page": 1,
+          "text": "Garnet Bank issued bond GB-42 with a principal of 20 million credits."
+        },
+        {
+          "doc_id": "finance_02.txt",
+          "page": 1,
+          "text": "Bond GB-42 is guaranteed by Harbor Assurance."
+        }
+      ],
+      "answer": "The bond principal backed by Harbor Assurance is 20 million credits [finance_01.txt, p.1]. This is because Bond GB-42 is guaranteed by Harbor Assurance [finance_02.txt, p.1], and Bond GB-42 has a principal of 20 million credits [finance_01.txt, p.1].",
+      "retrieved_chunks": [
+        {
+          "doc_id": "finance_02.txt",
+          "page": 1,
+          "text": "Bond GB-42 is guaranteed by Harbor Assurance."
+        },
+        {
+          "doc_id": "finance_03.txt",
+          "page": 1,
+          "text": "Harbor Assurance is supervised by the fictional Lumen Financial Authority."
+        },
+        {
+          "doc_id": "finance_01.txt",
+          "page": 1,
+          "text": "Garnet Bank issued bond GB-42 with a principal of 20 million credits."
+        }
+      ],
+      "citations": [
+        "finance_01.txt, p.1",
+        "finance_02.txt, p.1",
+        "finance_01.txt, p.1"
+      ]
+    }
+  },
+  {
+    "question_id": "Q016",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": false,
+    "evaluator": "openai/gpt-oss-120b",
+    "total_claims": 4,
+    "supported_claims": 4,
+    "supported_citations": 3,
+    "correctness": 1,
+    "completeness": 1,
+    "reason": "Identified four factual claims: (1) Lumen Financial Authority supervises the guarantor of Garnet Bank’s bond, (2) Garnet Bank issued bond GB-42, (3) Bond GB-42 is guaranteed by Harbor Assurance, (4) Harbor Assurance is supervised by Lumen Financial Authority. Claims 2‑4 are directly supported by the retrieved chunks finance_01.txt, finance_02.txt, and finance_03.txt respectively. Claim 1 follows logically from claims 3 and 4, thus is also entailed by the evidence. All three citations in the answer correspond to supported claims. Hence the answer is fully correct and complete.",
+    "citation_count": 3,
+    "faithfulness": 1.0,
+    "citation_accuracy": 1.0,
+    "overall_success": 1,
+    "evaluation_input": {
+      "question": "Which authority supervises the guarantor of Garnet Bank’s bond?",
+      "reference_answer": "Lumen Financial Authority",
+      "reference_evidence": [
+        {
+          "doc_id": "finance_01.txt",
+          "page": 1,
+          "text": "Garnet Bank issued bond GB-42 with a principal of 20 million credits."
+        },
+        {
+          "doc_id": "finance_02.txt",
+          "page": 1,
+          "text": "Bond GB-42 is guaranteed by Harbor Assurance."
+        },
+        {
+          "doc_id": "finance_03.txt",
+          "page": 1,
+          "text": "Harbor Assurance is supervised by the fictional Lumen Financial Authority."
+        }
+      ],
+      "answer": "The Lumen Financial Authority supervises the guarantor of Garnet Bank’s bond.\n\n1. Garnet Bank issued bond GB-42 [finance_01.txt, p.1].\n2. Bond GB-42 is guaranteed by Harbor Assurance [finance_02.txt, p.1].\n3. Harbor Assurance is supervised by the fictional Lumen Financial Authority [finance_03.txt, p.1].",
+      "retrieved_chunks": [
+        {
+          "doc_id": "finance_01.txt",
+          "page": 1,
+          "text": "Garnet Bank issued bond GB-42 with a principal of 20 million credits."
+        },
+        {
+          "doc_id": "finance_04.txt",
+          "page": 1,
+          "text": "Garnet Bank reported a capital ratio of 14 percent."
+        },
+        {
+          "doc_id": "finance_03.txt",
+          "page": 1,
+          "text": "Harbor Assurance is supervised by the fictional Lumen Financial Authority."
+        },
+        {
+          "doc_id": "finance_02.txt",
+          "page": 1,
+          "text": "Bond GB-42 is guaranteed by Harbor Assurance."
+        }
+      ],
+      "citations": [
+        "finance_01.txt, p.1",
+        "finance_02.txt, p.1",
+        "finance_03.txt, p.1"
+      ]
+    }
+  },
+  {
+    "question_id": "Q017",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": false,
+    "evaluator": "openai/gpt-oss-120b",
+    "total_claims": 4,
+    "supported_claims": 4,
+    "supported_citations": 3,
+    "correctness": 1,
+    "completeness": 1,
+    "reason": "The answer makes four factual statements: (1) Garnet Bank issued the bond guaranteed by an institution supervised by Lumen Financial Authority, (2) Harbor Assurance is supervised by Lumen Financial Authority, (3) Bond GB-42 is guaranteed by Harbor Assurance, and (4) Garnet Bank issued bond GB-42. Each is directly entailed by the retrieved chunks, and the three provided citations correspond to chunks that support claims 2‑4. The main answer correctly names Garnet Bank, fully answering the question, so both correctness and completeness are maximal.",
+    "citation_count": 3,
+    "faithfulness": 1.0,
+    "citation_accuracy": 1.0,
+    "overall_success": 1,
+    "evaluation_input": {
+      "question": "Which bank issued the bond guaranteed by an institution supervised by Lumen Financial Authority?",
+      "reference_answer": "Garnet Bank",
+      "reference_evidence": [
+        {
+          "doc_id": "finance_01.txt",
+          "page": 1,
+          "text": "Garnet Bank issued bond GB-42 with a principal of 20 million credits."
+        },
+        {
+          "doc_id": "finance_02.txt",
+          "page": 1,
+          "text": "Bond GB-42 is guaranteed by Harbor Assurance."
+        },
+        {
+          "doc_id": "finance_03.txt",
+          "page": 1,
+          "text": "Harbor Assurance is supervised by the fictional Lumen Financial Authority."
+        }
+      ],
+      "answer": "Garnet Bank issued the bond guaranteed by an institution supervised by Lumen Financial Authority.\n\n1. Harbor Assurance is supervised by the fictional Lumen Financial Authority [finance_03.txt, p.1].\n2. Bond GB-42 is guaranteed by Harbor Assurance [finance_02.txt, p.1].\n3. Garnet Bank issued bond GB-42 [finance_01.txt, p.1].",
+      "retrieved_chunks": [
+        {
+          "doc_id": "finance_03.txt",
+          "page": 1,
+          "text": "Harbor Assurance is supervised by the fictional Lumen Financial Authority."
+        },
+        {
+          "doc_id": "finance_02.txt",
+          "page": 1,
+          "text": "Bond GB-42 is guaranteed by Harbor Assurance."
+        },
+        {
+          "doc_id": "finance_01.txt",
+          "page": 1,
+          "text": "Garnet Bank issued bond GB-42 with a principal of 20 million credits."
+        }
+      ],
+      "citations": [
+        "finance_03.txt, p.1",
+        "finance_02.txt, p.1",
+        "finance_01.txt, p.1"
+      ]
+    }
+  },
+  {
+    "question_id": "Q018",
+    "method_id": "M6",
+    "answerable": false,
+    "abstained": true,
+    "evaluator": "openai/gpt-oss-120b",
+    "overall_success": 1
+  },
+  {
+    "question_id": "Q019",
+    "method_id": "M6",
+    "answerable": false,
+    "abstained": true,
+    "evaluator": "openai/gpt-oss-120b",
+    "overall_success": 1
+  },
+  {
+    "question_id": "Q020",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": false,
+    "evaluator": "openai/gpt-oss-120b",
+    "total_claims": 2,
+    "supported_claims": 2,
+    "supported_citations": 1,
+    "correctness": 1,
+    "completeness": 1,
+    "reason": "The answer makes two factual claims: (1) IC-19 does not mature in June 2030, and (2) it matures in June 2029. Both are directly entailed by the retrieved chunk stating \"Bond IC-19 matures in June 2029,\" which also implies the first claim. The single citation refers to the exact document and page containing this evidence, so it is a supported citation. The answer is fully correct and includes all required information.",
+    "citation_count": 1,
+    "faithfulness": 1.0,
+    "citation_accuracy": 1.0,
+    "overall_success": 1,
+    "evaluation_input": {
+      "question": "Does IC-19 mature in June 2030?",
+      "reference_answer": "No, June 2029.",
+      "reference_evidence": [
+        {
+          "doc_id": "finance_06.txt",
+          "page": 1,
+          "text": "Bond IC-19 matures in June 2029."
+        }
+      ],
+      "answer": "No, bond IC-19 matures in June 2029 [finance_06.txt, p.1].",
+      "retrieved_chunks": [
+        {
+          "doc_id": "finance_06.txt",
+          "page": 1,
+          "text": "Bond IC-19 matures in June 2029."
+        },
+        {
+          "doc_id": "finance_05.txt",
+          "page": 1,
+          "text": "Indigo Credit issued bond IC-19 with a principal of 8 million credits."
+        },
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1,
+          "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+        }
+      ],
+      "citations": [
+        "finance_06.txt, p.1"
+      ]
+    }
+  },
+  {
+    "question_id": "Q021",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": false,
+    "evaluator": "openai/gpt-oss-120b",
+    "total_claims": 1,
+    "supported_claims": 1,
+    "supported_citations": 1,
+    "correctness": 1,
+    "completeness": 1,
+    "reason": "The answer makes one factual claim that Juniper Laboratory published its evaluation in 2025. This claim is directly entailed by the retrieved chunk from science_04.txt page 1, which states the same fact. The provided citation matches this chunk, so the claim is fully supported. The answer fully addresses the question with no missing or incorrect information.",
+    "citation_count": 1,
+    "faithfulness": 1.0,
+    "citation_accuracy": 1.0,
+    "overall_success": 1,
+    "evaluation_input": {
+      "question": "When did Juniper Laboratory publish its evaluation?",
+      "reference_answer": "2025",
+      "reference_evidence": [
+        {
+          "doc_id": "science_04.txt",
+          "page": 1,
+          "text": "Juniper Laboratory published its evaluation in 2025."
+        }
+      ],
+      "answer": "Juniper Laboratory published its evaluation in 2025 [science_04.txt, p.1].",
+      "retrieved_chunks": [
+        {
+          "doc_id": "science_04.txt",
+          "page": 1,
+          "text": "Juniper Laboratory published its evaluation in 2025."
+        },
+        {
+          "doc_id": "science_01.txt",
+          "page": 1,
+          "text": "Juniper Laboratory developed Project Kestrel."
+        },
+        {
+          "doc_id": "corporate_04.txt",
+          "page": 1,
+          "text": "Aster Holdings maintains its headquarters in Northport."
+        },
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1,
+          "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+        },
+        {
+          "doc_id": "science_02.txt",
+          "page": 1,
+          "text": "Project Kestrel uses the Mosaic inference engine."
+        }
+      ],
+      "citations": [
+        "science_04.txt, p.1"
+      ]
+    }
+  },
+  {
+    "question_id": "Q022",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": false,
+    "evaluator": "openai/gpt-oss-120b",
+    "total_claims": 1,
+    "supported_claims": 1,
+    "supported_citations": 1,
+    "correctness": 1,
+    "completeness": 1,
+    "reason": "The answer makes one factual claim—Orchid Institute developed Project Pollen—which is exactly stated in the retrieved chunk and matches the reference evidence. The provided citation corresponds to that chunk, so the claim is fully supported and the answer is both correct and complete.",
+    "citation_count": 1,
+    "faithfulness": 1.0,
+    "citation_accuracy": 1.0,
+    "overall_success": 1,
+    "evaluation_input": {
+      "question": "Who developed Project Pollen?",
+      "reference_answer": "Orchid Institute",
+      "reference_evidence": [
+        {
+          "doc_id": "science_05.txt",
+          "page": 1,
+          "text": "Orchid Institute developed Project Pollen."
+        }
+      ],
+      "answer": "Orchid Institute developed Project Pollen [science_05.txt, p.1].",
+      "retrieved_chunks": [
+        {
+          "doc_id": "science_05.txt",
+          "page": 1,
+          "text": "Orchid Institute developed Project Pollen."
+        },
+        {
+          "doc_id": "science_01.txt",
+          "page": 1,
+          "text": "Juniper Laboratory developed Project Kestrel."
+        },
+        {
+          "doc_id": "science_06.txt",
+          "page": 1,
+          "text": "Project Pollen uses the Quartz simulation engine."
+        }
+      ],
+      "citations": [
+        "science_05.txt, p.1"
+      ]
+    }
+  },
+  {
+    "question_id": "Q023",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": true,
+    "evaluator": "openai/gpt-oss-120b",
+    "overall_success": 0
+  },
+  {
+    "question_id": "Q024",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": false,
+    "evaluator": "openai/gpt-oss-120b",
+    "total_claims": 2,
+    "supported_claims": 2,
+    "supported_citations": 2,
+    "correctness": 1,
+    "completeness": 1,
+    "reason": "The answer contains two factual claims: (1) Orchid’s project is Project Pollen, supported by science_05.txt p.1; (2) Project Pollen uses the Quartz simulation engine, supported by science_06.txt p.1. Both citations correspond to retrieved chunks and substantiate the claims. The answer correctly identifies the simulation engine and provides complete information for the question.",
+    "citation_count": 2,
+    "faithfulness": 1.0,
+    "citation_accuracy": 1.0,
+    "overall_success": 1,
+    "evaluation_input": {
+      "question": "Which simulation engine does Orchid’s project use?",
+      "reference_answer": "Quartz simulation engine",
+      "reference_evidence": [
+        {
+          "doc_id": "science_05.txt",
+          "page": 1,
+          "text": "Orchid Institute developed Project Pollen."
+        },
+        {
+          "doc_id": "science_06.txt",
+          "page": 1,
+          "text": "Project Pollen uses the Quartz simulation engine."
+        }
+      ],
+      "answer": "Orchid’s project, Project Pollen, uses the Quartz simulation engine [science_05.txt, p.1] [science_06.txt, p.1].",
+      "retrieved_chunks": [
+        {
+          "doc_id": "science_06.txt",
+          "page": 1,
+          "text": "Project Pollen uses the Quartz simulation engine."
+        },
+        {
+          "doc_id": "science_05.txt",
+          "page": 1,
+          "text": "Orchid Institute developed Project Pollen."
+        },
+        {
+          "doc_id": "science_02.txt",
+          "page": 1,
+          "text": "Project Kestrel uses the Mosaic inference engine."
+        }
+      ],
+      "citations": [
+        "science_05.txt, p.1",
+        "science_06.txt, p.1"
+      ]
+    }
+  },
+  {
+    "question_id": "Q025",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": false,
+    "evaluator": "openai/gpt-oss-120b",
+    "total_claims": 2,
+    "supported_claims": 2,
+    "supported_citations": 2,
+    "correctness": 1,
+    "completeness": 1,
+    "reason": "The answer contains two factual claims: (1) Project Kestrel uses the Mosaic inference engine, (2) the Mosaic inference engine runs on the Nimbus accelerator. Both claims are directly supported by the retrieved chunks (science_02.txt p.1 and science_03.txt p.1). The citations provided correspond to these chunks and correctly support each claim. The answer correctly identifies Project Kestrel as the project whose engine runs on Nimbus, fully answering the question without error.",
+    "citation_count": 2,
+    "faithfulness": 1.0,
+    "citation_accuracy": 1.0,
+    "overall_success": 1,
+    "evaluation_input": {
+      "question": "Which project uses an engine running on Nimbus?",
+      "reference_answer": "Project Kestrel",
+      "reference_evidence": [
+        {
+          "doc_id": "science_02.txt",
+          "page": 1,
+          "text": "Project Kestrel uses the Mosaic inference engine."
+        },
+        {
+          "doc_id": "science_03.txt",
+          "page": 1,
+          "text": "The Mosaic inference engine runs on the Nimbus accelerator."
+        }
+      ],
+      "answer": "Project Kestrel uses the Mosaic inference engine [science_02.txt, p.1], and the Mosaic inference engine runs on the Nimbus accelerator [science_03.txt, p.1].",
+      "retrieved_chunks": [
+        {
+          "doc_id": "science_03.txt",
+          "page": 1,
+          "text": "The Mosaic inference engine runs on the Nimbus accelerator."
+        },
+        {
+          "doc_id": "science_02.txt",
+          "page": 1,
+          "text": "Project Kestrel uses the Mosaic inference engine."
+        },
+        {
+          "doc_id": "science_06.txt",
+          "page": 1,
+          "text": "Project Pollen uses the Quartz simulation engine."
+        }
+      ],
+      "citations": [
+        "science_02.txt, p.1",
+        "science_03.txt, p.1"
+      ]
+    }
+  },
+  {
+    "question_id": "Q026",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": false,
+    "evaluator": "openai/gpt-oss-120b",
+    "total_claims": 4,
+    "supported_claims": 4,
+    "supported_citations": 3,
+    "correctness": 1,
+    "completeness": 1,
+    "reason": "All four factual statements in the answer are directly supported by the retrieved chunks or logically entailed by them. Each citation corresponds to an existing chunk that backs its claim. The answer correctly identifies the Nimbus accelerator as the one supporting the inference engine of Juniper’s project, fully addressing the question without error.",
+    "citation_count": 3,
+    "faithfulness": 1.0,
+    "citation_accuracy": 1.0,
+    "overall_success": 1,
+    "evaluation_input": {
+      "question": "Which accelerator supports the inference engine of Juniper’s project?",
+      "reference_answer": "Nimbus accelerator",
+      "reference_evidence": [
+        {
+          "doc_id": "science_01.txt",
+          "page": 1,
+          "text": "Juniper Laboratory developed Project Kestrel."
+        },
+        {
+          "doc_id": "science_02.txt",
+          "page": 1,
+          "text": "Project Kestrel uses the Mosaic inference engine."
+        },
+        {
+          "doc_id": "science_03.txt",
+          "page": 1,
+          "text": "The Mosaic inference engine runs on the Nimbus accelerator."
+        }
+      ],
+      "answer": "The Mosaic inference engine runs on the Nimbus accelerator [science_03.txt, p.1]. Project Kestrel uses the Mosaic inference engine [science_02.txt, p.1]. Juniper Laboratory developed Project Kestrel [science_01.txt, p.1]. Therefore, the Nimbus accelerator supports the inference engine of Juniper’s project.",
+      "retrieved_chunks": [
+        {
+          "doc_id": "science_03.txt",
+          "page": 1,
+          "text": "The Mosaic inference engine runs on the Nimbus accelerator."
+        },
+        {
+          "doc_id": "science_02.txt",
+          "page": 1,
+          "text": "Project Kestrel uses the Mosaic inference engine."
+        },
+        {
+          "doc_id": "science_01.txt",
+          "page": 1,
+          "text": "Juniper Laboratory developed Project Kestrel."
+        }
+      ],
+      "citations": [
+        "science_03.txt, p.1",
+        "science_02.txt, p.1",
+        "science_01.txt, p.1"
+      ]
+    }
+  },
+  {
+    "question_id": "Q027",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": false,
+    "evaluator": "openai/gpt-oss-120b",
+    "total_claims": 1,
+    "supported_claims": 1,
+    "supported_citations": 1,
+    "correctness": 1,
+    "completeness": 1,
+    "reason": "The answer makes one factual claim ('Juniper Laboratory'). The retrieved chunk science_01.txt p.1 states that Juniper Laboratory developed Project Kestrel, directly supporting the claim. The citation provided matches this retrieved chunk, so it is a supported citation. The claim correctly answers the question and no further information is needed, yielding full correctness and completeness.",
+    "citation_count": 1,
+    "faithfulness": 1.0,
+    "citation_accuracy": 1.0,
+    "overall_success": 1,
+    "evaluation_input": {
+      "question": "Which laboratory developed the project whose inference engine runs on Nimbus?",
+      "reference_answer": "Juniper Laboratory",
+      "reference_evidence": [
+        {
+          "doc_id": "science_01.txt",
+          "page": 1,
+          "text": "Juniper Laboratory developed Project Kestrel."
+        },
+        {
+          "doc_id": "science_02.txt",
+          "page": 1,
+          "text": "Project Kestrel uses the Mosaic inference engine."
+        },
+        {
+          "doc_id": "science_03.txt",
+          "page": 1,
+          "text": "The Mosaic inference engine runs on the Nimbus accelerator."
+        }
+      ],
+      "answer": "Juniper Laboratory [science_01.txt, p.1]",
+      "retrieved_chunks": [
+        {
+          "doc_id": "science_03.txt",
+          "page": 1,
+          "text": "The Mosaic inference engine runs on the Nimbus accelerator."
+        },
+        {
+          "doc_id": "science_01.txt",
+          "page": 1,
+          "text": "Juniper Laboratory developed Project Kestrel."
+        },
+        {
+          "doc_id": "science_02.txt",
+          "page": 1,
+          "text": "Project Kestrel uses the Mosaic inference engine."
+        }
+      ],
+      "citations": [
+        "science_01.txt, p.1"
+      ]
+    }
+  },
+  {
+    "question_id": "Q028",
+    "method_id": "M6",
+    "answerable": false,
+    "abstained": true,
+    "evaluator": "openai/gpt-oss-120b",
+    "overall_success": 1
+  },
+  {
+    "question_id": "Q029",
+    "method_id": "M6",
+    "answerable": false,
+    "abstained": true,
+    "evaluator": "openai/gpt-oss-120b",
+    "overall_success": 1
+  },
+  {
+    "question_id": "Q030",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": false,
+    "evaluator": "openai/gpt-oss-120b",
+    "total_claims": 3,
+    "supported_claims": 2,
+    "supported_citations": 2,
+    "correctness": 1,
+    "completeness": 1,
+    "reason": "The answer contains three factual claims: (1) Orchid Institute did not develop Project Kestrel, (2) Juniper Laboratory developed Project Kestrel, (3) Orchid Institute developed Project Pollen. Claims 2 and 3 are directly supported by the retrieved chunks (science_01.txt p.1 and science_05.txt p.1). Claim 1 is not explicitly stated in any chunk, only inferred, so it is not counted as supported. Both citations correspond to existing chunks that support claims 2 and 3. The answer correctly states that Orchid Institute did not develop Project Kestrel, matching the reference answer, and provides accurate additional information, so it is fully correct and complete regarding the question.",
+    "citation_count": 2,
+    "faithfulness": 0.6666666666666666,
+    "citation_accuracy": 1.0,
+    "overall_success": 1,
+    "evaluation_input": {
+      "question": "Did Orchid Institute develop Project Kestrel?",
+      "reference_answer": "No, Juniper Laboratory developed Project Kestrel.",
+      "reference_evidence": [
+        {
+          "doc_id": "science_01.txt",
+          "page": 1,
+          "text": "Juniper Laboratory developed Project Kestrel."
+        }
+      ],
+      "answer": "No, Orchid Institute did not develop Project Kestrel. According to the provided evidence, Juniper Laboratory developed Project Kestrel [science_01.txt, p.1]. Orchid Institute developed Project Pollen [science_05.txt, p.1].",
+      "retrieved_chunks": [
+        {
+          "doc_id": "science_05.txt",
+          "page": 1,
+          "text": "Orchid Institute developed Project Pollen."
+        },
+        {
+          "doc_id": "science_01.txt",
+          "page": 1,
+          "text": "Juniper Laboratory developed Project Kestrel."
+        },
+        {
+          "doc_id": "science_02.txt",
+          "page": 1,
+          "text": "Project Kestrel uses the Mosaic inference engine."
+        },
+        {
+          "doc_id": "science_06.txt",
+          "page": 1,
+          "text": "Project Pollen uses the Quartz simulation engine."
+        },
+        {
+          "doc_id": "science_03.txt",
+          "page": 1,
+          "text": "The Mosaic inference engine runs on the Nimbus accelerator."
+        },
+        {
+          "doc_id": "science_04.txt",
+          "page": 1,
+          "text": "Juniper Laboratory published its evaluation in 2025."
+        }
+      ],
+      "citations": [
+        "science_01.txt, p.1",
+        "science_05.txt, p.1"
+      ]
+    }
+  },
+  {
+    "question_id": "Q031",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": false,
+    "evaluator": "openai/gpt-oss-120b",
+    "total_claims": 1,
+    "supported_claims": 1,
+    "supported_citations": 1,
+    "correctness": 1,
+    "completeness": 1,
+    "reason": "The answer makes one factual claim that Riverline Foods ships 400 cartons weekly. This claim is directly entailed by the retrieved chunk from logistics_04.txt page 1, and the provided citation correctly points to that chunk. No other information is required, so the answer is fully correct and complete.",
+    "citation_count": 1,
+    "faithfulness": 1.0,
+    "citation_accuracy": 1.0,
+    "overall_success": 1,
+    "evaluation_input": {
+      "question": "How many cartons does Riverline ship weekly?",
+      "reference_answer": "400",
+      "reference_evidence": [
+        {
+          "doc_id": "logistics_04.txt",
+          "page": 1,
+          "text": "Riverline Foods ships 400 cartons weekly."
+        }
+      ],
+      "answer": "Riverline Foods ships 400 cartons weekly [logistics_04.txt, p.1].",
+      "retrieved_chunks": [
+        {
+          "doc_id": "logistics_04.txt",
+          "page": 1,
+          "text": "Riverline Foods ships 400 cartons weekly."
+        },
+        {
+          "doc_id": "logistics_01.txt",
+          "page": 1,
+          "text": "Riverline Foods sources packaging from Sable Packaging."
+        },
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1,
+          "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+        }
+      ],
+      "citations": [
+        "logistics_04.txt, p.1"
+      ]
+    }
+  },
+  {
+    "question_id": "Q032",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": false,
+    "evaluator": "openai/gpt-oss-120b",
+    "total_claims": 1,
+    "supported_claims": 1,
+    "supported_citations": 1,
+    "correctness": 1,
+    "completeness": 1,
+    "reason": "The answer makes one factual claim that the Tern distribution warehouse is located in Umber Port. This claim is directly entailed by the retrieved chunk from logistics_03.txt p.1, and the provided citation matches that chunk. The claim is accurate and fully answers the question, so correctness and completeness are both rated 1.",
+    "citation_count": 1,
+    "faithfulness": 1.0,
+    "citation_accuracy": 1.0,
+    "overall_success": 1,
+    "evaluation_input": {
+      "question": "Where is Tern warehouse located?",
+      "reference_answer": "Umber Port",
+      "reference_evidence": [
+        {
+          "doc_id": "logistics_03.txt",
+          "page": 1,
+          "text": "The Tern distribution warehouse is located in Umber Port."
+        }
+      ],
+      "answer": "The Tern distribution warehouse is located in Umber Port [logistics_03.txt, p.1].",
+      "retrieved_chunks": [
+        {
+          "doc_id": "logistics_03.txt",
+          "page": 1,
+          "text": "The Tern distribution warehouse is located in Umber Port."
+        },
+        {
+          "doc_id": "logistics_02.txt",
+          "page": 1,
+          "text": "Sable Packaging operates the Tern distribution warehouse."
+        },
+        {
+          "doc_id": "finance_02.txt",
+          "page": 1,
+          "text": "Bond GB-42 is guaranteed by Harbor Assurance."
+        }
+      ],
+      "citations": [
+        "logistics_03.txt, p.1"
+      ]
+    }
+  },
+  {
+    "question_id": "Q033",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": false,
+    "evaluator": "openai/gpt-oss-120b",
+    "total_claims": 3,
+    "supported_claims": 3,
+    "supported_citations": 2,
+    "correctness": 1,
+    "completeness": 1,
+    "reason": "The answer contains three factual claims: (1) the warehouse operated by Riverline’s packaging supplier is the Tern distribution warehouse, (2) Riverline Foods sources packaging from Sable Packaging, and (3) Sable Packaging operates the Tern distribution warehouse. All three are directly entailed by the retrieved chunks (logistics_01.txt p.1 and logistics_02.txt p.1). Both citations correspond to existing retrieved pages that support the associated claims, so both are counted as supported. The answer correctly identifies the Tern distribution warehouse as the requested warehouse, matching the reference answer, and provides no incorrect information, thus it is fully correct and complete.",
+    "citation_count": 2,
+    "faithfulness": 1.0,
+    "citation_accuracy": 1.0,
+    "overall_success": 1,
+    "evaluation_input": {
+      "question": "Which warehouse is operated by Riverline’s packaging supplier?",
+      "reference_answer": "Tern distribution warehouse",
+      "reference_evidence": [
+        {
+          "doc_id": "logistics_01.txt",
+          "page": 1,
+          "text": "Riverline Foods sources packaging from Sable Packaging."
+        },
+        {
+          "doc_id": "logistics_02.txt",
+          "page": 1,
+          "text": "Sable Packaging operates the Tern distribution warehouse."
+        }
+      ],
+      "answer": "The warehouse operated by Riverline’s packaging supplier is the Tern distribution warehouse. Riverline Foods sources packaging from Sable Packaging [logistics_01.txt, p.1], and Sable Packaging operates the Tern distribution warehouse [logistics_02.txt, p.1].",
+      "retrieved_chunks": [
+        {
+          "doc_id": "logistics_01.txt",
+          "page": 1,
+          "text": "Riverline Foods sources packaging from Sable Packaging."
+        },
+        {
+          "doc_id": "logistics_02.txt",
+          "page": 1,
+          "text": "Sable Packaging operates the Tern distribution warehouse."
+        },
+        {
+          "doc_id": "finance_02.txt",
+          "page": 1,
+          "text": "Bond GB-42 is guaranteed by Harbor Assurance."
+        }
+      ],
+      "citations": [
+        "logistics_01.txt, p.1",
+        "logistics_02.txt, p.1"
+      ]
+    }
+  },
+  {
+    "question_id": "Q034",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": true,
+    "evaluator": "openai/gpt-oss-120b",
+    "overall_success": 0
+  },
+  {
+    "question_id": "Q035",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": false,
+    "evaluator": "openai/gpt-oss-120b",
+    "total_claims": 2,
+    "supported_claims": 2,
+    "supported_citations": 2,
+    "correctness": 1,
+    "completeness": 1,
+    "reason": "The answer contains two factual claims: (1) Sable Packaging operates the Tern distribution warehouse, supported by logistics_02.txt p.1; (2) The Tern distribution warehouse is located in Umber Port, supported by logistics_03.txt p.1. Both claims are directly entailed by the retrieved evidence, and the citations correspond to existing chunks. The answer correctly identifies the packaging company operating a warehouse in Umber Port, fulfilling the question completely.",
+    "citation_count": 2,
+    "faithfulness": 1.0,
+    "citation_accuracy": 1.0,
+    "overall_success": 1,
+    "evaluation_input": {
+      "question": "Which packaging company operates a warehouse in Umber Port?",
+      "reference_answer": "Sable Packaging",
+      "reference_evidence": [
+        {
+          "doc_id": "logistics_02.txt",
+          "page": 1,
+          "text": "Sable Packaging operates the Tern distribution warehouse."
+        },
+        {
+          "doc_id": "logistics_03.txt",
+          "page": 1,
+          "text": "The Tern distribution warehouse is located in Umber Port."
+        }
+      ],
+      "answer": "Sable Packaging operates the Tern distribution warehouse, which is located in Umber Port [logistics_02.txt, p.1] [logistics_03.txt, p.1].",
+      "retrieved_chunks": [
+        {
+          "doc_id": "logistics_03.txt",
+          "page": 1,
+          "text": "The Tern distribution warehouse is located in Umber Port."
+        },
+        {
+          "doc_id": "logistics_02.txt",
+          "page": 1,
+          "text": "Sable Packaging operates the Tern distribution warehouse."
+        },
+        {
+          "doc_id": "logistics_01.txt",
+          "page": 1,
+          "text": "Riverline Foods sources packaging from Sable Packaging."
+        }
+      ],
+      "citations": [
+        "logistics_02.txt, p.1",
+        "logistics_03.txt, p.1"
+      ]
+    }
+  },
+  {
+    "question_id": "Q036",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": false,
+    "evaluator": "openai/gpt-oss-120b",
+    "total_claims": 1,
+    "supported_claims": 1,
+    "supported_citations": 3,
+    "correctness": 1,
+    "completeness": 1,
+    "reason": "The answer contains a single factual claim that the warehouse operated by Riverline’s packaging supplier is located in Umber Port. This is directly entailed by the three retrieved chunks: Riverline sources packaging from Sable Packaging, Sable Packaging operates the Tern distribution warehouse, and that warehouse is in Umber Port. All three citations correspond to existing retrieved chunks and support the claim. The claim fully answers the question with no errors, providing the complete required information.",
+    "citation_count": 3,
+    "faithfulness": 1.0,
+    "citation_accuracy": 1.0,
+    "overall_success": 1,
+    "evaluation_input": {
+      "question": "Where is the warehouse operated by Riverline’s packaging supplier?",
+      "reference_answer": "Umber Port",
+      "reference_evidence": [
+        {
+          "doc_id": "logistics_01.txt",
+          "page": 1,
+          "text": "Riverline Foods sources packaging from Sable Packaging."
+        },
+        {
+          "doc_id": "logistics_02.txt",
+          "page": 1,
+          "text": "Sable Packaging operates the Tern distribution warehouse."
+        },
+        {
+          "doc_id": "logistics_03.txt",
+          "page": 1,
+          "text": "The Tern distribution warehouse is located in Umber Port."
+        }
+      ],
+      "answer": "The warehouse operated by Riverline’s packaging supplier is located in Umber Port [logistics_01.txt, p.1] [logistics_02.txt, p.1] [logistics_03.txt, p.1].",
+      "retrieved_chunks": [
+        {
+          "doc_id": "logistics_01.txt",
+          "page": 1,
+          "text": "Riverline Foods sources packaging from Sable Packaging."
+        },
+        {
+          "doc_id": "logistics_02.txt",
+          "page": 1,
+          "text": "Sable Packaging operates the Tern distribution warehouse."
+        },
+        {
+          "doc_id": "logistics_03.txt",
+          "page": 1,
+          "text": "The Tern distribution warehouse is located in Umber Port."
+        }
+      ],
+      "citations": [
+        "logistics_01.txt, p.1",
+        "logistics_02.txt, p.1",
+        "logistics_03.txt, p.1"
+      ]
+    }
+  },
+  {
+    "question_id": "Q037",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": false,
+    "evaluator": "openai/gpt-oss-120b",
+    "total_claims": 1,
+    "supported_claims": 1,
+    "supported_citations": 0,
+    "correctness": 1,
+    "completeness": 1,
+    "reason": "The answer correctly names Riverline Foods as the food company. The claim is entailed by the retrieved chunks (Riverline Foods sources packaging from Sable Packaging; Sable Packaging operates the Tern warehouse; the Tern warehouse is in Umber Port). However, the only supplied citation (logistics_01.txt p.1) only confirms the first link and does not by itself substantiate the full chain linking the warehouse location, so it is not counted as supporting the claim.",
+    "citation_count": 1,
+    "faithfulness": 1.0,
+    "citation_accuracy": 0.0,
+    "overall_success": 1,
+    "evaluation_input": {
+      "question": "Which food company sources packaging from the operator of a warehouse in Umber Port?",
+      "reference_answer": "Riverline Foods",
+      "reference_evidence": [
+        {
+          "doc_id": "logistics_01.txt",
+          "page": 1,
+          "text": "Riverline Foods sources packaging from Sable Packaging."
+        },
+        {
+          "doc_id": "logistics_02.txt",
+          "page": 1,
+          "text": "Sable Packaging operates the Tern distribution warehouse."
+        },
+        {
+          "doc_id": "logistics_03.txt",
+          "page": 1,
+          "text": "The Tern distribution warehouse is located in Umber Port."
+        }
+      ],
+      "answer": "Riverline Foods [logistics_01.txt, p.1]",
+      "retrieved_chunks": [
+        {
+          "doc_id": "logistics_03.txt",
+          "page": 1,
+          "text": "The Tern distribution warehouse is located in Umber Port."
+        },
+        {
+          "doc_id": "logistics_01.txt",
+          "page": 1,
+          "text": "Riverline Foods sources packaging from Sable Packaging."
+        },
+        {
+          "doc_id": "logistics_02.txt",
+          "page": 1,
+          "text": "Sable Packaging operates the Tern distribution warehouse."
+        }
+      ],
+      "citations": [
+        "logistics_01.txt, p.1"
+      ]
+    }
+  },
+  {
+    "question_id": "Q038",
+    "method_id": "M6",
+    "answerable": false,
+    "abstained": true,
+    "evaluator": "openai/gpt-oss-120b",
+    "overall_success": 1
+  },
+  {
+    "question_id": "Q039",
+    "method_id": "M6",
+    "answerable": false,
+    "abstained": true,
+    "evaluator": "openai/gpt-oss-120b",
+    "overall_success": 1
+  },
+  {
+    "question_id": "Q040",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": false,
+    "evaluator": "openai/gpt-oss-120b",
+    "total_claims": 2,
+    "supported_claims": 2,
+    "supported_citations": 1,
+    "correctness": 1,
+    "completeness": 1,
+    "reason": "The answer makes two factual claims: (1) Riverline Foods ships 400 cartons weekly, and (2) it does not ship 500 cartons weekly. Both are directly entailed by the retrieved chunk stating \"Riverline Foods ships 400 cartons weekly,\" which implies the quantity is not 500. The provided citation matches an existing retrieved document (logistics_04.txt, p.1) and supports the claim. No material errors or omissions are present, so the answer is fully correct and complete.",
+    "citation_count": 1,
+    "faithfulness": 1.0,
+    "citation_accuracy": 1.0,
+    "overall_success": 1,
+    "evaluation_input": {
+      "question": "Does Riverline ship 500 cartons weekly?",
+      "reference_answer": "No, 400 cartons weekly.",
+      "reference_evidence": [
+        {
+          "doc_id": "logistics_04.txt",
+          "page": 1,
+          "text": "Riverline Foods ships 400 cartons weekly."
+        }
+      ],
+      "answer": "No, Riverline Foods ships 400 cartons weekly [logistics_04.txt, p.1].",
+      "retrieved_chunks": [
+        {
+          "doc_id": "logistics_04.txt",
+          "page": 1,
+          "text": "Riverline Foods ships 400 cartons weekly."
+        },
+        {
+          "doc_id": "logistics_01.txt",
+          "page": 1,
+          "text": "Riverline Foods sources packaging from Sable Packaging."
+        },
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1,
+          "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+        }
+      ],
+      "citations": [
+        "logistics_04.txt, p.1"
+      ]
+    }
+  },
+  {
+    "question_id": "Q041",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": false,
+    "evaluator": "openai/gpt-oss-120b",
+    "total_claims": 1,
+    "supported_claims": 1,
+    "supported_citations": 1,
+    "correctness": 1,
+    "completeness": 1,
+    "reason": "The answer makes one factual claim that Yarrow Services rotates access keys every 30 days. This claim is directly supported by the retrieved chunk from cybersecurity_04.txt page 1, which is also the cited source. The claim fully answers the question, so correctness and completeness are both full.",
+    "citation_count": 1,
+    "faithfulness": 1.0,
+    "citation_accuracy": 1.0,
+    "overall_success": 1,
+    "evaluation_input": {
+      "question": "How often does Yarrow rotate access keys?",
+      "reference_answer": "Every 30 days",
+      "reference_evidence": [
+        {
+          "doc_id": "cybersecurity_04.txt",
+          "page": 1,
+          "text": "Yarrow Services rotates access keys every 30 days."
+        }
+      ],
+      "answer": "Yarrow Services rotates access keys every 30 days [cybersecurity_04.txt, p.1].",
+      "retrieved_chunks": [
+        {
+          "doc_id": "cybersecurity_04.txt",
+          "page": 1,
+          "text": "Yarrow Services rotates access keys every 30 days."
+        },
+        {
+          "doc_id": "cybersecurity_01.txt",
+          "page": 1,
+          "text": "Yarrow Services operates the Zenith authentication gateway."
+        },
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1,
+          "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+        }
+      ],
+      "citations": [
+        "cybersecurity_04.txt, p.1"
+      ]
+    }
+  },
+  {
+    "question_id": "Q042",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": false,
+    "evaluator": "openai/gpt-oss-120b",
+    "total_claims": 1,
+    "supported_claims": 1,
+    "supported_citations": 1,
+    "correctness": 1,
+    "completeness": 1,
+    "reason": "The answer makes one factual claim—Cedar Systems operates the Drift monitoring platform—which is directly stated in the retrieved chunk and matches the reference evidence and answer. The provided citation corresponds to that supporting chunk, so the claim is fully supported, making the answer both correct and complete.",
+    "citation_count": 1,
+    "faithfulness": 1.0,
+    "citation_accuracy": 1.0,
+    "overall_success": 1,
+    "evaluation_input": {
+      "question": "Who operates Drift monitoring platform?",
+      "reference_answer": "Cedar Systems",
+      "reference_evidence": [
+        {
+          "doc_id": "cybersecurity_05.txt",
+          "page": 1,
+          "text": "Cedar Systems operates the Drift monitoring platform."
+        }
+      ],
+      "answer": "Cedar Systems operates the Drift monitoring platform [cybersecurity_05.txt, p.1].",
+      "retrieved_chunks": [
+        {
+          "doc_id": "cybersecurity_05.txt",
+          "page": 1,
+          "text": "Cedar Systems operates the Drift monitoring platform."
+        },
+        {
+          "doc_id": "cybersecurity_06.txt",
+          "page": 1,
+          "text": "The Drift monitoring platform sends alerts to the Echo response team."
+        },
+        {
+          "doc_id": "logistics_02.txt",
+          "page": 1,
+          "text": "Sable Packaging operates the Tern distribution warehouse."
+        }
+      ],
+      "citations": [
+        "cybersecurity_05.txt, p.1"
+      ]
+    }
+  },
+  {
+    "question_id": "Q043",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": false,
+    "evaluator": "openai/gpt-oss-120b",
+    "total_claims": 1,
+    "supported_claims": 1,
+    "supported_citations": 2,
+    "correctness": 1,
+    "completeness": 1,
+    "reason": "The answer contains a single factual claim that Yarrow’s gateway uses the Amber identity service. This claim is directly entailed by the retrieved chunks: one states Yarrow operates the Zenith authentication gateway, and the other states the Zenith gateway uses the Amber identity service. Both cited documents are present in the retrieved chunks, so both citations are supported. The claim matches the reference answer and fully addresses the question, yielding full correctness and completeness.",
+    "citation_count": 2,
+    "faithfulness": 1.0,
+    "citation_accuracy": 1.0,
+    "overall_success": 1,
+    "evaluation_input": {
+      "question": "Which identity service is used by Yarrow’s gateway?",
+      "reference_answer": "Amber identity service",
+      "reference_evidence": [
+        {
+          "doc_id": "cybersecurity_01.txt",
+          "page": 1,
+          "text": "Yarrow Services operates the Zenith authentication gateway."
+        },
+        {
+          "doc_id": "cybersecurity_02.txt",
+          "page": 1,
+          "text": "The Zenith authentication gateway uses the Amber identity service."
+        }
+      ],
+      "answer": "Yarrow’s gateway uses the Amber identity service. [cybersecurity_01.txt, p.1] [cybersecurity_02.txt, p.1]",
+      "retrieved_chunks": [
+        {
+          "doc_id": "cybersecurity_02.txt",
+          "page": 1,
+          "text": "The Zenith authentication gateway uses the Amber identity service."
+        },
+        {
+          "doc_id": "cybersecurity_01.txt",
+          "page": 1,
+          "text": "Yarrow Services operates the Zenith authentication gateway."
+        },
+        {
+          "doc_id": "finance_02.txt",
+          "page": 1,
+          "text": "Bond GB-42 is guaranteed by Harbor Assurance."
+        }
+      ],
+      "citations": [
+        "cybersecurity_01.txt, p.1",
+        "cybersecurity_02.txt, p.1"
+      ]
+    }
+  },
+  {
+    "question_id": "Q044",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": false,
+    "evaluator": "openai/gpt-oss-120b",
+    "total_claims": 1,
+    "supported_claims": 1,
+    "supported_citations": 2,
+    "correctness": 1,
+    "completeness": 1,
+    "reason": "The answer makes one factual claim—that the Echo response team receives alerts from Cedar’s platform. This is directly entailed by the retrieved chunks: one shows Cedar operates the Drift platform, and the other shows the Drift platform sends alerts to the Echo response team. Both cited documents are present and support the claim. The claim matches the reference answer and fully addresses the question, so correctness and completeness are both full.",
+    "citation_count": 2,
+    "faithfulness": 1.0,
+    "citation_accuracy": 1.0,
+    "overall_success": 1,
+    "evaluation_input": {
+      "question": "Which response team receives alerts from Cedar’s platform?",
+      "reference_answer": "Echo response team",
+      "reference_evidence": [
+        {
+          "doc_id": "cybersecurity_05.txt",
+          "page": 1,
+          "text": "Cedar Systems operates the Drift monitoring platform."
+        },
+        {
+          "doc_id": "cybersecurity_06.txt",
+          "page": 1,
+          "text": "The Drift monitoring platform sends alerts to the Echo response team."
+        }
+      ],
+      "answer": "The Echo response team receives alerts from Cedar’s platform. [cybersecurity_06.txt, p.1] [cybersecurity_05.txt, p.1]",
+      "retrieved_chunks": [
+        {
+          "doc_id": "cybersecurity_06.txt",
+          "page": 1,
+          "text": "The Drift monitoring platform sends alerts to the Echo response team."
+        },
+        {
+          "doc_id": "cybersecurity_05.txt",
+          "page": 1,
+          "text": "Cedar Systems operates the Drift monitoring platform."
+        },
+        {
+          "doc_id": "logistics_05.txt",
+          "page": 1,
+          "text": "Vale Textiles sources fabric from Willow Mills."
+        }
+      ],
+      "citations": [
+        "cybersecurity_06.txt, p.1",
+        "cybersecurity_05.txt, p.1"
+      ]
+    }
+  },
+  {
+    "question_id": "Q045",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": false,
+    "evaluator": "openai/gpt-oss-120b",
+    "total_claims": 2,
+    "supported_claims": 2,
+    "supported_citations": 2,
+    "correctness": 1,
+    "completeness": 1,
+    "reason": "The answer contains two factual claims: (1) Zenith authentication gateway uses the Amber identity service, and (2) Amber identity service stores credentials in the Birch encrypted vault. Both claims are directly supported by the retrieved chunks (cybersecurity_02.txt p.1 and cybersecurity_03.txt p.1). The citations correspond to these chunks, so both are supported. The answer correctly identifies the Zenith authentication gateway as the gateway that uses the service storing credentials in Birch, with no material errors, thus fully correct and complete.",
+    "citation_count": 2,
+    "faithfulness": 1.0,
+    "citation_accuracy": 1.0,
+    "overall_success": 1,
+    "evaluation_input": {
+      "question": "Which gateway uses the service that stores credentials in Birch?",
+      "reference_answer": "Zenith authentication gateway",
+      "reference_evidence": [
+        {
+          "doc_id": "cybersecurity_02.txt",
+          "page": 1,
+          "text": "The Zenith authentication gateway uses the Amber identity service."
+        },
+        {
+          "doc_id": "cybersecurity_03.txt",
+          "page": 1,
+          "text": "The Amber identity service stores credentials in the Birch encrypted vault."
+        }
+      ],
+      "answer": "The Zenith authentication gateway uses the Amber identity service [cybersecurity_02.txt, p.1], which stores credentials in the Birch encrypted vault [cybersecurity_03.txt, p.1].",
+      "retrieved_chunks": [
+        {
+          "doc_id": "cybersecurity_03.txt",
+          "page": 1,
+          "text": "The Amber identity service stores credentials in the Birch encrypted vault."
+        },
+        {
+          "doc_id": "cybersecurity_02.txt",
+          "page": 1,
+          "text": "The Zenith authentication gateway uses the Amber identity service."
+        },
+        {
+          "doc_id": "cybersecurity_01.txt",
+          "page": 1,
+          "text": "Yarrow Services operates the Zenith authentication gateway."
+        }
+      ],
+      "citations": [
+        "cybersecurity_02.txt, p.1",
+        "cybersecurity_03.txt, p.1"
+      ]
+    }
+  },
+  {
+    "question_id": "Q046",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": false,
+    "evaluator": "openai/gpt-oss-120b",
+    "total_claims": 3,
+    "supported_claims": 3,
+    "supported_citations": 3,
+    "correctness": 1,
+    "completeness": 1,
+    "reason": "The answer contains three factual claims, each directly entailed by the retrieved text chunks and correctly cited. The vault identified (Birch encrypted vault) matches the reference answer, and no material errors are present. All required information (the vault name) is provided, so both correctness and completeness are full.",
+    "citation_count": 3,
+    "faithfulness": 1.0,
+    "citation_accuracy": 1.0,
+    "overall_success": 1,
+    "evaluation_input": {
+      "question": "Which vault stores credentials for the identity service used by Yarrow’s gateway?",
+      "reference_answer": "Birch encrypted vault",
+      "reference_evidence": [
+        {
+          "doc_id": "cybersecurity_01.txt",
+          "page": 1,
+          "text": "Yarrow Services operates the Zenith authentication gateway."
+        },
+        {
+          "doc_id": "cybersecurity_02.txt",
+          "page": 1,
+          "text": "The Zenith authentication gateway uses the Amber identity service."
+        },
+        {
+          "doc_id": "cybersecurity_03.txt",
+          "page": 1,
+          "text": "The Amber identity service stores credentials in the Birch encrypted vault."
+        }
+      ],
+      "answer": "The Birch encrypted vault stores the credentials for the Amber identity service [cybersecurity_03.txt, p.1]. The Zenith authentication gateway uses the Amber identity service [cybersecurity_02.txt, p.1]. Yarrow Services operates the Zenith authentication gateway [cybersecurity_01.txt, p.1].",
+      "retrieved_chunks": [
+        {
+          "doc_id": "cybersecurity_03.txt",
+          "page": 1,
+          "text": "The Amber identity service stores credentials in the Birch encrypted vault."
+        },
+        {
+          "doc_id": "cybersecurity_02.txt",
+          "page": 1,
+          "text": "The Zenith authentication gateway uses the Amber identity service."
+        },
+        {
+          "doc_id": "cybersecurity_01.txt",
+          "page": 1,
+          "text": "Yarrow Services operates the Zenith authentication gateway."
+        }
+      ],
+      "citations": [
+        "cybersecurity_03.txt, p.1",
+        "cybersecurity_02.txt, p.1",
+        "cybersecurity_01.txt, p.1"
+      ]
+    }
+  },
+  {
+    "question_id": "Q047",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": false,
+    "evaluator": "openai/gpt-oss-120b",
+    "total_claims": 3,
+    "supported_claims": 3,
+    "supported_citations": 3,
+    "correctness": 1,
+    "completeness": 1,
+    "reason": "All three factual statements are directly entailed by the retrieved text chunks, and each citation matches an existing document/page that supports its claim. The answer correctly identifies Yarrow Services as the company operating the gateway, fully answering the question without error.",
+    "citation_count": 3,
+    "faithfulness": 1.0,
+    "citation_accuracy": 1.0,
+    "overall_success": 1,
+    "evaluation_input": {
+      "question": "Which company operates the gateway whose identity service stores credentials in Birch?",
+      "reference_answer": "Yarrow Services",
+      "reference_evidence": [
+        {
+          "doc_id": "cybersecurity_01.txt",
+          "page": 1,
+          "text": "Yarrow Services operates the Zenith authentication gateway."
+        },
+        {
+          "doc_id": "cybersecurity_02.txt",
+          "page": 1,
+          "text": "The Zenith authentication gateway uses the Amber identity service."
+        },
+        {
+          "doc_id": "cybersecurity_03.txt",
+          "page": 1,
+          "text": "The Amber identity service stores credentials in the Birch encrypted vault."
+        }
+      ],
+      "answer": "Yarrow Services operates the Zenith authentication gateway [cybersecurity_01.txt, p.1]. The Zenith authentication gateway uses the Amber identity service [cybersecurity_02.txt, p.1]. The Amber identity service stores credentials in the Birch encrypted vault [cybersecurity_03.txt, p.1].",
+      "retrieved_chunks": [
+        {
+          "doc_id": "cybersecurity_03.txt",
+          "page": 1,
+          "text": "The Amber identity service stores credentials in the Birch encrypted vault."
+        },
+        {
+          "doc_id": "cybersecurity_02.txt",
+          "page": 1,
+          "text": "The Zenith authentication gateway uses the Amber identity service."
+        },
+        {
+          "doc_id": "cybersecurity_01.txt",
+          "page": 1,
+          "text": "Yarrow Services operates the Zenith authentication gateway."
+        }
+      ],
+      "citations": [
+        "cybersecurity_01.txt, p.1",
+        "cybersecurity_02.txt, p.1",
+        "cybersecurity_03.txt, p.1"
+      ]
+    }
+  },
+  {
+    "question_id": "Q048",
+    "method_id": "M6",
+    "answerable": false,
+    "abstained": true,
+    "evaluator": "openai/gpt-oss-120b",
+    "overall_success": 1
+  },
+  {
+    "question_id": "Q049",
+    "method_id": "M6",
+    "answerable": false,
+    "abstained": true,
+    "evaluator": "openai/gpt-oss-120b",
+    "overall_success": 1
+  },
+  {
+    "question_id": "Q050",
+    "method_id": "M6",
+    "answerable": true,
+    "abstained": false,
+    "evaluator": "openai/gpt-oss-120b",
+    "total_claims": 2,
+    "supported_claims": 2,
+    "supported_citations": 1,
+    "correctness": 1,
+    "completeness": 1,
+    "reason": "The answer makes two factual claims: (1) Yarrow does not rotate access keys every 90 days, and (2) Yarrow rotates them every 30 days. The retrieved chunk from cybersecurity_04.txt explicitly states the 30‑day rotation, which entails both claims. The provided citation correctly references that chunk, so both claims are supported. The answer fully addresses the question, yielding full correctness and completeness.",
+    "citation_count": 1,
+    "faithfulness": 1.0,
+    "citation_accuracy": 1.0,
+    "overall_success": 1,
+    "evaluation_input": {
+      "question": "Does Yarrow rotate access keys every 90 days?",
+      "reference_answer": "No, every 30 days.",
+      "reference_evidence": [
+        {
+          "doc_id": "cybersecurity_04.txt",
+          "page": 1,
+          "text": "Yarrow Services rotates access keys every 30 days."
+        }
+      ],
+      "answer": "No, Yarrow Services rotates access keys every 30 days [cybersecurity_04.txt, p.1].",
+      "retrieved_chunks": [
+        {
+          "doc_id": "cybersecurity_04.txt",
+          "page": 1,
+          "text": "Yarrow Services rotates access keys every 30 days."
+        },
+        {
+          "doc_id": "cybersecurity_01.txt",
+          "page": 1,
+          "text": "Yarrow Services operates the Zenith authentication gateway."
+        },
+        {
+          "doc_id": "corporate_01.txt",
+          "page": 1,
+          "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+        }
+      ],
+      "citations": [
+        "cybersecurity_04.txt, p.1"
+      ]
+    }
+  }
+]

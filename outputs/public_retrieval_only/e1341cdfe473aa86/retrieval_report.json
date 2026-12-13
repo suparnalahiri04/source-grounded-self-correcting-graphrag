@@ -1,0 +1,159 @@
+{
+  "fingerprint": "e1341cdfe473aa86",
+  "index_seconds": 3.918617700022878,
+  "questions": 100,
+  "evaluations": 1200,
+  "api_calls": 0,
+  "summary": [
+    {
+      "method": "TF-IDF",
+      "k": 3,
+      "n": 100,
+      "scored": 88,
+      "document_recall": 0.38636363636363635,
+      "document_precision": 0.4412878787878788,
+      "fact_recall": 0.32196969696969696,
+      "complete_evidence": 0.11363636363636363,
+      "chunk_precision": 0.2537878787878788,
+      "ranking_latency_s": 0.03192721199855441
+    },
+    {
+      "method": "TF-IDF",
+      "k": 5,
+      "n": 100,
+      "scored": 88,
+      "document_recall": 0.4876893939393939,
+      "document_precision": 0.3996212121212121,
+      "fact_recall": 0.4053030303030303,
+      "complete_evidence": 0.18181818181818182,
+      "chunk_precision": 0.19772727272727275,
+      "ranking_latency_s": 0.03192721199855441
+    },
+    {
+      "method": "TF-IDF",
+      "k": 10,
+      "n": 100,
+      "scored": 88,
+      "document_recall": 0.6107954545454546,
+      "document_precision": 0.3193903318903319,
+      "fact_recall": 0.5369318181818181,
+      "complete_evidence": 0.2727272727272727,
+      "chunk_precision": 0.14090909090909093,
+      "ranking_latency_s": 0.03192721199855441
+    },
+    {
+      "method": "TF-IDF",
+      "k": 20,
+      "n": 100,
+      "scored": 88,
+      "document_recall": 0.7774621212121212,
+      "document_precision": 0.21938550716959807,
+      "fact_recall": 0.6553030303030303,
+      "complete_evidence": 0.38636363636363635,
+      "chunk_precision": 0.08693181818181818,
+      "ranking_latency_s": 0.03192721199855441
+    },
+    {
+      "method": "BM25",
+      "k": 3,
+      "n": 100,
+      "scored": 88,
+      "document_recall": 0.4630681818181818,
+      "document_precision": 0.5473484848484849,
+      "fact_recall": 0.3787878787878788,
+      "complete_evidence": 0.13636363636363635,
+      "chunk_precision": 0.3068181818181818,
+      "ranking_latency_s": 0.13941782600188163
+    },
+    {
+      "method": "BM25",
+      "k": 5,
+      "n": 100,
+      "scored": 88,
+      "document_recall": 0.5776515151515151,
+      "document_precision": 0.46912878787878787,
+      "fact_recall": 0.48484848484848486,
+      "complete_evidence": 0.18181818181818182,
+      "chunk_precision": 0.24545454545454548,
+      "ranking_latency_s": 0.13941782600188163
+    },
+    {
+      "method": "BM25",
+      "k": 10,
+      "n": 100,
+      "scored": 88,
+      "document_recall": 0.7178030303030303,
+      "document_precision": 0.3462301587301587,
+      "fact_recall": 0.6164772727272727,
+      "complete_evidence": 0.32954545454545453,
+      "chunk_precision": 0.1625,
+      "ranking_latency_s": 0.13941782600188163
+    },
+    {
+      "method": "BM25",
+      "k": 20,
+      "n": 100,
+      "scored": 88,
+      "document_recall": 0.8238636363636364,
+      "document_precision": 0.22470342621579253,
+      "fact_recall": 0.7206439393939393,
+      "complete_evidence": 0.4318181818181818,
+      "chunk_precision": 0.09829545454545455,
+      "ranking_latency_s": 0.13941782600188163
+    },
+    {
+      "method": "Hybrid",
+      "k": 3,
+      "n": 100,
+      "scored": 88,
+      "document_recall": 0.4706439393939394,
+      "document_precision": 0.5511363636363636,
+      "fact_recall": 0.3958333333333333,
+      "complete_evidence": 0.1590909090909091,
+      "chunk_precision": 0.32196969696969696,
+      "ranking_latency_s": 0.1725928500012378
+    },
+    {
+      "method": "Hybrid",
+      "k": 5,
+      "n": 100,
+      "scored": 88,
+      "document_recall": 0.5672348484848485,
+      "document_precision": 0.4553030303030303,
+      "fact_recall": 0.48011363636363635,
+      "complete_evidence": 0.20454545454545456,
+      "chunk_precision": 0.2431818181818182,
+      "ranking_latency_s": 0.1725928500012378
+    },
+    {
+      "method": "Hybrid",
+      "k": 10,
+      "n": 100,
+      "scored": 88,
+      "document_recall": 0.7045454545454546,
+      "document_precision": 0.35625,
+      "fact_recall": 0.5890151515151515,
+      "complete_evidence": 0.3068181818181818,
+      "chunk_precision": 0.15454545454545454,
+      "ranking_latency_s": 0.1725928500012378
+    },
+    {
+      "method": "Hybrid",
+      "k": 20,
+      "n": 100,
+      "scored": 88,
+      "document_recall": 0.8125,
+      "document_precision": 0.23065796540061245,
+      "fact_recall": 0.6856060606060606,
+      "complete_evidence": 0.4090909090909091,
+      "chunk_precision": 0.09261363636363637,
+      "ranking_latency_s": 0.1725928500012378
+    }
+  ],
+  "notes": [
+    "Recall and precision exclude null queries.",
+    "Ranking latency is measured once per question-method at K=20 and shared across depths; not independent timing by K.",
+    "Chunk precision counts chunks aligned to reference facts, not all potentially relevant chunks.",
+    "Retrieval-only evaluation, not end-to-end GraphRAG validation."
+  ]
+}

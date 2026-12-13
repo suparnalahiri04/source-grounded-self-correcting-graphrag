@@ -1,0 +1,917 @@
+[
+  {
+    "question_id": "Q001",
+    "domain": "corporate",
+    "category": "single_hop",
+    "question": "What stake did Aster Holdings acquire in Brindle Logistics?",
+    "reference_answer": "70%",
+    "answerable": true,
+    "reasoning_depth": 1,
+    "evidence": [
+      {
+        "doc_id": "corporate_01.txt",
+        "page": 1,
+        "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+      }
+    ]
+  },
+  {
+    "question_id": "Q002",
+    "domain": "corporate",
+    "category": "single_hop",
+    "question": "Where is Aster Holdings headquartered?",
+    "reference_answer": "Northport",
+    "answerable": true,
+    "reasoning_depth": 1,
+    "evidence": [
+      {
+        "doc_id": "corporate_04.txt",
+        "page": 1,
+        "text": "Aster Holdings maintains its headquarters in Northport."
+      }
+    ]
+  },
+  {
+    "question_id": "Q003",
+    "domain": "corporate",
+    "category": "two_hop",
+    "question": "Which shipping company transports goods for the company Aster acquired?",
+    "reference_answer": "Cobalt Shipping",
+    "answerable": true,
+    "reasoning_depth": 2,
+    "evidence": [
+      {
+        "doc_id": "corporate_01.txt",
+        "page": 1,
+        "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+      },
+      {
+        "doc_id": "corporate_02.txt",
+        "page": 1,
+        "text": "Brindle Logistics contracts maritime transport to Cobalt Shipping."
+      }
+    ]
+  },
+  {
+    "question_id": "Q004",
+    "domain": "corporate",
+    "category": "two_hop",
+    "question": "Which company acquired the business that contracts freight to Finch Transport?",
+    "reference_answer": "Dovetail Retail",
+    "answerable": true,
+    "reasoning_depth": 2,
+    "evidence": [
+      {
+        "doc_id": "corporate_05.txt",
+        "page": 1,
+        "text": "Dovetail Retail acquired Elm Foods in 2024."
+      },
+      {
+        "doc_id": "corporate_06.txt",
+        "page": 1,
+        "text": "Elm Foods contracts freight to Finch Transport."
+      }
+    ]
+  },
+  {
+    "question_id": "Q005",
+    "domain": "corporate",
+    "category": "two_hop",
+    "question": "In what year did the company that contracts with Cobalt Shipping become an Aster acquisition?",
+    "reference_answer": "2025",
+    "answerable": true,
+    "reasoning_depth": 2,
+    "evidence": [
+      {
+        "doc_id": "corporate_01.txt",
+        "page": 1,
+        "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+      },
+      {
+        "doc_id": "corporate_02.txt",
+        "page": 1,
+        "text": "Brindle Logistics contracts maritime transport to Cobalt Shipping."
+      }
+    ]
+  },
+  {
+    "question_id": "Q006",
+    "domain": "corporate",
+    "category": "three_hop",
+    "question": "Which restricted register lists the shipping contractor of Aster’s acquired company?",
+    "reference_answer": "Meridian restricted supplier register",
+    "answerable": true,
+    "reasoning_depth": 3,
+    "evidence": [
+      {
+        "doc_id": "corporate_01.txt",
+        "page": 1,
+        "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+      },
+      {
+        "doc_id": "corporate_02.txt",
+        "page": 1,
+        "text": "Brindle Logistics contracts maritime transport to Cobalt Shipping."
+      },
+      {
+        "doc_id": "corporate_03.txt",
+        "page": 1,
+        "text": "Cobalt Shipping is listed on the fictional Meridian restricted supplier register."
+      }
+    ]
+  },
+  {
+    "question_id": "Q007",
+    "domain": "corporate",
+    "category": "three_hop",
+    "question": "Which holding company is indirectly linked to the Meridian register through its acquisition and maritime contractor?",
+    "reference_answer": "Aster Holdings",
+    "answerable": true,
+    "reasoning_depth": 3,
+    "evidence": [
+      {
+        "doc_id": "corporate_01.txt",
+        "page": 1,
+        "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+      },
+      {
+        "doc_id": "corporate_02.txt",
+        "page": 1,
+        "text": "Brindle Logistics contracts maritime transport to Cobalt Shipping."
+      },
+      {
+        "doc_id": "corporate_03.txt",
+        "page": 1,
+        "text": "Cobalt Shipping is listed on the fictional Meridian restricted supplier register."
+      }
+    ]
+  },
+  {
+    "question_id": "Q008",
+    "domain": "corporate",
+    "category": "unanswerable",
+    "question": "How much did Aster pay for Brindle Logistics?",
+    "reference_answer": "Insufficient verified evidence to answer.",
+    "answerable": false,
+    "reasoning_depth": null,
+    "evidence": []
+  },
+  {
+    "question_id": "Q009",
+    "domain": "corporate",
+    "category": "unanswerable",
+    "question": "Who owns Finch Transport?",
+    "reference_answer": "Insufficient verified evidence to answer.",
+    "answerable": false,
+    "reasoning_depth": null,
+    "evidence": []
+  },
+  {
+    "question_id": "Q010",
+    "domain": "corporate",
+    "category": "misleading_premise",
+    "question": "Aster acquired 90% of Brindle Logistics, correct?",
+    "reference_answer": "No, 70%.",
+    "answerable": true,
+    "reasoning_depth": 1,
+    "evidence": [
+      {
+        "doc_id": "corporate_01.txt",
+        "page": 1,
+        "text": "Aster Holdings acquired a 70% stake in Brindle Logistics in 2025."
+      }
+    ]
+  },
+  {
+    "question_id": "Q011",
+    "domain": "finance",
+    "category": "single_hop",
+    "question": "What capital ratio did Garnet Bank report?",
+    "reference_answer": "14 percent",
+    "answerable": true,
+    "reasoning_depth": 1,
+    "evidence": [
+      {
+        "doc_id": "finance_04.txt",
+        "page": 1,
+        "text": "Garnet Bank reported a capital ratio of 14 percent."
+      }
+    ]
+  },
+  {
+    "question_id": "Q012",
+    "domain": "finance",
+    "category": "single_hop",
+    "question": "When does IC-19 mature?",
+    "reference_answer": "June 2029",
+    "answerable": true,
+    "reasoning_depth": 1,
+    "evidence": [
+      {
+        "doc_id": "finance_06.txt",
+        "page": 1,
+        "text": "Bond IC-19 matures in June 2029."
+      }
+    ]
+  },
+  {
+    "question_id": "Q013",
+    "domain": "finance",
+    "category": "two_hop",
+    "question": "Who guarantees the bond issued by Garnet Bank?",
+    "reference_answer": "Harbor Assurance",
+    "answerable": true,
+    "reasoning_depth": 2,
+    "evidence": [
+      {
+        "doc_id": "finance_01.txt",
+        "page": 1,
+        "text": "Garnet Bank issued bond GB-42 with a principal of 20 million credits."
+      },
+      {
+        "doc_id": "finance_02.txt",
+        "page": 1,
+        "text": "Bond GB-42 is guaranteed by Harbor Assurance."
+      }
+    ]
+  },
+  {
+    "question_id": "Q014",
+    "domain": "finance",
+    "category": "two_hop",
+    "question": "When does the bond issued by Indigo Credit mature?",
+    "reference_answer": "June 2029",
+    "answerable": true,
+    "reasoning_depth": 2,
+    "evidence": [
+      {
+        "doc_id": "finance_05.txt",
+        "page": 1,
+        "text": "Indigo Credit issued bond IC-19 with a principal of 8 million credits."
+      },
+      {
+        "doc_id": "finance_06.txt",
+        "page": 1,
+        "text": "Bond IC-19 matures in June 2029."
+      }
+    ]
+  },
+  {
+    "question_id": "Q015",
+    "domain": "finance",
+    "category": "two_hop",
+    "question": "Which bond principal is backed by Harbor Assurance?",
+    "reference_answer": "20 million credits",
+    "answerable": true,
+    "reasoning_depth": 2,
+    "evidence": [
+      {
+        "doc_id": "finance_01.txt",
+        "page": 1,
+        "text": "Garnet Bank issued bond GB-42 with a principal of 20 million credits."
+      },
+      {
+        "doc_id": "finance_02.txt",
+        "page": 1,
+        "text": "Bond GB-42 is guaranteed by Harbor Assurance."
+      }
+    ]
+  },
+  {
+    "question_id": "Q016",
+    "domain": "finance",
+    "category": "three_hop",
+    "question": "Which authority supervises the guarantor of Garnet Bank’s bond?",
+    "reference_answer": "Lumen Financial Authority",
+    "answerable": true,
+    "reasoning_depth": 3,
+    "evidence": [
+      {
+        "doc_id": "finance_01.txt",
+        "page": 1,
+        "text": "Garnet Bank issued bond GB-42 with a principal of 20 million credits."
+      },
+      {
+        "doc_id": "finance_02.txt",
+        "page": 1,
+        "text": "Bond GB-42 is guaranteed by Harbor Assurance."
+      },
+      {
+        "doc_id": "finance_03.txt",
+        "page": 1,
+        "text": "Harbor Assurance is supervised by the fictional Lumen Financial Authority."
+      }
+    ]
+  },
+  {
+    "question_id": "Q017",
+    "domain": "finance",
+    "category": "three_hop",
+    "question": "Which bank issued the bond guaranteed by an institution supervised by Lumen Financial Authority?",
+    "reference_answer": "Garnet Bank",
+    "answerable": true,
+    "reasoning_depth": 3,
+    "evidence": [
+      {
+        "doc_id": "finance_01.txt",
+        "page": 1,
+        "text": "Garnet Bank issued bond GB-42 with a principal of 20 million credits."
+      },
+      {
+        "doc_id": "finance_02.txt",
+        "page": 1,
+        "text": "Bond GB-42 is guaranteed by Harbor Assurance."
+      },
+      {
+        "doc_id": "finance_03.txt",
+        "page": 1,
+        "text": "Harbor Assurance is supervised by the fictional Lumen Financial Authority."
+      }
+    ]
+  },
+  {
+    "question_id": "Q018",
+    "domain": "finance",
+    "category": "unanswerable",
+    "question": "What is the coupon rate of GB-42?",
+    "reference_answer": "Insufficient verified evidence to answer.",
+    "answerable": false,
+    "reasoning_depth": null,
+    "evidence": []
+  },
+  {
+    "question_id": "Q019",
+    "domain": "finance",
+    "category": "unanswerable",
+    "question": "What is Indigo Credit’s capital ratio?",
+    "reference_answer": "Insufficient verified evidence to answer.",
+    "answerable": false,
+    "reasoning_depth": null,
+    "evidence": []
+  },
+  {
+    "question_id": "Q020",
+    "domain": "finance",
+    "category": "misleading_premise",
+    "question": "Does IC-19 mature in June 2030?",
+    "reference_answer": "No, June 2029.",
+    "answerable": true,
+    "reasoning_depth": 1,
+    "evidence": [
+      {
+        "doc_id": "finance_06.txt",
+        "page": 1,
+        "text": "Bond IC-19 matures in June 2029."
+      }
+    ]
+  },
+  {
+    "question_id": "Q021",
+    "domain": "science",
+    "category": "single_hop",
+    "question": "When did Juniper Laboratory publish its evaluation?",
+    "reference_answer": "2025",
+    "answerable": true,
+    "reasoning_depth": 1,
+    "evidence": [
+      {
+        "doc_id": "science_04.txt",
+        "page": 1,
+        "text": "Juniper Laboratory published its evaluation in 2025."
+      }
+    ]
+  },
+  {
+    "question_id": "Q022",
+    "domain": "science",
+    "category": "single_hop",
+    "question": "Who developed Project Pollen?",
+    "reference_answer": "Orchid Institute",
+    "answerable": true,
+    "reasoning_depth": 1,
+    "evidence": [
+      {
+        "doc_id": "science_05.txt",
+        "page": 1,
+        "text": "Orchid Institute developed Project Pollen."
+      }
+    ]
+  },
+  {
+    "question_id": "Q023",
+    "domain": "science",
+    "category": "two_hop",
+    "question": "Which inference engine does the project developed by Juniper use?",
+    "reference_answer": "Mosaic inference engine",
+    "answerable": true,
+    "reasoning_depth": 2,
+    "evidence": [
+      {
+        "doc_id": "science_01.txt",
+        "page": 1,
+        "text": "Juniper Laboratory developed Project Kestrel."
+      },
+      {
+        "doc_id": "science_02.txt",
+        "page": 1,
+        "text": "Project Kestrel uses the Mosaic inference engine."
+      }
+    ]
+  },
+  {
+    "question_id": "Q024",
+    "domain": "science",
+    "category": "two_hop",
+    "question": "Which simulation engine does Orchid’s project use?",
+    "reference_answer": "Quartz simulation engine",
+    "answerable": true,
+    "reasoning_depth": 2,
+    "evidence": [
+      {
+        "doc_id": "science_05.txt",
+        "page": 1,
+        "text": "Orchid Institute developed Project Pollen."
+      },
+      {
+        "doc_id": "science_06.txt",
+        "page": 1,
+        "text": "Project Pollen uses the Quartz simulation engine."
+      }
+    ]
+  },
+  {
+    "question_id": "Q025",
+    "domain": "science",
+    "category": "two_hop",
+    "question": "Which project uses an engine running on Nimbus?",
+    "reference_answer": "Project Kestrel",
+    "answerable": true,
+    "reasoning_depth": 2,
+    "evidence": [
+      {
+        "doc_id": "science_02.txt",
+        "page": 1,
+        "text": "Project Kestrel uses the Mosaic inference engine."
+      },
+      {
+        "doc_id": "science_03.txt",
+        "page": 1,
+        "text": "The Mosaic inference engine runs on the Nimbus accelerator."
+      }
+    ]
+  },
+  {
+    "question_id": "Q026",
+    "domain": "science",
+    "category": "three_hop",
+    "question": "Which accelerator supports the inference engine of Juniper’s project?",
+    "reference_answer": "Nimbus accelerator",
+    "answerable": true,
+    "reasoning_depth": 3,
+    "evidence": [
+      {
+        "doc_id": "science_01.txt",
+        "page": 1,
+        "text": "Juniper Laboratory developed Project Kestrel."
+      },
+      {
+        "doc_id": "science_02.txt",
+        "page": 1,
+        "text": "Project Kestrel uses the Mosaic inference engine."
+      },
+      {
+        "doc_id": "science_03.txt",
+        "page": 1,
+        "text": "The Mosaic inference engine runs on the Nimbus accelerator."
+      }
+    ]
+  },
+  {
+    "question_id": "Q027",
+    "domain": "science",
+    "category": "three_hop",
+    "question": "Which laboratory developed the project whose inference engine runs on Nimbus?",
+    "reference_answer": "Juniper Laboratory",
+    "answerable": true,
+    "reasoning_depth": 3,
+    "evidence": [
+      {
+        "doc_id": "science_01.txt",
+        "page": 1,
+        "text": "Juniper Laboratory developed Project Kestrel."
+      },
+      {
+        "doc_id": "science_02.txt",
+        "page": 1,
+        "text": "Project Kestrel uses the Mosaic inference engine."
+      },
+      {
+        "doc_id": "science_03.txt",
+        "page": 1,
+        "text": "The Mosaic inference engine runs on the Nimbus accelerator."
+      }
+    ]
+  },
+  {
+    "question_id": "Q028",
+    "domain": "science",
+    "category": "unanswerable",
+    "question": "What is the accuracy of Mosaic?",
+    "reference_answer": "Insufficient verified evidence to answer.",
+    "answerable": false,
+    "reasoning_depth": null,
+    "evidence": []
+  },
+  {
+    "question_id": "Q029",
+    "domain": "science",
+    "category": "unanswerable",
+    "question": "How much did Project Pollen cost?",
+    "reference_answer": "Insufficient verified evidence to answer.",
+    "answerable": false,
+    "reasoning_depth": null,
+    "evidence": []
+  },
+  {
+    "question_id": "Q030",
+    "domain": "science",
+    "category": "misleading_premise",
+    "question": "Did Orchid Institute develop Project Kestrel?",
+    "reference_answer": "No, Juniper Laboratory developed Project Kestrel.",
+    "answerable": true,
+    "reasoning_depth": 1,
+    "evidence": [
+      {
+        "doc_id": "science_01.txt",
+        "page": 1,
+        "text": "Juniper Laboratory developed Project Kestrel."
+      }
+    ]
+  },
+  {
+    "question_id": "Q031",
+    "domain": "logistics",
+    "category": "single_hop",
+    "question": "How many cartons does Riverline ship weekly?",
+    "reference_answer": "400",
+    "answerable": true,
+    "reasoning_depth": 1,
+    "evidence": [
+      {
+        "doc_id": "logistics_04.txt",
+        "page": 1,
+        "text": "Riverline Foods ships 400 cartons weekly."
+      }
+    ]
+  },
+  {
+    "question_id": "Q032",
+    "domain": "logistics",
+    "category": "single_hop",
+    "question": "Where is Tern warehouse located?",
+    "reference_answer": "Umber Port",
+    "answerable": true,
+    "reasoning_depth": 1,
+    "evidence": [
+      {
+        "doc_id": "logistics_03.txt",
+        "page": 1,
+        "text": "The Tern distribution warehouse is located in Umber Port."
+      }
+    ]
+  },
+  {
+    "question_id": "Q033",
+    "domain": "logistics",
+    "category": "two_hop",
+    "question": "Which warehouse is operated by Riverline’s packaging supplier?",
+    "reference_answer": "Tern distribution warehouse",
+    "answerable": true,
+    "reasoning_depth": 2,
+    "evidence": [
+      {
+        "doc_id": "logistics_01.txt",
+        "page": 1,
+        "text": "Riverline Foods sources packaging from Sable Packaging."
+      },
+      {
+        "doc_id": "logistics_02.txt",
+        "page": 1,
+        "text": "Sable Packaging operates the Tern distribution warehouse."
+      }
+    ]
+  },
+  {
+    "question_id": "Q034",
+    "domain": "logistics",
+    "category": "two_hop",
+    "question": "Which depot is operated by Vale’s fabric supplier?",
+    "reference_answer": "Xenon storage depot",
+    "answerable": true,
+    "reasoning_depth": 2,
+    "evidence": [
+      {
+        "doc_id": "logistics_05.txt",
+        "page": 1,
+        "text": "Vale Textiles sources fabric from Willow Mills."
+      },
+      {
+        "doc_id": "logistics_06.txt",
+        "page": 1,
+        "text": "Willow Mills operates the Xenon storage depot."
+      }
+    ]
+  },
+  {
+    "question_id": "Q035",
+    "domain": "logistics",
+    "category": "two_hop",
+    "question": "Which packaging company operates a warehouse in Umber Port?",
+    "reference_answer": "Sable Packaging",
+    "answerable": true,
+    "reasoning_depth": 2,
+    "evidence": [
+      {
+        "doc_id": "logistics_02.txt",
+        "page": 1,
+        "text": "Sable Packaging operates the Tern distribution warehouse."
+      },
+      {
+        "doc_id": "logistics_03.txt",
+        "page": 1,
+        "text": "The Tern distribution warehouse is located in Umber Port."
+      }
+    ]
+  },
+  {
+    "question_id": "Q036",
+    "domain": "logistics",
+    "category": "three_hop",
+    "question": "Where is the warehouse operated by Riverline’s packaging supplier?",
+    "reference_answer": "Umber Port",
+    "answerable": true,
+    "reasoning_depth": 3,
+    "evidence": [
+      {
+        "doc_id": "logistics_01.txt",
+        "page": 1,
+        "text": "Riverline Foods sources packaging from Sable Packaging."
+      },
+      {
+        "doc_id": "logistics_02.txt",
+        "page": 1,
+        "text": "Sable Packaging operates the Tern distribution warehouse."
+      },
+      {
+        "doc_id": "logistics_03.txt",
+        "page": 1,
+        "text": "The Tern distribution warehouse is located in Umber Port."
+      }
+    ]
+  },
+  {
+    "question_id": "Q037",
+    "domain": "logistics",
+    "category": "three_hop",
+    "question": "Which food company sources packaging from the operator of a warehouse in Umber Port?",
+    "reference_answer": "Riverline Foods",
+    "answerable": true,
+    "reasoning_depth": 3,
+    "evidence": [
+      {
+        "doc_id": "logistics_01.txt",
+        "page": 1,
+        "text": "Riverline Foods sources packaging from Sable Packaging."
+      },
+      {
+        "doc_id": "logistics_02.txt",
+        "page": 1,
+        "text": "Sable Packaging operates the Tern distribution warehouse."
+      },
+      {
+        "doc_id": "logistics_03.txt",
+        "page": 1,
+        "text": "The Tern distribution warehouse is located in Umber Port."
+      }
+    ]
+  },
+  {
+    "question_id": "Q038",
+    "domain": "logistics",
+    "category": "unanswerable",
+    "question": "What is the capacity of Xenon depot?",
+    "reference_answer": "Insufficient verified evidence to answer.",
+    "answerable": false,
+    "reasoning_depth": null,
+    "evidence": []
+  },
+  {
+    "question_id": "Q039",
+    "domain": "logistics",
+    "category": "unanswerable",
+    "question": "What is the weekly shipment volume of Vale Textiles?",
+    "reference_answer": "Insufficient verified evidence to answer.",
+    "answerable": false,
+    "reasoning_depth": null,
+    "evidence": []
+  },
+  {
+    "question_id": "Q040",
+    "domain": "logistics",
+    "category": "misleading_premise",
+    "question": "Does Riverline ship 500 cartons weekly?",
+    "reference_answer": "No, 400 cartons weekly.",
+    "answerable": true,
+    "reasoning_depth": 1,
+    "evidence": [
+      {
+        "doc_id": "logistics_04.txt",
+        "page": 1,
+        "text": "Riverline Foods ships 400 cartons weekly."
+      }
+    ]
+  },
+  {
+    "question_id": "Q041",
+    "domain": "cybersecurity",
+    "category": "single_hop",
+    "question": "How often does Yarrow rotate access keys?",
+    "reference_answer": "Every 30 days",
+    "answerable": true,
+    "reasoning_depth": 1,
+    "evidence": [
+      {
+        "doc_id": "cybersecurity_04.txt",
+        "page": 1,
+        "text": "Yarrow Services rotates access keys every 30 days."
+      }
+    ]
+  },
+  {
+    "question_id": "Q042",
+    "domain": "cybersecurity",
+    "category": "single_hop",
+    "question": "Who operates Drift monitoring platform?",
+    "reference_answer": "Cedar Systems",
+    "answerable": true,
+    "reasoning_depth": 1,
+    "evidence": [
+      {
+        "doc_id": "cybersecurity_05.txt",
+        "page": 1,
+        "text": "Cedar Systems operates the Drift monitoring platform."
+      }
+    ]
+  },
+  {
+    "question_id": "Q043",
+    "domain": "cybersecurity",
+    "category": "two_hop",
+    "question": "Which identity service is used by Yarrow’s gateway?",
+    "reference_answer": "Amber identity service",
+    "answerable": true,
+    "reasoning_depth": 2,
+    "evidence": [
+      {
+        "doc_id": "cybersecurity_01.txt",
+        "page": 1,
+        "text": "Yarrow Services operates the Zenith authentication gateway."
+      },
+      {
+        "doc_id": "cybersecurity_02.txt",
+        "page": 1,
+        "text": "The Zenith authentication gateway uses the Amber identity service."
+      }
+    ]
+  },
+  {
+    "question_id": "Q044",
+    "domain": "cybersecurity",
+    "category": "two_hop",
+    "question": "Which response team receives alerts from Cedar’s platform?",
+    "reference_answer": "Echo response team",
+    "answerable": true,
+    "reasoning_depth": 2,
+    "evidence": [
+      {
+        "doc_id": "cybersecurity_05.txt",
+        "page": 1,
+        "text": "Cedar Systems operates the Drift monitoring platform."
+      },
+      {
+        "doc_id": "cybersecurity_06.txt",
+        "page": 1,
+        "text": "The Drift monitoring platform sends alerts to the Echo response team."
+      }
+    ]
+  },
+  {
+    "question_id": "Q045",
+    "domain": "cybersecurity",
+    "category": "two_hop",
+    "question": "Which gateway uses the service that stores credentials in Birch?",
+    "reference_answer": "Zenith authentication gateway",
+    "answerable": true,
+    "reasoning_depth": 2,
+    "evidence": [
+      {
+        "doc_id": "cybersecurity_02.txt",
+        "page": 1,
+        "text": "The Zenith authentication gateway uses the Amber identity service."
+      },
+      {
+        "doc_id": "cybersecurity_03.txt",
+        "page": 1,
+        "text": "The Amber identity service stores credentials in the Birch encrypted vault."
+      }
+    ]
+  },
+  {
+    "question_id": "Q046",
+    "domain": "cybersecurity",
+    "category": "three_hop",
+    "question": "Which vault stores credentials for the identity service used by Yarrow’s gateway?",
+    "reference_answer": "Birch encrypted vault",
+    "answerable": true,
+    "reasoning_depth": 3,
+    "evidence": [
+      {
+        "doc_id": "cybersecurity_01.txt",
+        "page": 1,
+        "text": "Yarrow Services operates the Zenith authentication gateway."
+      },
+      {
+        "doc_id": "cybersecurity_02.txt",
+        "page": 1,
+        "text": "The Zenith authentication gateway uses the Amber identity service."
+      },
+      {
+        "doc_id": "cybersecurity_03.txt",
+        "page": 1,
+        "text": "The Amber identity service stores credentials in the Birch encrypted vault."
+      }
+    ]
+  },
+  {
+    "question_id": "Q047",
+    "domain": "cybersecurity",
+    "category": "three_hop",
+    "question": "Which company operates the gateway whose identity service stores credentials in Birch?",
+    "reference_answer": "Yarrow Services",
+    "answerable": true,
+    "reasoning_depth": 3,
+    "evidence": [
+      {
+        "doc_id": "cybersecurity_01.txt",
+        "page": 1,
+        "text": "Yarrow Services operates the Zenith authentication gateway."
+      },
+      {
+        "doc_id": "cybersecurity_02.txt",
+        "page": 1,
+        "text": "The Zenith authentication gateway uses the Amber identity service."
+      },
+      {
+        "doc_id": "cybersecurity_03.txt",
+        "page": 1,
+        "text": "The Amber identity service stores credentials in the Birch encrypted vault."
+      }
+    ]
+  },
+  {
+    "question_id": "Q048",
+    "domain": "cybersecurity",
+    "category": "unanswerable",
+    "question": "Which encryption algorithm does Birch use?",
+    "reference_answer": "Insufficient verified evidence to answer.",
+    "answerable": false,
+    "reasoning_depth": null,
+    "evidence": []
+  },
+  {
+    "question_id": "Q049",
+    "domain": "cybersecurity",
+    "category": "unanswerable",
+    "question": "How many alerts did Echo receive last month?",
+    "reference_answer": "Insufficient verified evidence to answer.",
+    "answerable": false,
+    "reasoning_depth": null,
+    "evidence": []
+  },
+  {
+    "question_id": "Q050",
+    "domain": "cybersecurity",
+    "category": "misleading_premise",
+    "question": "Does Yarrow rotate access keys every 90 days?",
+    "reference_answer": "No, every 30 days.",
+    "answerable": true,
+    "reasoning_depth": 1,
+    "evidence": [
+      {
+        "doc_id": "cybersecurity_04.txt",
+        "page": 1,
+        "text": "Yarrow Services rotates access keys every 30 days."
+      }
+    ]
+  }
+]

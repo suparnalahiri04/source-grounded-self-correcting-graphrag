@@ -1,0 +1,82 @@
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+private_key.json
+credentials.json
+secrets.json
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python generated files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local application secrets
+.streamlit/secrets.toml
+
+# Backup and temporary files
+*backup*
+*.bak
+*.tmp
+*.log
+* (1).csv
+* (1).json
+
+# Generated caches
+data/processed/
+
+# Third-party benchmark data
+# Excluded pending redistribution permission
+data/benchmark/public/*.json
+data/benchmark/public/prepared/
+
+# Private evaluation material
+outputs/human_evaluation*/
+
+# Preliminary and incomplete experiments
+outputs/grounded_pilot/
+outputs/public_benchmark/
+outputs/benchmark/enterprise_pilot_3*
+outputs/benchmark/stress_results.json
+outputs/benchmark/stress_results_preliminary.json
+outputs/independent_evaluation/pilot_*
+
+# Earlier visualization outputs
+outputs/figures/
+outputs/figures_final/
+outputs/comparison_chart.png
+outputs/eval_results.csv
+
+# Earlier demonstration audit
+paper_figures/compliance_audit_log.json
+
+# Retain final research results, source code,
+# synthetic datasets and reproducibility tests
+# Preliminary experiments and legacy visualization
+experiments/prepare_human_evaluation.py
+experiments/run_grounded_pilot.py
+experiments/generate_figures.py
+experiments/generate_final_figures.py
+paper_figures/

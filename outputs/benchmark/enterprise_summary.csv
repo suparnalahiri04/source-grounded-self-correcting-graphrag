@@ -1,0 +1,6 @@
+﻿method_id,method_name,questions,exact_match,token_f1,faithfulness,unsupported_claim_rate,faithfulness_scored,retrieval_recall,retrieval_precision,average_latency_s,abstention_precision,abstention_recall,abstention_f1,answer_coverage,correct_abstentions,incorrect_abstentions,missed_abstentions,answered_answerable,correction_attempts,successful_corrections,correction_success_rate,average_retries
+M1,Vector RAG,50,0.3,0.521045,0.9375,0.0625,32,0.925,0.566667,3.769935,0.5555555555555556,1.0,0.7142857142857143,0.64,10,8,0,32,0,0,,0.0
+M2,Hybrid RAG,50,0.28,0.498904,0.903226,0.096774,31,0.9125,0.558333,3.504541,0.5263157894736842,1.0,0.6896551724137931,0.62,10,9,0,31,0,0,,0.0
+M3,GraphRAG,50,0.3,0.538399,0.942857,0.057143,35,0.958333,0.553333,3.953725,0.6666666666666666,1.0,0.8,0.7,10,5,0,35,0,0,,0.0
+M4,Self-Correcting Hybrid RAG,50,0.24,0.462762,1.0,0.0,30,0.9125,0.552083,3.681676,0.5,1.0,0.6666666666666666,0.6,10,10,0,30,3,2,0.6666666666666666,0.08
+M5,Self-Correcting GraphRAG,50,0.26,0.499386,1.0,0.0,34,0.958333,0.543333,3.867971,0.625,1.0,0.7692307692307693,0.68,10,6,0,34,2,1,0.5,0.06
